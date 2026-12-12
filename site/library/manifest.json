@@ -10286,68 +10286,68 @@
   },
   "src": "library/clips/cosmos-01.mp4",
   "poster": "library/clips/cosmos-01.jpg",
-  "duration": 29.06,
+  "duration": 27.3,
   "credit": "Cosmos Laundromat © Blender Foundation | gooseberry.blender.org | CC BY-SA 4.0",
   "license": "CC BY-SA 4.0",
   "sourceUrl": "https://gooseberry.blender.org",
-  "from": 183.04,
+  "from": 184.78,
   "voiceRemoval": "Demucs",
   "langs": {
    "de": {
     "lines": [
      {
       "start": 0.0,
-      "end": 0.66,
-      "text": "Das ist doch nicht wahr?",
-      "speaker": 0
-     },
-     {
-      "start": 1.6,
-      "end": 2.2,
+      "end": 0.9,
       "text": "Oh, ja.",
       "speaker": 0
      },
      {
-      "start": 3.34,
-      "end": 5.64,
+      "start": 1.6,
+      "end": 3.9,
       "text": "Woher weißt du , wie du aussiehst ?",
+      "speaker": 0
+     },
+     {
+      "start": 5.72,
+      "end": 7.62,
+      "text": "Du bist ein Abenteurer, Frank.",
       "speaker": 1
      },
      {
-      "start": 7.46,
-      "end": 9.36,
-      "text": "Du bist ein Abenteurer, Frank.",
-      "speaker": 2
-     },
-     {
-      "start": 10.46,
-      "end": 13.5,
+      "start": 8.72,
+      "end": 11.76,
       "text": "Du bist wie ich ein einsamer Wolf.",
-      "speaker": 3
+      "speaker": 0
      },
      {
-      "start": 15.42,
-      "end": 18.56,
-      "text": "Sagen Sie mir, wählt man sich aus, allein zu sein?",
-      "speaker": 3
+      "start": 13.68,
+      "end": 15.42,
+      "text": "Sagen Sie mir, wählt man Choose?",
+      "speaker": 1
      },
      {
-      "start": 19.58,
-      "end": 20.96,
+      "start": 15.9,
+      "end": 16.8,
+      "text": "Alleine zu sein?",
+      "speaker": 0
+     },
+     {
+      "start": 17.84,
+      "end": 19.2,
       "text": "Nein, das tut keiner.",
-      "speaker": 4
+      "speaker": 1
      },
      {
-      "start": 21.74,
-      "end": 23.82,
-      "text": "Man wählt nicht einmal aus, ein Wolf zu sein,",
-      "speaker": 3
+      "start": 20.0,
+      "end": 22.06,
+      "text": "Man wählt nicht einmal aus, ein Wolf zu sein.",
+      "speaker": 1
      },
      {
-      "start": 26.56,
-      "end": 27.46,
+      "start": 24.88,
+      "end": 25.7,
       "text": "Oder gibt es einen?",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": true
@@ -10356,300 +10356,290 @@
     "lines": [
      {
       "start": 0.0,
-      "end": 0.66,
-      "text": "aren't you?",
+      "end": 0.9,
+      "text": "oh, yeah",
       "words": [
        {
-        "w": "aren't",
+        "w": "oh,",
         "s": 0.0,
-        "e": 0.38
+        "e": 0.08
        },
        {
-        "w": "you?",
-        "s": 0.38,
-        "e": 0.66
+        "w": "yeah",
+        "s": 0.08,
+        "e": 0.46
        }
       ],
       "speaker": 0
      },
      {
       "start": 1.6,
-      "end": 2.2,
-      "text": "oh, yeah",
+      "end": 3.9,
+      "text": "How would you know look",
       "words": [
        {
-        "w": "oh,",
+        "w": "How",
         "s": 1.6,
-        "e": 1.82
+        "e": 2.16
        },
        {
-        "w": "yeah",
-        "s": 1.82,
-        "e": 2.2
+        "w": "would",
+        "s": 2.16,
+        "e": 2.46
+       },
+       {
+        "w": "you",
+        "s": 2.46,
+        "e": 2.76
+       },
+       {
+        "w": "know",
+        "s": 2.76,
+        "e": 3.12
+       },
+       {
+        "w": "look",
+        "s": 3.12,
+        "e": 3.9
        }
       ],
       "speaker": 0
      },
      {
-      "start": 3.34,
-      "end": 5.64,
-      "text": "How would you know look",
+      "start": 5.72,
+      "end": 7.62,
+      "text": "at you you're an adventurer frank",
       "words": [
        {
-        "w": "How",
-        "s": 3.34,
-        "e": 3.9
-       },
-       {
-        "w": "would",
-        "s": 3.9,
-        "e": 4.2
+        "w": "at",
+        "s": 5.72,
+        "e": 5.92
        },
        {
         "w": "you",
-        "s": 4.2,
-        "e": 4.5
+        "s": 5.92,
+        "e": 6.14
        },
        {
-        "w": "know",
-        "s": 4.5,
-        "e": 4.86
+        "w": "you're",
+        "s": 6.14,
+        "e": 6.38
        },
        {
-        "w": "look",
-        "s": 4.86,
-        "e": 5.64
+        "w": "an",
+        "s": 6.38,
+        "e": 6.48
+       },
+       {
+        "w": "adventurer",
+        "s": 6.48,
+        "e": 7.18
+       },
+       {
+        "w": "frank",
+        "s": 7.18,
+        "e": 7.62
        }
       ],
       "speaker": 1
      },
      {
-      "start": 7.46,
-      "end": 9.36,
-      "text": "at you you're an adventurer frank",
-      "words": [
-       {
-        "w": "at",
-        "s": 7.46,
-        "e": 7.66
-       },
-       {
-        "w": "you",
-        "s": 7.66,
-        "e": 7.88
-       },
-       {
-        "w": "you're",
-        "s": 7.88,
-        "e": 8.12
-       },
-       {
-        "w": "an",
-        "s": 8.12,
-        "e": 8.22
-       },
-       {
-        "w": "adventurer",
-        "s": 8.22,
-        "e": 8.92
-       },
-       {
-        "w": "frank",
-        "s": 8.92,
-        "e": 9.36
-       }
-      ],
-      "speaker": 2
-     },
-     {
-      "start": 10.46,
-      "end": 13.5,
+      "start": 8.72,
+      "end": 11.76,
       "text": "Just like me you're a lone wolf",
       "words": [
        {
         "w": "Just",
-        "s": 10.46,
-        "e": 11.02
+        "s": 8.72,
+        "e": 9.28
        },
        {
         "w": "like",
-        "s": 11.02,
-        "e": 11.24
+        "s": 9.28,
+        "e": 9.5
        },
        {
         "w": "me",
-        "s": 11.24,
-        "e": 11.46
+        "s": 9.5,
+        "e": 9.72
        },
        {
         "w": "you're",
-        "s": 11.46,
-        "e": 11.78
+        "s": 9.72,
+        "e": 10.04
        },
        {
         "w": "a",
-        "s": 11.78,
-        "e": 12.66
+        "s": 10.04,
+        "e": 10.9
        },
        {
         "w": "lone",
-        "s": 12.66,
-        "e": 12.98
+        "s": 10.9,
+        "e": 11.24
        },
        {
         "w": "wolf",
-        "s": 12.98,
-        "e": 13.5
+        "s": 11.24,
+        "e": 11.76
        }
       ],
-      "speaker": 3
+      "speaker": 0
      },
      {
-      "start": 15.42,
-      "end": 18.56,
-      "text": "Tell me does one choose Choose to be alone?",
+      "start": 13.68,
+      "end": 15.42,
+      "text": "Tell me does one choose Choose?",
       "words": [
        {
         "w": "Tell",
-        "s": 15.42,
-        "e": 15.7
+        "s": 13.68,
+        "e": 13.96
        },
        {
         "w": "me",
-        "s": 15.7,
-        "e": 15.82
+        "s": 13.96,
+        "e": 14.08
        },
        {
         "w": "does",
-        "s": 15.82,
-        "e": 16.0
+        "s": 14.08,
+        "e": 14.26
        },
        {
         "w": "one",
-        "s": 16.0,
-        "e": 16.24
+        "s": 14.26,
+        "e": 14.5
        },
        {
         "w": "choose",
-        "s": 16.24,
-        "e": 16.98
+        "s": 14.5,
+        "e": 15.24
        },
        {
-        "w": "Choose",
-        "s": 16.98,
-        "e": 17.16
-       },
+        "w": "Choose?",
+        "s": 15.24,
+        "e": 15.42
+       }
+      ],
+      "speaker": 1
+     },
+     {
+      "start": 15.9,
+      "end": 16.8,
+      "text": "To be alone?",
+      "words": [
        {
-        "w": "to",
-        "s": 17.16,
-        "e": 17.76
+        "w": "To",
+        "s": 15.9,
+        "e": 16.38
        },
        {
         "w": "be",
-        "s": 17.76,
-        "e": 18.28
+        "s": 16.38,
+        "e": 16.56
        },
        {
         "w": "alone?",
-        "s": 18.28,
-        "e": 18.56
+        "s": 16.56,
+        "e": 16.8
        }
       ],
-      "speaker": 3
+      "speaker": 0
      },
      {
-      "start": 19.58,
-      "end": 20.96,
+      "start": 17.84,
+      "end": 19.2,
       "text": "No, one doesn't.",
       "words": [
        {
         "w": "No,",
-        "s": 19.58,
-        "e": 20.06
+        "s": 17.84,
+        "e": 18.32
        },
        {
         "w": "one",
-        "s": 20.34,
-        "e": 20.5
+        "s": 18.6,
+        "e": 18.76
        },
        {
         "w": "doesn't.",
-        "s": 20.5,
-        "e": 20.96
+        "s": 18.76,
+        "e": 19.2
        }
       ],
-      "speaker": 4
+      "speaker": 1
      },
      {
-      "start": 21.74,
-      "end": 23.82,
-      "text": "One doesn't even choose to be a wolf,",
+      "start": 20.0,
+      "end": 22.06,
+      "text": "One doesn't even choose to be a wolf.",
       "words": [
        {
         "w": "One",
-        "s": 21.74,
-        "e": 22.22
+        "s": 20.0,
+        "e": 20.48
        },
        {
         "w": "doesn't",
-        "s": 22.22,
-        "e": 22.46
+        "s": 20.48,
+        "e": 20.72
        },
        {
         "w": "even",
-        "s": 22.46,
-        "e": 22.6
+        "s": 20.72,
+        "e": 20.86
        },
        {
         "w": "choose",
-        "s": 22.6,
-        "e": 22.92
+        "s": 20.86,
+        "e": 21.2
        },
        {
         "w": "to",
-        "s": 22.92,
-        "e": 23.28
+        "s": 21.2,
+        "e": 21.54
        },
        {
         "w": "be",
-        "s": 23.28,
-        "e": 23.42
+        "s": 21.54,
+        "e": 21.68
        },
        {
         "w": "a",
-        "s": 23.42,
-        "e": 23.58
+        "s": 21.68,
+        "e": 21.84
        },
        {
-        "w": "wolf,",
-        "s": 23.58,
-        "e": 23.82
+        "w": "wolf.",
+        "s": 21.84,
+        "e": 22.06
        }
       ],
-      "speaker": 3
+      "speaker": 1
      },
      {
-      "start": 26.56,
-      "end": 27.46,
-      "text": "or does one?",
+      "start": 24.88,
+      "end": 25.7,
+      "text": "Or does one?",
       "words": [
        {
-        "w": "or",
-        "s": 26.56,
-        "e": 27.02
+        "w": "Or",
+        "s": 24.88,
+        "e": 25.28
        },
        {
         "w": "does",
-        "s": 27.02,
-        "e": 27.22
+        "s": 25.28,
+        "e": 25.48
        },
        {
         "w": "one?",
-        "s": 27.22,
-        "e": 27.46
+        "s": 25.48,
+        "e": 25.7
        }
       ],
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -10658,57 +10648,57 @@
     "lines": [
      {
       "start": 0.0,
-      "end": 0.66,
-      "text": "¿No es así?",
-      "speaker": 0
-     },
-     {
-      "start": 1.6,
-      "end": 2.2,
+      "end": 0.9,
       "text": "Oh, sí que sí.",
       "speaker": 0
      },
      {
-      "start": 3.34,
-      "end": 5.64,
+      "start": 1.6,
+      "end": 3.9,
       "text": "¿Cómo sabrías que se veía",
+      "speaker": 0
+     },
+     {
+      "start": 5.72,
+      "end": 7.62,
+      "text": "en ti eres un aventurero Frank",
       "speaker": 1
      },
      {
-      "start": 7.46,
-      "end": 9.36,
-      "text": "en ti eres un aventurero Frank",
-      "speaker": 2
-     },
-     {
-      "start": 10.46,
-      "end": 13.5,
+      "start": 8.72,
+      "end": 11.76,
       "text": "Al igual que yo eres un lobo solitario.",
-      "speaker": 3
+      "speaker": 0
      },
      {
-      "start": 15.42,
-      "end": 18.56,
-      "text": "Dime, ¿se elige elegir estar solo?",
-      "speaker": 3
+      "start": 13.68,
+      "end": 15.42,
+      "text": "Dime, ¿se elige elegir?",
+      "speaker": 1
      },
      {
-      "start": 19.58,
-      "end": 20.96,
+      "start": 15.9,
+      "end": 16.8,
+      "text": "¿Para estar solo?",
+      "speaker": 0
+     },
+     {
+      "start": 17.84,
+      "end": 19.2,
       "text": "No, uno no lo hace.",
-      "speaker": 4
+      "speaker": 1
      },
      {
-      "start": 21.74,
-      "end": 23.82,
-      "text": "Uno ni siquiera elige ser un lobo,",
-      "speaker": 3
+      "start": 20.0,
+      "end": 22.06,
+      "text": "Uno ni siquiera elige ser un lobo.",
+      "speaker": 1
      },
      {
-      "start": 26.56,
-      "end": 27.46,
+      "start": 24.88,
+      "end": 25.7,
       "text": "¿O uno lo hace?",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": true
@@ -10717,57 +10707,57 @@
     "lines": [
      {
       "start": 0.0,
-      "end": 0.66,
-      "text": "Czyż nie jesteś?",
-      "speaker": 0
-     },
-     {
-      "start": 1.6,
-      "end": 2.2,
+      "end": 0.9,
       "text": "Oh, tak.",
       "speaker": 0
      },
      {
-      "start": 3.34,
-      "end": 5.64,
+      "start": 1.6,
+      "end": 3.9,
       "text": "Skąd wiesz, że wyglądasz",
+      "speaker": 0
+     },
+     {
+      "start": 5.72,
+      "end": 7.62,
+      "text": "Jesteś przygódcą, Frank.",
       "speaker": 1
      },
      {
-      "start": 7.46,
-      "end": 9.36,
-      "text": "Jesteś przygódcą, Frank.",
-      "speaker": 2
-     },
-     {
-      "start": 10.46,
-      "end": 13.5,
+      "start": 8.72,
+      "end": 11.76,
       "text": "Tak jak ja jesteś samotnym wilkiem.",
-      "speaker": 3
+      "speaker": 0
      },
      {
-      "start": 15.42,
-      "end": 18.56,
-      "text": "Powiedz mi, czy ktoś wybiera wybór być sam?",
-      "speaker": 3
+      "start": 13.68,
+      "end": 15.42,
+      "text": "Powiedz mi, czy ktoś wybiera Choose?",
+      "speaker": 1
      },
      {
-      "start": 19.58,
-      "end": 20.96,
+      "start": 15.9,
+      "end": 16.8,
+      "text": "By być sama?",
+      "speaker": 0
+     },
+     {
+      "start": 17.84,
+      "end": 19.2,
       "text": "Nie, nikt tego nie robi.",
-      "speaker": 4
+      "speaker": 1
      },
      {
-      "start": 21.74,
-      "end": 23.82,
-      "text": "Człowiek nawet nie chce być wilkiem.",
-      "speaker": 3
+      "start": 20.0,
+      "end": 22.06,
+      "text": "Człowiek nawet nie decyduje się być wilkiem.",
+      "speaker": 1
      },
      {
-      "start": 26.56,
-      "end": 27.46,
-      "text": "czy też jeden?",
-      "speaker": 5
+      "start": 24.88,
+      "end": 25.7,
+      "text": "A może tak?",
+      "speaker": 0
      }
     ],
     "mt": true
@@ -10776,57 +10766,57 @@
     "lines": [
      {
       "start": 0.0,
-      "end": 0.66,
-      "text": "Ви ж так не думаєте?",
-      "speaker": 0
-     },
-     {
-      "start": 1.6,
-      "end": 2.2,
+      "end": 0.9,
       "text": "О, так.",
       "speaker": 0
      },
      {
-      "start": 3.34,
-      "end": 5.64,
+      "start": 1.6,
+      "end": 3.9,
       "text": "Як ви могли б знати виглядати",
+      "speaker": 0
+     },
+     {
+      "start": 5.72,
+      "end": 7.62,
+      "text": "У тебе ви авантюрист, Фрэнк.",
       "speaker": 1
      },
      {
-      "start": 7.46,
-      "end": 9.36,
-      "text": "У тебе ви авантюрист, Фрэнк.",
-      "speaker": 2
-     },
-     {
-      "start": 10.46,
-      "end": 13.5,
+      "start": 8.72,
+      "end": 11.76,
       "text": "Як і я, ти - самотній вовк.",
-      "speaker": 3
+      "speaker": 0
      },
      {
-      "start": 15.42,
-      "end": 18.56,
-      "text": "Скажіть мені, чи вибираєте Вибрати бути один?",
-      "speaker": 3
+      "start": 13.68,
+      "end": 15.42,
+      "text": "Скажіть мені, чи вибирають вибрати?",
+      "speaker": 1
      },
      {
-      "start": 19.58,
-      "end": 20.96,
+      "start": 15.9,
+      "end": 16.8,
+      "text": "Бути один?",
+      "speaker": 0
+     },
+     {
+      "start": 17.84,
+      "end": 19.2,
       "text": "Ні, ніхто не знає.",
-      "speaker": 4
+      "speaker": 1
      },
      {
-      "start": 21.74,
-      "end": 23.82,
-      "text": "Ви навіть не вибираєте бути вовком,",
-      "speaker": 3
+      "start": 20.0,
+      "end": 22.06,
+      "text": "Ви навіть не вибираєте бути вовком.",
+      "speaker": 1
      },
      {
-      "start": 26.56,
-      "end": 27.46,
-      "text": "чи є один?",
-      "speaker": 5
+      "start": 24.88,
+      "end": 25.7,
+      "text": "Або це так?",
+      "speaker": 0
      }
     ],
     "mt": true
@@ -10835,7 +10825,7 @@
   "sourceHash": "6de2576a069b",
   "user": false,
   "origLang": "en",
-  "speakers": 6,
+  "speakers": 2,
   "pipeline": 3
  },
  {
@@ -10857,11 +10847,11 @@
   },
   "src": "library/clips/cosmos-02.mp4",
   "poster": "library/clips/cosmos-02.jpg",
-  "duration": 26.74,
+  "duration": 26.76,
   "credit": "Cosmos Laundromat © Blender Foundation | gooseberry.blender.org | CC BY-SA 4.0",
   "license": "CC BY-SA 4.0",
   "sourceUrl": "https://gooseberry.blender.org",
-  "from": 218.27,
+  "from": 218.25,
   "voiceRemoval": "Demucs",
   "langs": {
    "de": {
@@ -10873,64 +10863,70 @@
       "speaker": 0
      },
      {
-      "start": 0.62,
-      "end": 1.22,
-      "text": "Victor, Victor.",
+      "start": 0.64,
+      "end": 1.54,
+      "text": "- Ich weiß.",
+      "speaker": 0
+     },
+     {
+      "start": 1.24,
+      "end": 2.14,
+      "text": "- Ich weiß.",
       "speaker": 0
      },
      {
       "start": 1.6,
-      "end": 4.06,
+      "end": 4.08,
       "text": "Ich weiß nicht, worüber du redest, aber ich bin...",
       "speaker": 1
      },
      {
-      "start": 4.06,
-      "end": 6.8,
+      "start": 4.08,
+      "end": 6.82,
       "text": "Nur ein Schaf, das sich um seine eigenen Angelegenheiten kümmert.",
       "speaker": 1
      },
      {
-      "start": 8.18,
-      "end": 10.34,
-      "text": "Ich schlage vor, dass du das Gleiche tust.",
+      "start": 8.04,
+      "end": 10.36,
+      "text": "Und ich schlage vor, dass du das Gleiche tust.",
       "speaker": 1
      },
      {
-      "start": 11.08,
-      "end": 12.92,
+      "start": 11.06,
+      "end": 12.94,
       "text": "Nein, nein, nein, nein, Frank, warte, warte, warte.",
-      "speaker": 2
+      "speaker": 1
      },
      {
-      "start": 13.58,
-      "end": 14.48,
+      "start": 13.54,
+      "end": 14.44,
       "text": "- Nein, ich weiß nicht.",
-      "speaker": 3
+      "speaker": 0
      },
      {
-      "start": 14.34,
-      "end": 16.94,
+      "start": 14.36,
+      "end": 16.96,
       "text": "Das ist nicht der Weg. Geben Sie mir einen.",
-      "speaker": 4
+      "speaker": 0
      },
      {
-      "start": 16.94,
-      "end": 20.72,
+      "start": 16.96,
+      "end": 20.74,
       "text": "Eine Minute deiner wertvollen Zeit",
       "speaker": 0
      },
      {
-      "start": 20.72,
-      "end": 25.14,
+      "start": 20.74,
+      "end": 25.16,
       "text": "Zeit ja , gib mir nur eine Minute",
       "speaker": 0
      },
      {
-      "start": 25.14,
-      "end": 26.74,
+      "start": 25.16,
+      "end": 26.76,
       "text": "Du hättest noch eine Minute Zeit, oder?",
-      "speaker": 4
+      "speaker": 0
      }
     ],
     "mt": true
@@ -10945,405 +10941,418 @@
        {
         "w": "Hector.",
         "s": 0.0,
-        "e": 0.28
+        "e": 0.3
        }
       ],
       "speaker": 0
      },
      {
-      "start": 0.62,
-      "end": 1.22,
-      "text": "Victor, Victor.",
+      "start": 0.64,
+      "end": 1.54,
+      "text": "Victor.",
       "words": [
        {
-        "w": "Victor,",
-        "s": 0.62,
-        "e": 0.74
-       },
+        "w": "Victor.",
+        "s": 0.64,
+        "e": 0.78
+       }
+      ],
+      "speaker": 0
+     },
+     {
+      "start": 1.24,
+      "end": 2.14,
+      "text": "Victor.",
+      "words": [
        {
         "w": "Victor.",
-        "s": 1.06,
-        "e": 1.22
+        "s": 1.24,
+        "e": 1.32
        }
       ],
       "speaker": 0
      },
      {
       "start": 1.6,
-      "end": 4.06,
+      "end": 4.08,
       "text": "I don't know what you're on about, but I'm",
       "words": [
        {
         "w": "I",
         "s": 1.6,
-        "e": 1.78
+        "e": 1.8
        },
        {
         "w": "don't",
-        "s": 1.78,
-        "e": 1.96
+        "s": 1.8,
+        "e": 1.98
        },
        {
         "w": "know",
-        "s": 1.96,
-        "e": 2.14
+        "s": 1.98,
+        "e": 2.16
        },
        {
         "w": "what",
-        "s": 2.14,
-        "e": 2.34
+        "s": 2.16,
+        "e": 2.36
        },
        {
         "w": "you're",
-        "s": 2.34,
-        "e": 2.56
+        "s": 2.36,
+        "e": 2.58
        },
        {
         "w": "on",
-        "s": 2.56,
-        "e": 2.72
+        "s": 2.58,
+        "e": 2.76
        },
        {
         "w": "about,",
-        "s": 2.72,
+        "s": 2.76,
         "e": 3.08
        },
        {
         "w": "but",
-        "s": 3.26,
-        "e": 3.34
+        "s": 3.28,
+        "e": 3.36
        },
        {
         "w": "I'm",
-        "s": 3.34,
-        "e": 4.06
+        "s": 3.36,
+        "e": 4.08
        }
       ],
       "speaker": 1
      },
      {
-      "start": 4.06,
-      "end": 6.8,
+      "start": 4.08,
+      "end": 6.82,
       "text": "just a sheep minding its own business.",
       "words": [
        {
         "w": "just",
-        "s": 4.06,
-        "e": 4.38
+        "s": 4.08,
+        "e": 4.4
        },
        {
         "w": "a",
-        "s": 4.38,
-        "e": 4.72
+        "s": 4.4,
+        "e": 4.74
        },
        {
         "w": "sheep",
-        "s": 4.72,
-        "e": 5.12
+        "s": 4.74,
+        "e": 5.14
        },
        {
         "w": "minding",
-        "s": 5.12,
-        "e": 5.82
+        "s": 5.14,
+        "e": 5.84
        },
        {
         "w": "its",
-        "s": 5.82,
-        "e": 5.98
+        "s": 5.84,
+        "e": 6.0
        },
        {
         "w": "own",
-        "s": 5.98,
-        "e": 6.2
+        "s": 6.0,
+        "e": 6.22
        },
        {
         "w": "business.",
-        "s": 6.2,
-        "e": 6.8
+        "s": 6.22,
+        "e": 6.82
        }
       ],
       "speaker": 1
      },
      {
-      "start": 8.18,
-      "end": 10.34,
-      "text": "I suggest you do the same.",
+      "start": 8.04,
+      "end": 10.36,
+      "text": "And I suggest you do the same.",
       "words": [
        {
+        "w": "And",
+        "s": 8.04,
+        "e": 8.52
+       },
+       {
         "w": "I",
-        "s": 8.18,
-        "e": 8.66
+        "s": 8.52,
+        "e": 8.68
        },
        {
         "w": "suggest",
-        "s": 8.66,
-        "e": 9.14
+        "s": 8.68,
+        "e": 9.18
        },
        {
         "w": "you",
-        "s": 9.14,
-        "e": 9.7
+        "s": 9.18,
+        "e": 9.72
        },
        {
         "w": "do",
-        "s": 9.7,
-        "e": 9.88
+        "s": 9.72,
+        "e": 9.9
        },
        {
         "w": "the",
-        "s": 9.88,
-        "e": 10.08
+        "s": 9.9,
+        "e": 10.1
        },
        {
         "w": "same.",
-        "s": 10.08,
-        "e": 10.34
+        "s": 10.1,
+        "e": 10.36
        }
       ],
       "speaker": 1
      },
      {
-      "start": 11.08,
-      "end": 12.92,
+      "start": 11.06,
+      "end": 12.94,
       "text": "No, no, no, no, Frank, wait, wait, wait.",
       "words": [
        {
         "w": "No,",
-        "s": 11.08,
-        "e": 11.28
+        "s": 11.06,
+        "e": 11.3
        },
        {
         "w": "no,",
-        "s": 11.56,
-        "e": 11.7
+        "s": 11.58,
+        "e": 11.72
        },
        {
         "w": "no,",
-        "s": 11.74,
-        "e": 11.86
+        "s": 11.76,
+        "e": 11.88
        },
        {
         "w": "no,",
-        "s": 11.86,
-        "e": 11.94
+        "s": 11.88,
+        "e": 11.96
        },
        {
         "w": "Frank,",
         "s": 12.02,
-        "e": 12.2
+        "e": 12.24
        },
        {
         "w": "wait,",
-        "s": 12.38,
+        "s": 12.4,
         "e": 12.52
        },
        {
         "w": "wait,",
-        "s": 12.64,
-        "e": 12.82
+        "s": 12.66,
+        "e": 12.84
        },
        {
         "w": "wait.",
-        "s": 12.82,
-        "e": 12.92
+        "s": 12.84,
+        "e": 12.94
        }
       ],
-      "speaker": 2
+      "speaker": 1
      },
      {
-      "start": 13.58,
-      "end": 14.48,
+      "start": 13.54,
+      "end": 14.44,
       "text": "No,",
       "words": [
        {
         "w": "No,",
-        "s": 13.58,
-        "e": 13.82
+        "s": 13.54,
+        "e": 13.84
        }
       ],
-      "speaker": 3
+      "speaker": 0
      },
      {
-      "start": 14.34,
-      "end": 16.94,
+      "start": 14.36,
+      "end": 16.96,
       "text": "this is not the way. just give me one",
       "words": [
        {
         "w": "this",
-        "s": 14.34,
-        "e": 14.5
+        "s": 14.36,
+        "e": 14.52
        },
        {
         "w": "is",
-        "s": 14.5,
-        "e": 14.62
+        "s": 14.52,
+        "e": 14.64
        },
        {
         "w": "not",
-        "s": 14.62,
-        "e": 14.78
+        "s": 14.64,
+        "e": 14.8
        },
        {
         "w": "the",
-        "s": 14.78,
-        "e": 15.82
+        "s": 14.8,
+        "e": 15.84
        },
        {
         "w": "way.",
-        "s": 15.82,
-        "e": 16.0
+        "s": 15.84,
+        "e": 16.02
        },
        {
         "w": "just",
-        "s": 16.0,
-        "e": 16.42
+        "s": 16.02,
+        "e": 16.44
        },
        {
         "w": "give",
-        "s": 16.42,
-        "e": 16.56
+        "s": 16.44,
+        "e": 16.58
        },
        {
         "w": "me",
-        "s": 16.56,
+        "s": 16.58,
         "e": 16.66
        },
        {
         "w": "one",
         "s": 16.66,
-        "e": 16.94
+        "e": 16.96
        }
       ],
-      "speaker": 4
+      "speaker": 0
      },
      {
-      "start": 16.94,
-      "end": 20.72,
+      "start": 16.96,
+      "end": 20.74,
       "text": "minute of your precious time precious",
       "words": [
        {
         "w": "minute",
-        "s": 16.94,
-        "e": 17.9
+        "s": 16.96,
+        "e": 17.92
        },
        {
         "w": "of",
-        "s": 17.9,
-        "e": 18.1
+        "s": 17.92,
+        "e": 18.12
        },
        {
         "w": "your",
-        "s": 18.1,
-        "e": 18.22
+        "s": 18.12,
+        "e": 18.24
        },
        {
         "w": "precious",
-        "s": 18.22,
-        "e": 18.54
+        "s": 18.24,
+        "e": 18.56
        },
        {
         "w": "time",
-        "s": 18.54,
-        "e": 19.06
+        "s": 18.56,
+        "e": 19.08
        },
        {
         "w": "precious",
-        "s": 19.06,
-        "e": 20.72
+        "s": 19.08,
+        "e": 20.74
        }
       ],
       "speaker": 0
      },
      {
-      "start": 20.72,
-      "end": 25.14,
+      "start": 20.74,
+      "end": 25.16,
       "text": "time yeah just give me one minute",
       "words": [
        {
         "w": "time",
-        "s": 20.72,
-        "e": 21.74
+        "s": 20.74,
+        "e": 21.76
        },
        {
         "w": "yeah",
-        "s": 21.74,
-        "e": 23.9
+        "s": 21.76,
+        "e": 23.92
        },
        {
         "w": "just",
-        "s": 23.9,
-        "e": 24.06
+        "s": 23.92,
+        "e": 24.08
        },
        {
         "w": "give",
-        "s": 24.06,
-        "e": 24.2
+        "s": 24.08,
+        "e": 24.22
        },
        {
         "w": "me",
-        "s": 24.2,
-        "e": 24.3
+        "s": 24.22,
+        "e": 24.32
        },
        {
         "w": "one",
-        "s": 24.3,
-        "e": 24.64
+        "s": 24.32,
+        "e": 24.66
        },
        {
         "w": "minute",
-        "s": 24.64,
-        "e": 25.14
+        "s": 24.66,
+        "e": 25.16
        }
       ],
       "speaker": 0
      },
      {
-      "start": 25.14,
-      "end": 26.74,
+      "start": 25.16,
+      "end": 26.76,
       "text": "you would have one more minute wouldn't you",
       "words": [
        {
         "w": "you",
-        "s": 25.14,
-        "e": 26.06
+        "s": 25.16,
+        "e": 26.08
        },
        {
         "w": "would",
-        "s": 26.06,
-        "e": 26.16
+        "s": 26.08,
+        "e": 26.18
        },
        {
         "w": "have",
-        "s": 26.16,
-        "e": 26.32
+        "s": 26.18,
+        "e": 26.34
        },
        {
         "w": "one",
-        "s": 26.32,
-        "e": 26.7
+        "s": 26.34,
+        "e": 26.72
        },
        {
         "w": "more",
-        "s": 26.7,
-        "e": 26.74
+        "s": 26.72,
+        "e": 26.76
        },
        {
         "w": "minute",
-        "s": 26.92,
-        "e": 26.74
+        "s": 26.94,
+        "e": 26.76
        },
        {
         "w": "wouldn't",
-        "s": 27.18,
-        "e": 26.74
+        "s": 27.2,
+        "e": 26.76
        },
        {
         "w": "you",
-        "s": 27.48,
-        "e": 26.74
+        "s": 27.5,
+        "e": 26.76
        }
       ],
-      "speaker": 4
+      "speaker": 0
      }
     ],
     "mt": false
@@ -11357,64 +11366,70 @@
       "speaker": 0
      },
      {
-      "start": 0.62,
-      "end": 1.22,
-      "text": "Víctor, Víctor.",
+      "start": 0.64,
+      "end": 1.54,
+      "text": "Víctor, ¿qué quieres decir?",
+      "speaker": 0
+     },
+     {
+      "start": 1.24,
+      "end": 2.14,
+      "text": "Víctor, ¿qué quieres decir?",
       "speaker": 0
      },
      {
       "start": 1.6,
-      "end": 4.06,
+      "end": 4.08,
       "text": "No sé de qué estás hablando, pero estoy",
       "speaker": 1
      },
      {
-      "start": 4.06,
-      "end": 6.8,
+      "start": 4.08,
+      "end": 6.82,
       "text": "Sólo una oveja que se ocupa de sus propios asuntos.",
       "speaker": 1
      },
      {
-      "start": 8.18,
-      "end": 10.34,
-      "text": "Te sugiero que hagas lo mismo.",
+      "start": 8.04,
+      "end": 10.36,
+      "text": "Y te sugiero que hagas lo mismo.",
       "speaker": 1
      },
      {
-      "start": 11.08,
-      "end": 12.92,
+      "start": 11.06,
+      "end": 12.94,
       "text": "No, no, no, no, Frank, espera, espera, espera.",
-      "speaker": 2
+      "speaker": 1
      },
      {
-      "start": 13.58,
-      "end": 14.48,
+      "start": 13.54,
+      "end": 14.44,
       "text": "No es así.",
-      "speaker": 3
+      "speaker": 0
      },
      {
-      "start": 14.34,
-      "end": 16.94,
+      "start": 14.36,
+      "end": 16.96,
       "text": "Este no es el camino. Sólo dame uno.",
-      "speaker": 4
+      "speaker": 0
      },
      {
-      "start": 16.94,
-      "end": 20.72,
+      "start": 16.96,
+      "end": 20.74,
       "text": "minuto de tu precioso tiempo precioso",
       "speaker": 0
      },
      {
-      "start": 20.72,
-      "end": 25.14,
+      "start": 20.74,
+      "end": 25.16,
       "text": "tiempo sí sólo dame un minuto",
       "speaker": 0
      },
      {
-      "start": 25.14,
-      "end": 26.74,
+      "start": 25.16,
+      "end": 26.76,
       "text": "Tendrías un minuto más, ¿no?",
-      "speaker": 4
+      "speaker": 0
      }
     ],
     "mt": true
@@ -11428,64 +11443,70 @@
       "speaker": 0
      },
      {
-      "start": 0.62,
-      "end": 1.22,
-      "text": "Victor, Victor.",
+      "start": 0.64,
+      "end": 1.54,
+      "text": "Wiktora.",
+      "speaker": 0
+     },
+     {
+      "start": 1.24,
+      "end": 2.14,
+      "text": "Wiktora.",
       "speaker": 0
      },
      {
       "start": 1.6,
-      "end": 4.06,
+      "end": 4.08,
       "text": "Nie wiem, o czym mówisz, ale...",
       "speaker": 1
      },
      {
-      "start": 4.06,
-      "end": 6.8,
+      "start": 4.08,
+      "end": 6.82,
       "text": "Tylko owca zajmująca się swoimi sprawami.",
       "speaker": 1
      },
      {
-      "start": 8.18,
-      "end": 10.34,
+      "start": 8.04,
+      "end": 10.36,
       "text": "Sugeruję, żebyś zrobił to samo.",
       "speaker": 1
      },
      {
-      "start": 11.08,
-      "end": 12.92,
+      "start": 11.06,
+      "end": 12.94,
       "text": "Nie, nie, nie, nie, Frank, zaczekaj, zaczekaj, zaczekaj.",
-      "speaker": 2
+      "speaker": 1
      },
      {
-      "start": 13.58,
-      "end": 14.48,
+      "start": 13.54,
+      "end": 14.44,
       "text": "- Nie, nie.",
-      "speaker": 3
+      "speaker": 0
      },
      {
-      "start": 14.34,
-      "end": 16.94,
+      "start": 14.36,
+      "end": 16.96,
       "text": "To nie jest droga. Daj mi jedną.",
-      "speaker": 4
+      "speaker": 0
      },
      {
-      "start": 16.94,
-      "end": 20.72,
+      "start": 16.96,
+      "end": 20.74,
       "text": "Minutę twojego cennego czasu",
       "speaker": 0
      },
      {
-      "start": 20.72,
-      "end": 25.14,
+      "start": 20.74,
+      "end": 25.16,
       "text": "Tak, daj mi minutę.",
       "speaker": 0
      },
      {
-      "start": 25.14,
-      "end": 26.74,
+      "start": 25.16,
+      "end": 26.76,
       "text": "Masz jeszcze minutę, prawda?",
-      "speaker": 4
+      "speaker": 0
      }
     ],
     "mt": true
@@ -11499,64 +11520,70 @@
       "speaker": 0
      },
      {
-      "start": 0.62,
-      "end": 1.22,
-      "text": "Віктор, Віктор.",
+      "start": 0.64,
+      "end": 1.54,
+      "text": "Віктора.",
+      "speaker": 0
+     },
+     {
+      "start": 1.24,
+      "end": 2.14,
+      "text": "Віктора.",
       "speaker": 0
      },
      {
       "start": 1.6,
-      "end": 4.06,
+      "end": 4.08,
       "text": "Я не знаю, про що ти говориш, але я...",
       "speaker": 1
      },
      {
-      "start": 4.06,
-      "end": 6.8,
+      "start": 4.08,
+      "end": 6.82,
       "text": "Просто вівча, яка дбає про власні справи.",
       "speaker": 1
      },
      {
-      "start": 8.18,
-      "end": 10.34,
-      "text": "Я рекомендую вам зробити те ж саме.",
+      "start": 8.04,
+      "end": 10.36,
+      "text": "І я пропоную вам зробити те ж саме.",
       "speaker": 1
      },
      {
-      "start": 11.08,
-      "end": 12.92,
+      "start": 11.06,
+      "end": 12.94,
       "text": "Не, не, не, не, Френк, чекай, чекай, чекай.",
-      "speaker": 2
+      "speaker": 1
      },
      {
-      "start": 13.58,
-      "end": 14.48,
+      "start": 13.54,
+      "end": 14.44,
       "text": "Ні, ні.",
-      "speaker": 3
+      "speaker": 0
      },
      {
-      "start": 14.34,
-      "end": 16.94,
+      "start": 14.36,
+      "end": 16.96,
       "text": "Це не шлях. Просто дай мені один.",
-      "speaker": 4
+      "speaker": 0
      },
      {
-      "start": 16.94,
-      "end": 20.72,
+      "start": 16.96,
+      "end": 20.74,
       "text": "хвилину вашого дорогоцінного часу дорогоцінний",
       "speaker": 0
      },
      {
-      "start": 20.72,
-      "end": 25.14,
+      "start": 20.74,
+      "end": 25.16,
       "text": "Так, дай мені хвилину.",
       "speaker": 0
      },
      {
-      "start": 25.14,
-      "end": 26.74,
+      "start": 25.16,
+      "end": 26.76,
       "text": "Ви б мали ще одну хвилину, чи не так?",
-      "speaker": 4
+      "speaker": 0
      }
     ],
     "mt": true
@@ -11565,7 +11592,7 @@
   "sourceHash": "6de2576a069b",
   "user": false,
   "origLang": "en",
-  "speakers": 5,
+  "speakers": 2,
   "pipeline": 3
  },
  {
@@ -11587,74 +11614,68 @@
   },
   "src": "library/clips/cosmos-03.mp4",
   "poster": "library/clips/cosmos-03.jpg",
-  "duration": 34.29,
+  "duration": 30.45,
   "credit": "Cosmos Laundromat © Blender Foundation | gooseberry.blender.org | CC BY-SA 4.0",
   "license": "CC BY-SA 4.0",
   "sourceUrl": "https://gooseberry.blender.org",
-  "from": 272.32,
+  "from": 268.52,
   "voiceRemoval": "Demucs",
   "langs": {
    "de": {
     "lines": [
      {
-      "start": 0.0,
-      "end": 1.6,
+      "start": 1.6,
+      "end": 5.4,
       "text": "Ah , du wirst es nicht bereuen , die Abenteuer du",
       "speaker": 0
      },
      {
-      "start": 1.6,
-      "end": 5.6,
+      "start": 5.4,
+      "end": 9.4,
       "text": "Du wirst alle Leben haben, die du dir gewünscht hast.",
-      "speaker": 1
+      "speaker": 0
      },
      {
-      "start": 5.6,
-      "end": 9.52,
+      "start": 9.4,
+      "end": 13.32,
       "text": "Alles, was du hier vermisst hast.",
-      "speaker": 1
+      "speaker": 0
      },
      {
-      "start": 9.52,
-      "end": 13.38,
+      "start": 13.32,
+      "end": 17.18,
       "text": "Das ist das beste Produkt, das wir haben.",
-      "speaker": 1
+      "speaker": 0
      },
      {
-      "start": 14.54,
-      "end": 19.02,
-      "text": "Variable Drehgeschwindigkeit, exzellente Sturzleistung in einer Hand",
-      "speaker": 1
+      "start": 18.26,
+      "end": 21.72,
+      "text": "Variable Drehgeschwindigkeit, exzellente Sturzleistung in einem",
+      "speaker": 0
      },
      {
-      "start": 19.02,
-      "end": 20.64,
-      "text": "Gerät, klingend sauber.",
-      "speaker": 2
+      "start": 21.72,
+      "end": 23.48,
+      "text": "Handliches Gerät.",
+      "speaker": 0
      },
      {
-      "start": 24.75,
-      "end": 25.65,
+      "start": 23.82,
+      "end": 24.42,
+      "text": "Schwiegend sauber.",
+      "speaker": 0
+     },
+     {
+      "start": 28.43,
+      "end": 29.33,
       "text": "- Ja, aber...",
-      "speaker": 3
+      "speaker": 1
      },
      {
-      "start": 25.55,
-      "end": 27.59,
+      "start": 29.37,
+      "end": 30.45,
       "text": "Ich hoffe, das ist gut.",
-      "speaker": 4
-     },
-     {
-      "start": 28.79,
-      "end": 32.69,
-      "text": "Es dauerte jahrelang, um das Seil zu binden.",
-      "speaker": 4
-     },
-     {
-      "start": 32.69,
-      "end": 34.17,
-      "text": "Meine verdammten Hoes.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": true
@@ -11662,384 +11683,316 @@
    "en": {
     "lines": [
      {
-      "start": 0.0,
-      "end": 1.6,
+      "start": 1.6,
+      "end": 5.4,
       "text": "ah you will not regret this the adventures you",
       "words": [
        {
         "w": "ah",
-        "s": 0.0,
-        "e": -1.82
+        "s": 1.6,
+        "e": 1.98
        },
        {
         "w": "you",
-        "s": 0.0,
-        "e": -1.54
+        "s": 1.98,
+        "e": 2.26
        },
        {
         "w": "will",
-        "s": 0.0,
-        "e": -1.3
+        "s": 2.26,
+        "e": 2.5
        },
        {
         "w": "not",
-        "s": 0.0,
-        "e": -1.08
+        "s": 2.5,
+        "e": 2.7
        },
        {
         "w": "regret",
-        "s": 0.0,
-        "e": -0.72
+        "s": 2.7,
+        "e": 3.08
        },
        {
         "w": "this",
-        "s": 0.0,
-        "e": -0.34
+        "s": 3.08,
+        "e": 3.46
        },
        {
         "w": "the",
-        "s": 0.0,
-        "e": 0.52
+        "s": 3.46,
+        "e": 4.32
        },
        {
         "w": "adventures",
-        "s": 0.52,
-        "e": 1.24
+        "s": 4.32,
+        "e": 5.04
        },
        {
         "w": "you",
-        "s": 1.24,
-        "e": 1.6
+        "s": 5.04,
+        "e": 5.4
        }
       ],
       "speaker": 0
      },
      {
-      "start": 1.6,
-      "end": 5.6,
+      "start": 5.4,
+      "end": 9.4,
       "text": "will have all the lives you ever wanted",
       "words": [
        {
         "w": "will",
-        "s": 1.6,
-        "e": 1.78
+        "s": 5.4,
+        "e": 5.58
        },
        {
         "w": "have",
-        "s": 1.78,
-        "e": 2.14
+        "s": 5.58,
+        "e": 5.94
        },
        {
         "w": "all",
-        "s": 2.14,
-        "e": 3.66
+        "s": 5.94,
+        "e": 7.46
        },
        {
         "w": "the",
-        "s": 3.66,
-        "e": 3.86
+        "s": 7.46,
+        "e": 7.66
        },
        {
         "w": "lives",
-        "s": 3.86,
-        "e": 4.3
+        "s": 7.66,
+        "e": 8.1
        },
        {
         "w": "you",
-        "s": 4.3,
-        "e": 4.78
+        "s": 8.1,
+        "e": 8.58
        },
        {
         "w": "ever",
-        "s": 4.78,
-        "e": 5.16
+        "s": 8.58,
+        "e": 8.96
        },
        {
         "w": "wanted",
-        "s": 5.16,
-        "e": 5.6
+        "s": 8.96,
+        "e": 9.4
        }
       ],
-      "speaker": 1
+      "speaker": 0
      },
      {
-      "start": 5.6,
-      "end": 9.52,
+      "start": 9.4,
+      "end": 13.32,
       "text": "all you've been missing here",
       "words": [
        {
         "w": "all",
-        "s": 5.6,
-        "e": 7.34
+        "s": 9.4,
+        "e": 11.14
        },
        {
         "w": "you've",
-        "s": 7.34,
-        "e": 7.6
+        "s": 11.14,
+        "e": 11.4
        },
        {
         "w": "been",
-        "s": 7.6,
-        "e": 7.76
+        "s": 11.4,
+        "e": 11.56
        },
        {
         "w": "missing",
-        "s": 7.76,
-        "e": 8.12
+        "s": 11.56,
+        "e": 11.92
        },
        {
         "w": "here",
-        "s": 8.12,
-        "e": 9.52
+        "s": 11.92,
+        "e": 13.32
        }
       ],
-      "speaker": 1
+      "speaker": 0
      },
      {
-      "start": 9.52,
-      "end": 13.38,
+      "start": 13.32,
+      "end": 17.18,
       "text": "this is the best product we have in store.",
       "words": [
        {
         "w": "this",
-        "s": 9.52,
-        "e": 10.3
+        "s": 13.32,
+        "e": 14.1
        },
        {
         "w": "is",
-        "s": 10.3,
-        "e": 10.48
+        "s": 14.1,
+        "e": 14.28
        },
        {
         "w": "the",
-        "s": 10.48,
-        "e": 11.26
+        "s": 14.28,
+        "e": 15.06
        },
        {
         "w": "best",
-        "s": 11.26,
-        "e": 11.44
+        "s": 15.06,
+        "e": 15.24
        },
        {
         "w": "product",
-        "s": 11.44,
-        "e": 11.84
+        "s": 15.24,
+        "e": 15.64
        },
        {
         "w": "we",
-        "s": 11.84,
-        "e": 12.06
+        "s": 15.64,
+        "e": 15.86
        },
        {
         "w": "have",
-        "s": 12.06,
-        "e": 12.26
+        "s": 15.86,
+        "e": 16.06
        },
        {
         "w": "in",
-        "s": 12.26,
-        "e": 13.04
+        "s": 16.06,
+        "e": 16.84
        },
        {
         "w": "store.",
-        "s": 13.04,
-        "e": 13.38
+        "s": 16.84,
+        "e": 17.18
        }
       ],
-      "speaker": 1
+      "speaker": 0
      },
      {
-      "start": 14.54,
-      "end": 19.02,
-      "text": "Variable spin speed, excellent tumble performance in one handy",
+      "start": 18.26,
+      "end": 21.72,
+      "text": "Variable spin speed, excellent tumble performance in one",
       "words": [
        {
         "w": "Variable",
-        "s": 14.54,
-        "e": 15.14
+        "s": 18.26,
+        "e": 18.94
        },
        {
         "w": "spin",
-        "s": 15.14,
-        "e": 15.48
+        "s": 18.94,
+        "e": 19.28
        },
        {
         "w": "speed,",
-        "s": 15.48,
-        "e": 15.92
+        "s": 19.28,
+        "e": 19.72
        },
        {
         "w": "excellent",
-        "s": 16.16,
-        "e": 16.58
-       },
-       {
-        "w": "tumble",
-        "s": 16.58,
-        "e": 16.94
-       },
-       {
-        "w": "performance",
-        "s": 16.94,
-        "e": 17.38
-       },
-       {
-        "w": "in",
-        "s": 17.38,
-        "e": 17.68
-       },
-       {
-        "w": "one",
-        "s": 17.68,
-        "e": 17.92
-       },
-       {
-        "w": "handy",
-        "s": 17.92,
-        "e": 19.02
-       }
-      ],
-      "speaker": 1
-     },
-     {
-      "start": 19.02,
-      "end": 20.64,
-      "text": "device, squeaky clean.",
-      "words": [
-       {
-        "w": "device,",
-        "s": 19.02,
-        "e": 19.68
-       },
-       {
-        "w": "squeaky",
-        "s": 20.02,
+        "s": 19.96,
         "e": 20.38
        },
        {
-        "w": "clean.",
+        "w": "tumble",
         "s": 20.38,
-        "e": 20.64
+        "e": 20.74
+       },
+       {
+        "w": "performance",
+        "s": 20.74,
+        "e": 21.18
+       },
+       {
+        "w": "in",
+        "s": 21.18,
+        "e": 21.48
+       },
+       {
+        "w": "one",
+        "s": 21.48,
+        "e": 21.72
        }
       ],
-      "speaker": 2
+      "speaker": 0
      },
      {
-      "start": 24.75,
-      "end": 25.65,
+      "start": 21.72,
+      "end": 23.48,
+      "text": "handy device.",
+      "words": [
+       {
+        "w": "handy",
+        "s": 21.72,
+        "e": 22.82
+       },
+       {
+        "w": "device.",
+        "s": 22.82,
+        "e": 23.48
+       }
+      ],
+      "speaker": 0
+     },
+     {
+      "start": 23.82,
+      "end": 24.42,
+      "text": "Squeaky clean.",
+      "words": [
+       {
+        "w": "Squeaky",
+        "s": 23.82,
+        "e": 24.16
+       },
+       {
+        "w": "clean.",
+        "s": 24.16,
+        "e": 24.42
+       }
+      ],
+      "speaker": 0
+     },
+     {
+      "start": 28.43,
+      "end": 29.33,
       "text": "Well,",
       "words": [
        {
         "w": "Well,",
-        "s": 24.75,
-        "e": 25.03
+        "s": 28.43,
+        "e": 28.85
        }
       ],
-      "speaker": 3
+      "speaker": 1
      },
      {
-      "start": 25.55,
-      "end": 27.59,
+      "start": 29.37,
+      "end": 30.45,
       "text": "this better be good.",
       "words": [
        {
         "w": "this",
-        "s": 25.55,
-        "e": 25.63
+        "s": 29.37,
+        "e": 29.45
        },
        {
         "w": "better",
-        "s": 25.55,
-        "e": 27.09
+        "s": 29.37,
+        "e": 30.45
        },
        {
         "w": "be",
-        "s": 27.09,
-        "e": 27.29
+        "s": 30.87,
+        "e": 30.45
        },
        {
         "w": "good.",
-        "s": 27.29,
-        "e": 27.59
+        "s": 31.09,
+        "e": 30.45
        }
       ],
-      "speaker": 4
-     },
-     {
-      "start": 28.79,
-      "end": 32.69,
-      "text": "It took me ages to tie that rope with",
-      "words": [
-       {
-        "w": "It",
-        "s": 28.79,
-        "e": 29.31
-       },
-       {
-        "w": "took",
-        "s": 29.31,
-        "e": 29.53
-       },
-       {
-        "w": "me",
-        "s": 29.53,
-        "e": 29.75
-       },
-       {
-        "w": "ages",
-        "s": 29.75,
-        "e": 30.05
-       },
-       {
-        "w": "to",
-        "s": 30.05,
-        "e": 30.33
-       },
-       {
-        "w": "tie",
-        "s": 30.33,
-        "e": 30.61
-       },
-       {
-        "w": "that",
-        "s": 30.61,
-        "e": 30.89
-       },
-       {
-        "w": "rope",
-        "s": 30.89,
-        "e": 31.39
-       },
-       {
-        "w": "with",
-        "s": 31.39,
-        "e": 32.69
-       }
-      ],
-      "speaker": 4
-     },
-     {
-      "start": 32.69,
-      "end": 34.17,
-      "text": "my fucking hooves.",
-      "words": [
-       {
-        "w": "my",
-        "s": 32.69,
-        "e": 32.95
-       },
-       {
-        "w": "fucking",
-        "s": 32.95,
-        "e": 33.49
-       },
-       {
-        "w": "hooves.",
-        "s": 33.49,
-        "e": 34.17
-       }
-      ],
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -12047,64 +12000,58 @@
    "es": {
     "lines": [
      {
-      "start": 0.0,
-      "end": 1.6,
+      "start": 1.6,
+      "end": 5.4,
       "text": "Ah no se arrepentirá de esto las aventuras que usted",
       "speaker": 0
      },
      {
-      "start": 1.6,
-      "end": 5.6,
+      "start": 5.4,
+      "end": 9.4,
       "text": "Tendrás todas las vidas que siempre quisiste.",
-      "speaker": 1
+      "speaker": 0
      },
      {
-      "start": 5.6,
-      "end": 9.52,
+      "start": 9.4,
+      "end": 13.32,
       "text": "Todo lo que has estado perdiendo aquí",
-      "speaker": 1
+      "speaker": 0
      },
      {
-      "start": 9.52,
-      "end": 13.38,
+      "start": 13.32,
+      "end": 17.18,
       "text": "Este es el mejor producto que tenemos en la tienda.",
-      "speaker": 1
+      "speaker": 0
      },
      {
-      "start": 14.54,
-      "end": 19.02,
-      "text": "Variable velocidad de giro, excelente rendimiento de caída en una sola mano",
-      "speaker": 1
+      "start": 18.26,
+      "end": 21.72,
+      "text": "Variable velocidad de giro, excelente rendimiento de caída en una sola",
+      "speaker": 0
      },
      {
-      "start": 19.02,
-      "end": 20.64,
-      "text": "Dispositivo, muy limpio.",
-      "speaker": 2
+      "start": 21.72,
+      "end": 23.48,
+      "text": "dispositivo práctico.",
+      "speaker": 0
      },
      {
-      "start": 24.75,
-      "end": 25.65,
+      "start": 23.82,
+      "end": 24.42,
+      "text": "Es muy limpio.",
+      "speaker": 0
+     },
+     {
+      "start": 28.43,
+      "end": 29.33,
       "text": "Bueno, ¿qué es eso?",
-      "speaker": 3
+      "speaker": 1
      },
      {
-      "start": 25.55,
-      "end": 27.59,
+      "start": 29.37,
+      "end": 30.45,
       "text": "Espero que esto sea bueno.",
-      "speaker": 4
-     },
-     {
-      "start": 28.79,
-      "end": 32.69,
-      "text": "Me tomó años atar esa cuerda con",
-      "speaker": 4
-     },
-     {
-      "start": 32.69,
-      "end": 34.17,
-      "text": "mis malditos cascos.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": true
@@ -12112,64 +12059,58 @@
    "pl": {
     "lines": [
      {
-      "start": 0.0,
-      "end": 1.6,
+      "start": 1.6,
+      "end": 5.4,
       "text": "Nie będziesz żałował tej przygody",
       "speaker": 0
      },
      {
-      "start": 1.6,
-      "end": 5.6,
+      "start": 5.4,
+      "end": 9.4,
       "text": "Będziesz miała wszystkie życie, które kiedykolwiek chciałaś.",
-      "speaker": 1
+      "speaker": 0
      },
      {
-      "start": 5.6,
-      "end": 9.52,
+      "start": 9.4,
+      "end": 13.32,
       "text": "Wszystko, czego tu brakowało.",
-      "speaker": 1
+      "speaker": 0
      },
      {
-      "start": 9.52,
-      "end": 13.38,
+      "start": 13.32,
+      "end": 17.18,
       "text": "To najlepszy produkt, jaki mamy w magazynie.",
-      "speaker": 1
+      "speaker": 0
      },
      {
-      "start": 14.54,
-      "end": 19.02,
-      "text": "Zmienna prędkość obracania, doskonała wydajność upadku w jednej ręce",
-      "speaker": 1
+      "start": 18.26,
+      "end": 21.72,
+      "text": "Zmienna prędkość obrotu, doskonała wydajność upadku w jednym",
+      "speaker": 0
      },
      {
-      "start": 19.02,
-      "end": 20.64,
-      "text": "Urządzenie, czyste.",
-      "speaker": 2
+      "start": 21.72,
+      "end": 23.48,
+      "text": "przenośne urządzenie.",
+      "speaker": 0
      },
      {
-      "start": 24.75,
-      "end": 25.65,
+      "start": 23.82,
+      "end": 24.42,
+      "text": "Nieźle czyste.",
+      "speaker": 0
+     },
+     {
+      "start": 28.43,
+      "end": 29.33,
       "text": "No cóż.",
-      "speaker": 3
+      "speaker": 1
      },
      {
-      "start": 25.55,
-      "end": 27.59,
+      "start": 29.37,
+      "end": 30.45,
       "text": "Mam nadzieję, że będzie dobrze.",
-      "speaker": 4
-     },
-     {
-      "start": 28.79,
-      "end": 32.69,
-      "text": "To zajęło mi wieki , by przywiązać ten liny z",
-      "speaker": 4
-     },
-     {
-      "start": 32.69,
-      "end": 34.17,
-      "text": "Moje pieprzone kopce.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": true
@@ -12177,64 +12118,58 @@
    "uk": {
     "lines": [
      {
-      "start": 0.0,
-      "end": 1.6,
+      "start": 1.6,
+      "end": 5.4,
       "text": "А ви не будете жалети цього пригоди ви",
       "speaker": 0
      },
      {
-      "start": 1.6,
-      "end": 5.6,
+      "start": 5.4,
+      "end": 9.4,
       "text": "У тебе будуть всі ті життя, які ти коли-небудь хотіла.",
-      "speaker": 1
+      "speaker": 0
      },
      {
-      "start": 5.6,
-      "end": 9.52,
+      "start": 9.4,
+      "end": 13.32,
       "text": "Все, що ви тут пропустили",
-      "speaker": 1
+      "speaker": 0
      },
      {
-      "start": 9.52,
-      "end": 13.38,
+      "start": 13.32,
+      "end": 17.18,
       "text": "Це найкращий продукт, який у нас є.",
-      "speaker": 1
+      "speaker": 0
      },
      {
-      "start": 14.54,
-      "end": 19.02,
-      "text": "Перемірна швидкість обертання, відмінна ефективність падіння в одному зручному",
-      "speaker": 1
+      "start": 18.26,
+      "end": 21.72,
+      "text": "Перемірна швидкість обертання, відмінна ефективність падіння в одній",
+      "speaker": 0
      },
      {
-      "start": 19.02,
-      "end": 20.64,
-      "text": "Пристрій, чистий.",
-      "speaker": 2
+      "start": 21.72,
+      "end": 23.48,
+      "text": "зручний пристрій.",
+      "speaker": 0
      },
      {
-      "start": 24.75,
-      "end": 25.65,
+      "start": 23.82,
+      "end": 24.42,
+      "text": "Чистий, чистий.",
+      "speaker": 0
+     },
+     {
+      "start": 28.43,
+      "end": 29.33,
       "text": "Що ж,",
-      "speaker": 3
+      "speaker": 1
      },
      {
-      "start": 25.55,
-      "end": 27.59,
+      "start": 29.37,
+      "end": 30.45,
       "text": "Я сподіваюся, це буде добре.",
-      "speaker": 4
-     },
-     {
-      "start": 28.79,
-      "end": 32.69,
-      "text": "Мені знадобилося багато років, щоб прив'язати цю веревку.",
-      "speaker": 4
-     },
-     {
-      "start": 32.69,
-      "end": 34.17,
-      "text": "Мої чверті п'ятки.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": true
@@ -12243,7 +12178,7 @@
   "sourceHash": "6de2576a069b",
   "user": false,
   "origLang": "en",
-  "speakers": 6,
+  "speakers": 2,
   "pipeline": 3
  },
  {
@@ -12275,25 +12210,25 @@
    "de": {
     "lines": [
      {
-      "start": 0.14,
-      "end": 1.0,
+      "start": 0.4,
+      "end": 1.3,
       "text": "Die Zeit fliegt.",
       "speaker": 0
      },
      {
       "start": 1.6,
-      "end": 4.64,
+      "end": 4.66,
       "text": "Warte, warte, warte, warte, warte.",
       "speaker": 1
      },
      {
-      "start": 4.64,
+      "start": 4.66,
       "end": 5.58,
       "text": "Das Ding funktioniert?",
-      "speaker": 2
+      "speaker": 1
      },
      {
-      "start": 5.88,
+      "start": 5.86,
       "end": 7.62,
       "text": "Ich meine, wie mache ich das?",
       "speaker": 1
@@ -12302,37 +12237,37 @@
       "start": 7.98,
       "end": 8.58,
       "text": "- Nein, das tun Sie nicht.",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 9.26,
-      "end": 10.76,
+      "end": 10.78,
       "text": "Ich habe ihn gerade eingeschaltet.",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.88,
       "end": 13.94,
       "text": "Wann kann ich gehen?",
-      "speaker": 5
+      "speaker": 1
      },
      {
-      "start": 15.7,
-      "end": 17.92,
+      "start": 15.66,
+      "end": 17.94,
       "text": "Wir holen Sie ab.",
-      "speaker": 5
+      "speaker": 1
      },
      {
-      "start": 18.36,
-      "end": 19.26,
+      "start": 18.32,
+      "end": 19.22,
       "text": "- Keine Sorge.",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 19.14,
       "end": 20.08,
       "text": "Bleiben Sie hier.",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": true
@@ -12340,13 +12275,13 @@
    "en": {
     "lines": [
      {
-      "start": 0.14,
-      "end": 1.0,
+      "start": 0.4,
+      "end": 1.3,
       "text": "Time flies.",
       "words": [
        {
         "w": "Time",
-        "s": 0.14,
+        "s": 0.4,
         "e": 0.74
        },
        {
@@ -12359,7 +12294,7 @@
      },
      {
       "start": 1.6,
-      "end": 4.64,
+      "end": 4.66,
       "text": "Wait, wait, wait, wait, wait, wait. How does this",
       "words": [
        {
@@ -12375,26 +12310,26 @@
        {
         "w": "wait,",
         "s": 2.06,
-        "e": 2.34
+        "e": 2.36
        },
        {
         "w": "wait,",
-        "s": 2.4,
-        "e": 2.78
+        "s": 2.42,
+        "e": 2.86
        },
        {
         "w": "wait,",
-        "s": 2.78,
+        "s": 2.86,
         "e": 3.06
        },
        {
         "w": "wait.",
-        "s": 3.2,
-        "e": 3.38
+        "s": 3.14,
+        "e": 3.36
        },
        {
         "w": "How",
-        "s": 3.38,
+        "s": 3.36,
         "e": 3.98
        },
        {
@@ -12405,19 +12340,19 @@
        {
         "w": "this",
         "s": 4.34,
-        "e": 4.64
+        "e": 4.66
        }
       ],
       "speaker": 1
      },
      {
-      "start": 4.64,
+      "start": 4.66,
       "end": 5.58,
       "text": "thing work?",
       "words": [
        {
         "w": "thing",
-        "s": 4.64,
+        "s": 4.66,
         "e": 5.24
        },
        {
@@ -12426,26 +12361,26 @@
         "e": 5.58
        }
       ],
-      "speaker": 2
+      "speaker": 1
      },
      {
-      "start": 5.88,
+      "start": 5.86,
       "end": 7.62,
       "text": "I mean, how do I make it work?",
       "words": [
        {
         "w": "I",
-        "s": 5.88,
-        "e": 5.96
+        "s": 5.86,
+        "e": 5.94
        },
        {
         "w": "mean,",
-        "s": 5.88,
-        "e": 5.98
+        "s": 5.86,
+        "e": 6.0
        },
        {
         "w": "how",
-        "s": 6.32,
+        "s": 6.26,
         "e": 6.52
        },
        {
@@ -12497,11 +12432,11 @@
         "e": 8.58
        }
       ],
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 9.26,
-      "end": 10.76,
+      "end": 10.78,
       "text": "I just turned it on for you.",
       "words": [
        {
@@ -12537,10 +12472,10 @@
        {
         "w": "you.",
         "s": 10.56,
-        "e": 10.76
+        "e": 10.78
        }
       ],
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.88,
@@ -12568,16 +12503,16 @@
         "e": 13.94
        }
       ],
-      "speaker": 5
+      "speaker": 1
      },
      {
-      "start": 15.7,
-      "end": 17.92,
+      "start": 15.66,
+      "end": 17.94,
       "text": "Where can I go? We will pick you up.",
       "words": [
        {
         "w": "Where",
-        "s": 15.7,
+        "s": 15.66,
         "e": 16.18
        },
        {
@@ -12593,7 +12528,7 @@
        {
         "w": "go?",
         "s": 16.84,
-        "e": 17.12
+        "e": 17.1
        },
        {
         "w": "We",
@@ -12618,19 +12553,19 @@
        {
         "w": "up.",
         "s": 17.76,
-        "e": 17.92
+        "e": 17.94
        }
       ],
-      "speaker": 5
+      "speaker": 1
      },
      {
-      "start": 18.36,
-      "end": 19.26,
+      "start": 18.32,
+      "end": 19.22,
       "text": "Don't worry.",
       "words": [
        {
         "w": "Don't",
-        "s": 18.36,
+        "s": 18.32,
         "e": 18.48
        },
        {
@@ -12639,7 +12574,7 @@
         "e": 18.7
        }
       ],
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 19.14,
@@ -12662,7 +12597,7 @@
         "e": 20.08
        }
       ],
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -12670,25 +12605,25 @@
    "es": {
     "lines": [
      {
-      "start": 0.14,
-      "end": 1.0,
+      "start": 0.4,
+      "end": 1.3,
       "text": "El tiempo vuela.",
       "speaker": 0
      },
      {
       "start": 1.6,
-      "end": 4.64,
+      "end": 4.66,
       "text": "Espera, espera, espera, espera, espera, espera.",
       "speaker": 1
      },
      {
-      "start": 4.64,
+      "start": 4.66,
       "end": 5.58,
       "text": "¿La cosa funciona?",
-      "speaker": 2
+      "speaker": 1
      },
      {
-      "start": 5.88,
+      "start": 5.86,
       "end": 7.62,
       "text": "Quiero decir, ¿cómo hago que funcione?",
       "speaker": 1
@@ -12697,37 +12632,37 @@
       "start": 7.98,
       "end": 8.58,
       "text": "No, no lo haces.",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 9.26,
-      "end": 10.76,
+      "end": 10.78,
       "text": "Acabo de encenderlo para ti.",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.88,
       "end": 13.94,
       "text": "¿Cuándo puedo irme?",
-      "speaker": 5
+      "speaker": 1
      },
      {
-      "start": 15.7,
-      "end": 17.92,
+      "start": 15.66,
+      "end": 17.94,
       "text": "¿A dónde puedo ir?",
-      "speaker": 5
+      "speaker": 1
      },
      {
-      "start": 18.36,
-      "end": 19.26,
+      "start": 18.32,
+      "end": 19.22,
       "text": "No se preocupe.",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 19.14,
       "end": 20.08,
       "text": "Sólo quédate aquí.",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": true
@@ -12735,25 +12670,25 @@
    "pl": {
     "lines": [
      {
-      "start": 0.14,
-      "end": 1.0,
+      "start": 0.4,
+      "end": 1.3,
       "text": "Czas lata.",
       "speaker": 0
      },
      {
       "start": 1.6,
-      "end": 4.64,
+      "end": 4.66,
       "text": "Czekaj, czekaj, czekaj, czekaj, czekaj, czekaj, czekaj, czekaj, czekaj, czekaj, czekaj, czekaj, czekaj, czekaj, czekaj, czekaj, czekaj, czekaj, czekaj, czekaj.",
       "speaker": 1
      },
      {
-      "start": 4.64,
+      "start": 4.66,
       "end": 5.58,
       "text": "Czy to działa?",
-      "speaker": 2
+      "speaker": 1
      },
      {
-      "start": 5.88,
+      "start": 5.86,
       "end": 7.62,
       "text": "Jak mam to sprawić?",
       "speaker": 1
@@ -12762,37 +12697,37 @@
       "start": 7.98,
       "end": 8.58,
       "text": "- Nie, nie chcesz.",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 9.26,
-      "end": 10.76,
+      "end": 10.78,
       "text": "Włączyłem go dla ciebie.",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.88,
       "end": 13.94,
       "text": "Kiedy mogę odejść?",
-      "speaker": 5
+      "speaker": 1
      },
      {
-      "start": 15.7,
-      "end": 17.92,
+      "start": 15.66,
+      "end": 17.94,
       "text": "Gdzie mogę iść?",
-      "speaker": 5
+      "speaker": 1
      },
      {
-      "start": 18.36,
-      "end": 19.26,
+      "start": 18.32,
+      "end": 19.22,
       "text": "- Nie martw się. - Nie martw się.",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 19.14,
       "end": 20.08,
       "text": "Zostań tutaj.",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": true
@@ -12800,25 +12735,25 @@
    "uk": {
     "lines": [
      {
-      "start": 0.14,
-      "end": 1.0,
+      "start": 0.4,
+      "end": 1.3,
       "text": "Час летіть.",
       "speaker": 0
      },
      {
       "start": 1.6,
-      "end": 4.64,
+      "end": 4.66,
       "text": "Почакай, чекай, чекай, чекай, чекай.",
       "speaker": 1
      },
      {
-      "start": 4.64,
+      "start": 4.66,
       "end": 5.58,
       "text": "Це спрацює?",
-      "speaker": 2
+      "speaker": 1
      },
      {
-      "start": 5.88,
+      "start": 5.86,
       "end": 7.62,
       "text": "Я маю на увазі, як я змушу це працювати?",
       "speaker": 1
@@ -12827,37 +12762,37 @@
       "start": 7.98,
       "end": 8.58,
       "text": "Ні, ти не маєш.",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 9.26,
-      "end": 10.76,
+      "end": 10.78,
       "text": "Я просто включив його для тебе.",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.88,
       "end": 13.94,
       "text": "Коли я можу піти?",
-      "speaker": 5
+      "speaker": 1
      },
      {
-      "start": 15.7,
-      "end": 17.92,
+      "start": 15.66,
+      "end": 17.94,
       "text": "Куди я можу піти?",
-      "speaker": 5
+      "speaker": 1
      },
      {
-      "start": 18.36,
-      "end": 19.26,
+      "start": 18.32,
+      "end": 19.22,
       "text": "Не хвилюйся.",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 19.14,
       "end": 20.08,
       "text": "Просто залишайся тут.",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": true
@@ -12866,7 +12801,7 @@
   "sourceHash": "6de2576a069b",
   "user": false,
   "origLang": "en",
-  "speakers": 6,
+  "speakers": 2,
   "pipeline": 3
  },
  {
@@ -12888,7 +12823,7 @@
   },
   "src": "library/clips/cosmos-05.mp4",
   "poster": "library/clips/cosmos-05.jpg",
-  "duration": 16.97,
+  "duration": 16.91,
   "credit": "Cosmos Laundromat © Blender Foundation | gooseberry.blender.org | CC BY-SA 4.0",
   "license": "CC BY-SA 4.0",
   "sourceUrl": "https://gooseberry.blender.org",
@@ -12916,8 +12851,8 @@
       "speaker": 0
      },
      {
-      "start": 3.46,
-      "end": 4.2,
+      "start": 3.52,
+      "end": 4.18,
       "text": "Ist das alles?",
       "speaker": 1
      },
@@ -12934,28 +12869,28 @@
       "speaker": 1
      },
      {
-      "start": 9.33,
-      "end": 10.23,
+      "start": 9.37,
+      "end": 10.27,
       "text": "Warten Sie mal!",
       "speaker": 1
      },
      {
-      "start": 10.23,
-      "end": 10.95,
-      "text": "Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr, Herr,",
+      "start": 10.25,
+      "end": 11.15,
+      "text": "- Was ist los ?",
       "speaker": 1
      },
      {
-      "start": 11.45,
-      "end": 13.61,
-      "text": "Casper, also...",
+      "start": 12.57,
+      "end": 13.57,
+      "text": "- Das ist alles.",
       "speaker": 2
      },
      {
-      "start": 14.43,
-      "end": 15.37,
-      "text": "Ich muss, egal.",
-      "speaker": 1
+      "start": 14.37,
+      "end": 15.31,
+      "text": "Ich muss was auch immer.",
+      "speaker": 2
      }
     ],
     "mt": true
@@ -12980,7 +12915,7 @@
        {
         "w": "exact",
         "s": 0.0,
-        "e": -0.44
+        "e": -0.42
        },
        {
         "w": "place.",
@@ -13027,19 +12962,19 @@
       "speaker": 0
      },
      {
-      "start": 3.46,
-      "end": 4.2,
+      "start": 3.52,
+      "end": 4.18,
       "text": "That's it?",
       "words": [
        {
         "w": "That's",
-        "s": 3.46,
-        "e": 4.02
+        "s": 3.52,
+        "e": 4.04
        },
        {
         "w": "it?",
-        "s": 4.02,
-        "e": 4.2
+        "s": 4.04,
+        "e": 4.18
        }
       ],
       "speaker": 1
@@ -13071,86 +13006,76 @@
       "speaker": 1
      },
      {
-      "start": 9.33,
-      "end": 10.23,
+      "start": 9.37,
+      "end": 10.27,
       "text": "Wait!",
       "words": [
        {
         "w": "Wait!",
-        "s": 9.33,
+        "s": 9.37,
         "e": 9.89
        }
       ],
       "speaker": 1
      },
      {
-      "start": 10.23,
-      "end": 10.95,
-      "text": "Mister! Sir,",
+      "start": 10.25,
+      "end": 11.15,
+      "text": "Mr.",
       "words": [
        {
-        "w": "Mister!",
-        "s": 10.23,
+        "w": "Mr.",
+        "s": 10.25,
         "e": 10.65
-       },
-       {
-        "w": "Sir,",
-        "s": 10.65,
-        "e": 10.95
        }
       ],
       "speaker": 1
      },
      {
-      "start": 11.45,
-      "end": 13.61,
-      "text": "uh, Casper, well,",
+      "start": 12.57,
+      "end": 13.57,
+      "text": "Kasper! Well,",
       "words": [
        {
-        "w": "uh,",
-        "s": 11.45,
-        "e": 12.25
+        "w": "Kasper!",
+        "s": 12.57,
+        "e": 13.09
        },
        {
-        "w": "Casper,",
-        "s": 12.45,
-        "e": 13.13
-       },
-       {
-        "w": "well,",
-        "s": 13.53,
-        "e": 13.61
+        "w": "Well,",
+        "s": 13.09,
+        "e": 13.57
        }
       ],
       "speaker": 2
      },
      {
-      "start": 14.43,
-      "end": 15.37,
-      "text": "I have to, whatever.",
+      "start": 14.37,
+      "end": 15.31,
+      "text": "I have to whatever",
       "words": [
        {
         "w": "I",
-        "s": 14.43,
-        "e": 14.63
+        "s": 14.37,
+        "e": 14.61
        },
        {
         "w": "have",
-        "s": 14.63,
+        "s": 14.61,
         "e": 14.79
        },
        {
-        "w": "to,",
+        "w": "to",
         "s": 14.79,
         "e": 14.93
        },
        {
-        "w": "whatever.",
-        "s": 15.03,
-        "e": 15.37
+        "w": "whatever",
+        "s": 14.93,
+        "e": 15.31
        }
       ],
-      "speaker": 1
+      "speaker": 2
      }
     ],
     "mt": false
@@ -13176,8 +13101,8 @@
       "speaker": 0
      },
      {
-      "start": 3.46,
-      "end": 4.2,
+      "start": 3.52,
+      "end": 4.18,
       "text": "¿Eso es todo?",
       "speaker": 1
      },
@@ -13194,28 +13119,28 @@
       "speaker": 1
      },
      {
-      "start": 9.33,
-      "end": 10.23,
+      "start": 9.37,
+      "end": 10.27,
       "text": "¿Qué pasa? ¡Espera!",
       "speaker": 1
      },
      {
-      "start": 10.23,
-      "end": 10.95,
-      "text": "Señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor, señor",
+      "start": 10.25,
+      "end": 11.15,
+      "text": "El Sr.",
       "speaker": 1
      },
      {
-      "start": 11.45,
-      "end": 13.61,
-      "text": "Casper, bueno,",
+      "start": 12.57,
+      "end": 13.57,
+      "text": "¡Kasper! ¡Bueno, ¿qué hay de nuevo?",
       "speaker": 2
      },
      {
-      "start": 14.43,
-      "end": 15.37,
-      "text": "Tengo que hacerlo, lo que sea.",
-      "speaker": 1
+      "start": 14.37,
+      "end": 15.31,
+      "text": "Tengo que hacer lo que sea.",
+      "speaker": 2
      }
     ],
     "mt": true
@@ -13241,8 +13166,8 @@
       "speaker": 0
      },
      {
-      "start": 3.46,
-      "end": 4.2,
+      "start": 3.52,
+      "end": 4.18,
       "text": "- To wszystko? - Tak.",
       "speaker": 1
      },
@@ -13259,28 +13184,28 @@
       "speaker": 1
      },
      {
-      "start": 9.33,
-      "end": 10.23,
+      "start": 9.37,
+      "end": 10.27,
       "text": "Poczekajcie!",
       "speaker": 1
      },
      {
-      "start": 10.23,
-      "end": 10.95,
-      "text": "Panie, proszę pana.",
+      "start": 10.25,
+      "end": 11.15,
+      "text": "- Panie.",
       "speaker": 1
      },
      {
-      "start": 11.45,
-      "end": 13.61,
-      "text": "Casper, no cóż,",
+      "start": 12.57,
+      "end": 13.57,
+      "text": "Kasper!",
       "speaker": 2
      },
      {
-      "start": 14.43,
-      "end": 15.37,
-      "text": "Muszę, cokolwiek.",
-      "speaker": 1
+      "start": 14.37,
+      "end": 15.31,
+      "text": "Muszę zrobić cokolwiek.",
+      "speaker": 2
      }
     ],
     "mt": true
@@ -13306,8 +13231,8 @@
       "speaker": 0
      },
      {
-      "start": 3.46,
-      "end": 4.2,
+      "start": 3.52,
+      "end": 4.18,
       "text": "Це все?",
       "speaker": 1
      },
@@ -13324,28 +13249,28 @@
       "speaker": 1
      },
      {
-      "start": 9.33,
-      "end": 10.23,
+      "start": 9.37,
+      "end": 10.27,
       "text": "Почакай! Почакай!",
       "speaker": 1
      },
      {
-      "start": 10.23,
-      "end": 10.95,
-      "text": "Господарю!",
+      "start": 10.25,
+      "end": 11.15,
+      "text": "Г-н.",
       "speaker": 1
      },
      {
-      "start": 11.45,
-      "end": 13.61,
-      "text": "Каспер, ну,",
+      "start": 12.57,
+      "end": 13.57,
+      "text": "Каспер!",
       "speaker": 2
      },
      {
-      "start": 14.43,
-      "end": 15.37,
-      "text": "Я повинен, будь-що.",
-      "speaker": 1
+      "start": 14.37,
+      "end": 15.31,
+      "text": "Я повинен зробити все, що завгодно.",
+      "speaker": 2
      }
     ],
     "mt": true

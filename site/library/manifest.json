@@ -37,61 +37,61 @@
       "start": 1.6,
       "end": 5.1,
       "text": "...ty máš svoji robotiku, a já prostě chci být borec ve vesmíru.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "Nemůžeš prostě přiznat, že jsi vyklepanej z mojí robotický ruky?",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "Já nejsem vyklepanej- totiž...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "...jo! Dobře!",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "Jsem děsem bez sebe! Mívám noční můry, že mě pronásledujou...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "...ty mohutné robotické smrtící pařáty...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 16.6,
       "end": 18.1,
       "text": "O 40 LET POZDĚJI",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 21.1,
       "text": "To je jedno, Thome. Mezi náma je konec.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "Paměť robota synchronizována a zachycena!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 29.1,
       "end": 29.7,
       "text": "SIMULACE PŘIPRAVENA",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -108,49 +108,49 @@
       "start": 1.6,
       "end": 5.1,
       "text": "...du har dine robotter, og jeg ønsker bare at virke imponerende i det ydre rum.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "Hvorfor indrømmer du ikke bare at min robothånd skræmmer dig?",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "Den skræmmer mig ikke... den...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "...i orden! Fint!",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "Jeg er bange for den! Jeg har haft mareridt, hvor jeg bliver jagtet...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 17.6,
       "text": "...af frygtelige mekaniske klør, der vil slå mig ihjel...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 17.6,
       "end": 19.6,
       "text": "Det er ligegyldigt, Thom. Vi er færdige.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "Robottens hukommelse er synkroniseret og låst!",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -167,49 +167,49 @@
       "start": 1.6,
       "end": 5.1,
       "text": "Du hast deinen Roboterkram, und ich will einfach nur superflott durch's Weltall düsen.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "Wieso gibst du nicht einfach zu dass dich meine Roboterhand irre macht?",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "Sie macht mich nicht irre, es ist nur...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "Na schön! Gut!",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "Sie macht mich irre! Ich habe Albträume dass ich verfolgt werde ...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "...von diesen riesigen Roboter Todesklauen...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 16.8,
       "end": 19.6,
       "text": "\"40 Jahre später\" Was auch immer, Thom. Das war's mit uns.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "Speicher von Roboter jetzt synchronisiert und ausgerichtet.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -226,49 +226,49 @@
       "start": 1.6,
       "end": 5.1,
       "text": "...εσύ έχεις τη ρομποτική σου, και εγώ απλά θέλω είμαι τέλεια στο διάστημα.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "Γιατί δεν παραδέχεσαι επιτέλους πως απλά σε φρικάρει το ρομποτικό μου χέρι;",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "Δε με φρικάρει! Είναι...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "...Καλά! Εντάξει!",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "Με φρικάρει! Βλέπω εφιάλτες πως με κυνηγάνε...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "...αυτά τα γιγάντια θανάσιμα ρομποτικά νύχια...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 17.6,
       "end": 19.6,
       "text": "Καλά ότι πεις Τομ. Τελειώσαμε.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "Ρομποτική μνήμη: Συγχρονίστηκε και κλειδώθηκε!",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -285,49 +285,49 @@
       "start": 1.6,
       "end": 5.1,
       "text": "...you have your robotics, and I just want to be awesome in space.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "Why don't you just admit that you're freaked out by my robot hand?",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "I'm not freaked out by- it's...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "...alright! Fine!",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "I'm freaked out! I have nightmares that I'm being chased...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "...by these giant robotic claws of death...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 16.8,
       "end": 19.6,
       "text": "\"Fourty years later\" Whatever, Thom. We're done.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "Robot's memory synced and locked!",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -344,49 +344,49 @@
       "start": 1.6,
       "end": 5.1,
       "text": "...tú tienes tu robótica, y yo solo quiero ser fantástico en el espacio.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "¡¿Por qué no admites que estás asustado de mi brazo robot?!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "No estoy asustado de- es...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "...bueno! ¡Está bien!",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "¡Estoy asustado! Tengo pesadillas de ser perseguido...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "...por esas garras robóticas de la muerte...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 17.6,
       "end": 19.6,
       "text": "Lo que sea, Thom. Esto se terminó.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "¡Memoria del robot sincronizada y guardada!",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -403,49 +403,49 @@
       "start": 1.6,
       "end": 5.1,
       "text": "...toi t'as la robotique, et moi je veux juste être super dans l'espace.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "Pourquoi est-ce que t'admets pas que t'as peur de ma main robotique?",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "J'ai pas peur, c'est...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "...d'accord! Parfait!",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "J'ai peur! j'ai des cauchemars où je suis poursuivi...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "...par des pinces robotiques géantes...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 17.6,
       "end": 19.6,
       "text": "Quoi qu'il en soit, Thom. C'est fini.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "Mémoire Robot synchronisée et verrouillée.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -462,49 +462,49 @@
       "start": 1.6,
       "end": 5.08,
       "text": "לך יש את הרובוטיקה שלך, ואני... .רק רוצה להיות מגניב בחלל",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "למה שלא תודה בזה, ?שאתה מתחרפן מהיד הרובוטית שלי",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.08,
       "end": 10.6,
       "text": "...אני לא מתחרפן מ, זה",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "!או קיי! בסדר",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "אני כן מתחרפן! יש לי סיוטים ...שרודפים אחריי",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 16.83,
       "end": 19.83,
       "text": "ארבעים שנים מאוחר יותר",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 17.6,
       "end": 19.6,
       "text": ".לא משנה, תום. אנחנו גמרנו",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.12,
       "text": "!זכרון הרובוט מסונכרן ונעול",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -521,49 +521,49 @@
       "start": 1.6,
       "end": 5.1,
       "text": "...imaš svoju robotiku, a ja samo želim biti nevjerovjatan u svemiru.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "Zašto jednostavno ne priznaš da si izbezumljen mojom robotskom rukom?",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "Nisam izbezumljen, to je...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "... OK! U redu!",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "Izbezumljen sam! Imam noćne more da sam proganjan...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "...s ovim ogromnim robotskim panđama smrti...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 17.6,
       "end": 19.6,
       "text": "Kako god, Tom. Prekidamo.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "Robotska memorija sinkronizirana i zaključana!",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -580,55 +580,55 @@
       "start": 1.6,
       "end": 5.1,
       "text": "... neked ott a robotika, én pedig egyszerüen csak jó &#369;rhajós akarok lenni.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "Miért nem ismered be egyszer&#369;en, hogy viszolyogsz a robotkezemt&#337;l?",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "Én nem viszolygok, csak...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "...rendben van! Nagyszer&#369;!",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "Meg&#337;rülök! Már rémálmaim vannak arról, hogy hatalmas, gyilkos...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "...robotkezek üldöznek...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 16.7,
       "end": 17.5,
       "text": "40 ÉVVEL KÉS&#336;BB",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 17.6,
       "end": 19.6,
       "text": "Mindegy Thom. Végeztünk.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "A robot memóriája szinkronizálva és zárolva!",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -645,49 +645,49 @@
       "start": 1.6,
       "end": 5.1,
       "text": "...mau memiliki keahlian robot, dan aku hanya ingin berhasil di angkasa",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "Kenapa kamu tidak mengakui Kalau kamu takut dengan tangan robotku?",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "Aku tidak takut dengan ...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "...Oke! Baiklah!",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "Aku takut! Aku mimpi buruk Aku dikejar...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "...oleh robot besar dengan cakar mematikan...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 17.6,
       "end": 19.6,
       "text": ". Terserah, Thom. Kita selesai.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "Ingatan robot tersambung dan terkunci!",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -704,49 +704,49 @@
       "start": 1.6,
       "end": 5.1,
       "text": "...tu hai la robotica, io voglio essere fantastico nello spazio!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "Dillo che la mia mano robotica ti fa senso!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "Non mi fa senso, è che...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "...ok, va bene!",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "Mi spaventa! Ho incubi in cui sono inseguito...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "...da enormi artigli della morte...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 17.6,
       "end": 19.6,
       "text": "Basta, Thom. È finita.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "Memoria del robot sincronizzata e pronta!",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -763,49 +763,49 @@
       "start": 1.6,
       "end": 5.1,
       "text": "...君はロボット工学があるし、 僕も宇宙に行きたいだけなんだ",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "なぜ私のロボットハンドが 怖くなったっていわないの？",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "僕は怖くなんか...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "...ああそうとも！",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "怖いさ！ 夢の中で 追いかけられて...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "...巨大なロボットの爪に...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 17.6,
       "end": 19.6,
       "text": "とにかくトム、もう終わりね",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "ロボットのメモリとの同期・ロック完了！",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -822,49 +822,49 @@
       "start": 1.6,
       "end": 5.1,
       "text": "...jij hebt jouw robotica, en ik wil gewoon lekker de ruimte in.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "Waarom erken je niet gewoon dat je eng wordt van mijn robot hand?",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "Ik vind het niet eng - het is...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "...goed dan! OK!",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "I word er gek van! Ik heb nachtmerries dat ik word opgejaagd...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 17.1,
       "text": "...door enorme dodelijke robotklauwen.",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 17.1,
       "end": 19.6,
       "text": "Acht wat, Thom. Het is gedaan met ons.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "Robot geheugen loopt gelijk en staat klaar!",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -881,49 +881,49 @@
       "start": 1.6,
       "end": 5.1,
       "text": "... du har din robotikk, og jeg vil bare være helt rå i verdensrommet.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "Hvorfor kan du ikke bare innrømme at du er vettskremt av robothånden min?",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "Jeg er ikke skremt av--den er ...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "... OK! Greit!",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "Jeg er redd! Jeg har mareritt der jeg blir forfulgt ...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "... av disse gigantiske robotklørne ...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 17.6,
       "end": 19.6,
       "text": "Uansett, Thom. Det er slutt mellom oss.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "Robotminne synkronisert og låst!",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -940,49 +940,49 @@
       "start": 1.6,
       "end": 5.1,
       "text": "...ty masz swoją robotykę, a ja chcę tylko stać się zajebisty w kosmosie.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "Czemu się po prostu nie przyznasz, że odwala ci z powodu mojej cybernetycznej ręki?",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "Wcale mi nie odwala - po prostu...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "...dobra! W porządku!",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "Jestem przerażony! Mam koszmary w których jestem ścigany...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "...przez te olbrzymie mechaniczne \"Szczypce Śmierci\"...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 17.6,
       "end": 19.6,
       "text": "Co tylko wymyślisz, Thom. Z nami koniec.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "Pamięć cybernetyczna zsynchronizowana i zabezpieczona!",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -999,49 +999,49 @@
       "start": 1.6,
       "end": 5.1,
       "text": "...у тебя есть твои роботы, а я хочу быть самым крутым в космосе.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "Почему ты просто не признаешь, что психуешь из-за моей руки?",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "Я не психую, я...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "...ладно! Хорошо!",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "Я психую! У меня кошмары, что за мной гонятся...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "...эти огромные клешни...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 17.6,
       "end": 19.6,
       "text": "Неважно, Том. Всё кончено.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "Память робота синхронизирована и заблокирована.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -1058,49 +1058,49 @@
       "start": 1.6,
       "end": 5.1,
       "text": "У вас є робота, і я просто хочу бути чудовим у космосі.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "Чому ти просто не визнаєш, що ти злякаєш від моєї роботичної руки?",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "Я не злякаюся від... це...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "Добре, добре!",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "У мене є кошмари, що мене переслідують...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "...за допомогою цих гігантських роботизованих лапав смерті...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 16.8,
       "end": 19.6,
       "text": "\"Четыредцять років тому\" Що ж, Том, ми закінчили.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "Пам'ять робота синхронізована і заблокована!",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": true
@@ -1117,49 +1117,49 @@
       "start": 1.6,
       "end": 5.1,
       "text": "...你熱愛機械工學， 而我只是想去太空中耍帥一下",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 5.4,
       "end": 8.6,
       "text": "你為什麼不肯承認你被我的機械手臂嚇壞了？",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.6,
       "text": "我沒有害怕，只是...",
-      "speaker": 3
+      "speaker": 0
      },
      {
       "start": 11.6,
       "end": 12.6,
       "text": "...好好好！我承認",
-      "speaker": 4
+      "speaker": 0
      },
      {
       "start": 12.6,
       "end": 15.6,
       "text": "我被嚇傻了！我還做惡夢被它追著跑...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "...被這些巨大的奪命機器爪子追殺...",
-      "speaker": 5
+      "speaker": 0
      },
      {
       "start": 17.6,
       "end": 19.6,
       "text": "隨便你怎麼說。湯姆，我們之間玩完了",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 24.6,
       "end": 28.1,
       "text": "機器人記憶同步鎖定完成！",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -1168,7 +1168,7 @@
   "sourceHash": "062d35a09ce4",
   "user": false,
   "origLang": "en",
-  "speakers": 6,
+  "speakers": 2,
   "pipeline": 3
  },
  {
@@ -1209,7 +1209,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "Jistěže připraven, jsi přece hvězda.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -1221,13 +1221,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "Měli bychom mít asi deset minut...",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "Tak to je vynikající.",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -1239,13 +1239,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "Zapnout! Hněte zadkem! Hej hej hej!",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "To je ono! No tak, do toho!",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -1262,7 +1262,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "Selvfølgelig er du det.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -1274,13 +1274,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "Vi har cirka ti minutter...",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "Det lyder godt.",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -1292,13 +1292,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "Af sted! Let røven!",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "Fantastisk! Kom så!",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -1315,7 +1315,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "Klar bist du bereit, du bist ein Rockstar!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -1327,13 +1327,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "Wir haben etwa zehn Minuten.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "Okay, perfekt.",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -1345,13 +1345,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "Los! Bewegt eure Ärsche! Los los los!",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "So mag ich's. Kommt schon, los!",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -1368,7 +1368,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "Φυσικά και είσαι έτοιμος! Σαν αστέρας του ροκ!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -1380,13 +1380,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "Έχουμε περίπου 10 λεπτά...",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "Τέλεια.",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -1398,13 +1398,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "Παμε, κουνηθείτε! Πάμε, πάμε, πάμε!",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "Το λατρεύω! Εμπρός, φύγαμε!",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -1421,7 +1421,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "Of course you're ready, you're a rockstar.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -1433,13 +1433,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "We should have about ten minutes...",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "Well that's perfect.",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -1451,13 +1451,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "Go! Move your asses! Go go go!",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "I love it! Come on, go!",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -1474,7 +1474,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "Claro que estás listo. ¡Eres una estrella!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -1486,13 +1486,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "Debemos tener unos diez minutos...",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "Bueno, perfecto.",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -1504,13 +1504,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "¡Vamos! ¡Muevan el trasero! ¡Vamos, vamos, vamos!",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "¡Me encanta! ¡Vamos!",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -1527,7 +1527,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "Bien sûr que t'es prêt. T'es une rockstar.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -1539,13 +1539,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "On a une petite dizaine de minutes…",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "Et bien c'est parfait.",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -1557,13 +1557,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "Allez-y ! bougez vos culs ! Allez allez allez !",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "J'adore ça ! allez y, allez !",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -1580,7 +1580,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": ".כמובן שאתה מוכן, אתה כוכב",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -1592,13 +1592,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": ".יש לנו כעשר דקות",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.12,
       "end": 13.6,
       "text": ".ובכן, זה מושלם",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.12,
@@ -1610,13 +1610,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "!זוז! תזיזו את התחת! זוז זוז זוז",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "!אני אוהב את זה! קדימה, קדימה",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -1633,7 +1633,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "Naravno da si spreman, ti si rok zvjezda.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -1645,13 +1645,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "Trebali bi imati oko 10 min...",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "Savršeno.",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -1663,13 +1663,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "Krenite! Mičite svoje guzice! Ajd aj aj!",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "Obožavam to! Ajde, krenite!",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -1686,7 +1686,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "Persze, hogy készen hisz egy rocksztár vagy.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -1698,13 +1698,13 @@
       "start": 9.6,
       "end": 11.84,
       "text": "Még kb. tíz percünk van.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.76,
       "text": "Nos, ez tökéletes.",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -1716,13 +1716,13 @@
       "start": 18.6,
       "end": 23.13,
       "text": "Gyerünk! Csipkedjétek magatokat! Gyerünk! Gyerünk! Gyerünk!",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 28.61,
       "text": "Imádom! Gyerünk, menj!",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -1739,7 +1739,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "Tentu kamu siap, kamu seorang rockstar",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -1751,13 +1751,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "Kita punya waktu sekitar 10 menit",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "Baiklah ini sempurna.",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -1769,13 +1769,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "Ayo! Bergerak! Go Go Go!",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "Aku suka ini! Ayo!",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -1792,7 +1792,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "Certo che lo sei, sei una rockstar.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -1804,13 +1804,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "Dovremmo avere dieci minuti circa...",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "Bene, perfetto.",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -1822,13 +1822,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "Avanti! Muovete il culo! Via via via!",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "Ottimo! Forza, andiamo!",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -1845,7 +1845,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "当然だな、君はロックスターだ",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -1857,13 +1857,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "10分ぐらいしかないですね...",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "ばっちりだ",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -1875,13 +1875,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "急げ！ 早くしろ！",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "よしいいぞ！ 頑張れ！",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -1898,7 +1898,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "Natuurlijk ben je klaar, je bent een popster!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -1910,13 +1910,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "We kunnen nog ongeveer tien minuten...",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "Zo, da's perfect.",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -1928,13 +1928,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "Gaan! Opschieten! Gaan, gaan!",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "Prachtig! Kom op, doorgaan!",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -1951,7 +1951,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "Selvfølgelig er du klar, du er en rockestjerne.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -1963,13 +1963,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "Vi bør ha omtrent ti minutter ...",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "Det er perfekt.",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -1981,13 +1981,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "Heng i! Sett i gang!",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "Jeg liker det. Kom igjen!",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -2004,7 +2004,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "Oczywiście że jesteś, jesteś przecież gwiazdą.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -2016,13 +2016,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "Powinniśmy mieć jakieś 10 minut...",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "W sumie to idealnie.",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -2034,13 +2034,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "Jedziesz! Ruszajcie swoje dupy! Dawaj, dawaj, dawaj!",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "Kocham to! Dajesz!",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -2057,7 +2057,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "Конечно, ты готов, ты у нас звезда!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -2069,13 +2069,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "У нас около десяти минут...",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "Ну и отлично.",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -2087,13 +2087,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "Вперед! Шевелите задницами!",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "Мне нравится! Давайте!",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -2110,7 +2110,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "Звичайно, ти готовий, ти рок-зірка.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -2122,13 +2122,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "Ми повинні мати близько десяти хвилин...",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "Ну, це ідеально.",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -2140,13 +2140,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "Двиніться задниці, ідіть, ідіть!",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "Я люблю це!",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": true
@@ -2163,7 +2163,7 @@
       "start": 3.6,
       "end": 5.6,
       "text": "你當然準備好了，你是個搖滾明星嘛",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 7.6,
@@ -2175,13 +2175,13 @@
       "start": 9.6,
       "end": 11.6,
       "text": "我們應該有10分鐘左右的時間...",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 13.6,
       "text": "好的，棒極了",
-      "speaker": 3
+      "speaker": 2
      },
      {
       "start": 14.1,
@@ -2193,13 +2193,13 @@
       "start": 18.6,
       "end": 22.6,
       "text": "快！動起來！快快快！",
-      "speaker": 4
+      "speaker": 2
      },
      {
       "start": 23.6,
       "end": 27.6,
       "text": "這個我喜歡！拜託，快！",
-      "speaker": 4
+      "speaker": 2
      }
     ],
     "mt": false
@@ -2208,7 +2208,7 @@
   "sourceHash": "062d35a09ce4",
   "user": false,
   "origLang": "en",
-  "speakers": 5,
+  "speakers": 3,
   "pipeline": 3
  },
  {
@@ -2255,43 +2255,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "To je ona.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "Teď.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "Ty ji miluješ.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "Ona je tvým snem!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "Buď k ní něžný.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "Buď upřímný! Eh- buď něžný.",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "Připomeň jí, co je to láska.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -2314,43 +2314,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Dér er hun.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "Nuvel.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "Du elsker hende.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "Du begærer hende!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "Vær følsom.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "Vær ærlig! Øhm... vær følsom.",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "Mind hende om, hvad det vil sige at elske.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -2373,43 +2373,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Da ist sie.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "Also:",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "Du liebst sie.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "Sie ist dein Ein und Alles.",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "Sei zärtlich zu ihr.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "Sei ehrlich! Ähm - sei zärtlich.",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "Erinnere sie daran was Liebe ist.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -2432,43 +2432,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Νάτη, εκεί είναι.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "Λοιπόν.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "Την αγαπάς.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "Είναι το πάθος σου!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "Να είσαι τρυφερός μαζί της.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "Να είσαι ειλικρινής! Εεε- να είσαι τρυφερός.",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "Θύμισε της τι είναι η αγάπη.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -2491,43 +2491,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "There she is.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "Now.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "You love her.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "She is your passion!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "Be tender to her.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "Be honest! Eh- be tender.",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "Remind her what love is.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -2550,43 +2550,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Allí está ella.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "Ahora.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "Tú la amas.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "¡Ella es tu pasión!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "Sé tierno con ella.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "¡Sé honesto! Eh- sé tierno.",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "Recuérdale lo que es el amor.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -2609,43 +2609,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Elle est là.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "Maintenant.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "Tu l'aimes.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "C'est ta passion.",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "Sois tendre avec elle.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "Sois honnête! Et -sois tendre.",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "Rappelle-lui ce que c'est l'amour.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -2668,43 +2668,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": ".הנה היא",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.12,
       "end": 10.08,
       "text": ".עכשיו",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": ".אתה אוהב אותה",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.08,
       "text": "!היא התשוקה שלך",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": ".תהייה עדין אליה",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.12,
       "end": 20.08,
       "text": ".תהייה כן, אהה - תהייה עדין",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": ".תזכיר לה מהיא אהבה",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -2727,43 +2727,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Evo je.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "Sad.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "Voliš je.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "Ona je tvoja strast!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "Budi nježan prema njoj.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "Budi iskren! Eh- budi nježan.",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "Podsjeti ju što je ljubav.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -2786,43 +2786,43 @@
       "start": 6.6,
       "end": 8.79,
       "text": "Thom, itt van &#336;.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "Most.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.96,
       "text": "Szereted &#337;t.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.69,
       "text": "&#336; a szerelmed!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.81,
       "text": "Légy gyengéd hozzá.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.33,
       "text": "Légy tisztességes! Ööö- Légy gyengéd.",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "Emlékeztesd rá, mi az a szerelem.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -2845,43 +2845,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "dia di sana",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "Now.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "Kamu mencintainya.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "Dia adalah yang kamu impikan!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "Lembutlah kepadanya",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "Jujurlah! Eh- lembutlah.",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "Ingatkan dia apa itu cinta.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -2904,43 +2904,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Eccola lì.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "Ora.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "Tu la ami.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "È la tua passione!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "Sii tenero con lei.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "Sii onesto! Eh- sii tenero.",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "Ricordale cos'è l'amore.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -2963,43 +2963,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "あそこに彼女がいる",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "今",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "君は彼女が大好きだ",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "彼女は君の夢だ！",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "やさしくしてやれ",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "誠実に！...やさしくな",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "愛を思い出させるんだ",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -3022,43 +3022,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Daar is ze.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "Nu.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "Je houdt van haar.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "Ze is jouw passie!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "Wees zacht voor haar.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "Wees eerlijk! Eh- doe maar zacht.",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "Herinner haar aan de liefde.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -3081,43 +3081,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Der er hun.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "Nå.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "Du elsker henne.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "Du er besatt av henne!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "Vær øm med henne.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "Vær ærlig! Eh-vær øm.",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "Påminn henne hva kjærlighet er.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -3140,43 +3140,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Ona tam jest.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "Teraz.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "Kochasz ją.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "Ona jest twoją namiętnością!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "Bądź delikatny.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "Bądź szczery! Hmmm- bądź delikatny.",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "Przypomnij jej, czym jest miłość.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -3199,43 +3199,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Вот она.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "Здесь.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "Ты её любишь.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "Она твоя страсть!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "Будь ласков с ней.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "Будь честен! Будь... ласков.",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "Напомни ей, что такое любовь.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -3258,43 +3258,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Ось і вона.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "Тепер.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "Ти її кохаєш.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "Вона твоя пристрасть!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "Будь ласкавий до неї.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "Будь чесний, будь ніжний.",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "Нагадайте їй, що таке любов.",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": true
@@ -3317,43 +3317,43 @@
       "start": 6.6,
       "end": 8.6,
       "text": "她在那",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.1,
       "end": 10.1,
       "text": "就是現在",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 10.6,
       "end": 11.6,
       "text": "你是愛她的",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 12.6,
       "end": 14.1,
       "text": "她就是你的熱情",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 15.6,
       "end": 16.6,
       "text": "溫柔點",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 20.1,
       "text": "要誠懇！溫柔些",
-      "speaker": 5
+      "speaker": 1
      },
      {
       "start": 20.6,
       "end": 23.6,
       "text": "讓她回憶起什麼是愛",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -3362,7 +3362,7 @@
   "sourceHash": "062d35a09ce4",
   "user": false,
   "origLang": "en",
-  "speakers": 6,
+  "speakers": 2,
   "pipeline": 3
  },
  {
@@ -3403,19 +3403,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "Přepis paměti zahájen!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "Jseš pěkná mrcha, Thome!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "Umm- Promiň! Omlouvám se.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3432,19 +3432,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "Overskrivning af hukommelse undervejs!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "Du er et skvat, Thom.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "Ups... Det må I undskylde!",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3461,19 +3461,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "Überschreiben von Speicher läuft!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "Du bist ein Vollidiot, Thom!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "Oh - Entschuldigung.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3490,19 +3490,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "Αντικατάσταση μνήμης σε εξέλιξη!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "Είσαι άθλιος, Τομ!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "Ούπς...Συγνώμη! Συγνώμη.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3519,19 +3519,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "Memory overwrite in progress!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "You're a jerk, Thom!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "Ohp- Sorry! Sorry.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3548,19 +3548,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "¡Sobreescritura de la memoria en progreso!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "¡Eres un imbécil, Thom!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "Ups- ¡Perdón! Perdón.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3577,19 +3577,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "Écrasement de mémoire en cours!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "T'es un salaud, Thom.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "Oh -Désolé! pardon.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3606,19 +3606,19 @@
       "start": 6.08,
       "end": 7.6,
       "text": "!דריסת זכרון התחילה",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "!אתה אדיוט, תום",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.08,
       "end": 14.6,
       "text": ".אהופ - סליחה! סליחה",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3635,19 +3635,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "Izmjenjivanje sjećanja u procesu!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "Ti si kreten, Tom!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "Ohp- Oprosti! Oprosti.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3664,19 +3664,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "A memória felülírása folyamatban!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "Hogy te mekkora idióta vagy, Thom!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "Oh- Bocsánat! Bocsáss meg.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3693,19 +3693,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "penulisan ulang ingatan dalam proses!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "Kamu bajingan, Thom!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "Ohp- Maaf! Maaf.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3722,19 +3722,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "Sovrascrittura memoria in corso!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "Sei un idiota, Thom!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "Oh, scusate! Scusate.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3751,19 +3751,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "メモリ上書き進行中！",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "あなたは馬鹿よ、トム！",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "おっと、すまんすまん！",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3780,19 +3780,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "Geheugen overschrijven begonnen!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "Je bent een eikel, Thom.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "Oeps- Sorry! Sorry.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3809,19 +3809,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "Minneoverskriving er satt i gang!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "Du er en dust, Thom!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "Ops-Sorry! Unnskyld.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3838,19 +3838,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "Nadpisywanie pamięci w toku!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "Jesteś frajerem, Thom!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "Ups- Sorry! Sorry.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3867,19 +3867,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "Начата перезапись памяти!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "Ты придурок, Том!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "Ой, простите! Простите...",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3896,19 +3896,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "Перезапис пам'яті в процесі!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "Ти дурень, Том!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "Вибачте, вибачте.",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": true
@@ -3925,19 +3925,19 @@
       "start": 6.1,
       "end": 7.6,
       "text": "記憶覆寫開始！",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "你真是爛透了，湯姆！",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 12.1,
       "end": 14.6,
       "text": "噢，抱歉，不好意思",
-      "speaker": 1
+      "speaker": 0
      }
     ],
     "mt": false
@@ -3946,7 +3946,7 @@
   "sourceHash": "062d35a09ce4",
   "user": false,
   "origLang": "en",
-  "speakers": 3,
+  "speakers": 2,
   "pipeline": 3
  },
  {
@@ -3999,13 +3999,13 @@
       "start": 6.6,
       "end": 8.1,
       "text": "Ty máš svoji robotiku...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 8.6,
       "end": 10.6,
       "text": "...A JÁ PROSTĚ CHCI BÝT BOREC VE VESMÍRU.\"",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 11.1,
@@ -4034,7 +4034,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Du har dine robotter...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4063,7 +4063,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Du hast deinen Roboterkram...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4092,7 +4092,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Εσύ έχεις τη ρομποτική σου...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4121,7 +4121,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "You have your robotics...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4150,7 +4150,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Tú tienes tu robótica...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4179,7 +4179,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "...t'as la robotique,",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4208,7 +4208,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "...לך יש את הרובוטיקה שלך",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4237,7 +4237,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Imaš svoju robotiku...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4266,7 +4266,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Neked ott a robotika...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4295,7 +4295,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Kamu punya keahlian robot...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4324,7 +4324,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Tu hai la robotica...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4353,7 +4353,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "君はロボット工学があるし...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4382,7 +4382,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Jij hebt jouw robotica,",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4411,7 +4411,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Du har din robotikk ...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4440,7 +4440,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Ty masz swoją robotykę...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4469,7 +4469,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "У тебя есть твои роботы...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4498,7 +4498,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "Ти маєш свою робототехніку...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4527,7 +4527,7 @@
       "start": 6.6,
       "end": 8.6,
       "text": "你熱愛機械工學...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 10.6,
@@ -4589,13 +4589,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "Vivacissimo!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "Nemůžeš prostě přiznat, že jsi vyklepanej z mojí robotický ruky?",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -4618,13 +4618,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "Vivacissimo!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "Hvorfor indrømmer du ikke bare at min robothånd skræmmer dig?",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -4647,13 +4647,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "Vivacissimo!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "Wieso gibst du nicht einfach zu dass dich meine Roboterhand irre macht?",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -4676,13 +4676,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "Λίγο πιο ζωηρά!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "Γιατί δεν παραδέχεσαι επιτέλους πως απλά σε φρικάρει το ρομποτικό μου χέρι;",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -4705,13 +4705,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "Vivacissimo!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "Why don't you just admit that you're freaked out by my robot hand?",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -4734,13 +4734,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "¡Vivacissimo!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "¡¿Por qué no admites que te da miedo mi brazo robot?!",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -4763,13 +4763,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "Vivacissimo !",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "Pourquoi est ce que t'admets pas que t'as peur de ma main robotique?",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -4792,13 +4792,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "Vivacissimo!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "למה שלא תודה שאתה מתחרפן ?מהיד הרובוטית שלי",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -4821,13 +4821,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "Vivacissimo!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "Zašto jednostavno ne priznaš da si izbezumljen mojom robotskom rukom?",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -4850,13 +4850,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "Vivacissimo!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "Miért nem ismered be egyszer&#369;en, hogy viszolyogsz a robotkezemt&#337;l?",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -4879,13 +4879,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "Lincah!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "Kenapa kamu tidak mengakui Kalau kamu takut dengan tangan robotku?",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -4908,13 +4908,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "Vivacissimo!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "Dillo che la mia mano robotica ti fa senso!",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -4937,13 +4937,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "ヴィヴァチッシモ！",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "なぜ私のロボットハンドが 怖くなったっていわないの？",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -4966,13 +4966,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "Vivacissimo!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "Waarom erken je niet gewoon dat je eng wordt van mijn robot hand?",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -4995,13 +4995,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "Vivacissimo!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "Hvorfor kan du ikke bare innrømme at du er vettskremt av robothånden min?",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -5024,13 +5024,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "Vivacissimo!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "Czemu się po prostu nie przyznasz, że odwala ci z powodu mojej cybernetycznej ręki?",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -5053,13 +5053,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "Поживее!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "Почему ты просто не признаешь, что психуешь из-за моей руки?",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -5082,13 +5082,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "Вівацизімо!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "Чому ти просто не визнаєш, що ти злякаєш від моєї роботичної руки?",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": true
@@ -5111,13 +5111,13 @@
       "start": 7.6,
       "end": 8.6,
       "text": "生動一點！",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 9.6,
       "end": 12.6,
       "text": "你為什麼不肯承認被我的機械手臂嚇壞了？",
-      "speaker": 3
+      "speaker": 0
      }
     ],
     "mt": false
@@ -5126,7 +5126,7 @@
   "sourceHash": "062d35a09ce4",
   "user": false,
   "origLang": "en",
-  "speakers": 4,
+  "speakers": 2,
   "pipeline": 3
  },
  {
@@ -5173,7 +5173,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "...a parchant.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -5185,31 +5185,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "Proč to dělá?",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "Tuhle už jsme zkoušeli!",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "Přerušit!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "Střih!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "Uááááá!",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -5226,7 +5226,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "...og et fjols.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -5238,25 +5238,25 @@
       "start": 10.6,
       "end": 11.6,
       "text": "Hvorfor gør han det?",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "Vi har allerede prøvet det!",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "Afbryd!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "Cut!",
-      "speaker": 4
+      "speaker": 1
      }
     ],
     "mt": false
@@ -5273,7 +5273,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "... und ein Arsch.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -5285,31 +5285,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "Warum tut er das?",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "Das haben wir doch schon probiert!",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "Abbruch!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "Schnitt!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "Aaahh!",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -5326,7 +5326,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "...και ένα αρχίδι.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -5338,31 +5338,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "Γιατί κάνει αυτό;",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "Αφού το έχουμε ήδη δοκιμάσει αυτό!",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "Κλείσε το!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "Σταμάτα το!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "ουάαααα!",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -5379,7 +5379,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "...and a dick.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -5391,31 +5391,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "Why does he do this?",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "We already tried that one!",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "Abort!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "Cut!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "Whoaaa!",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -5432,7 +5432,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "...y un idiota.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -5444,31 +5444,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "¿Por qué hace eso?",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "¡Ya lo intentamos!",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "¡Aborten!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "¡Corte!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "¡Woaaa!",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -5485,7 +5485,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "...et con.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -5497,31 +5497,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "Pourquoi est-ce qu'il fait ça?",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "On a déjà essayé celui-là !",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "Arrête !",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "Coupez !",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "Whoaaa !",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -5538,7 +5538,7 @@
       "start": 5.12,
       "end": 6.6,
       "text": ".ואידיוט...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -5550,31 +5550,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "?למה הוא עושה את זה",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.08,
       "end": 14.08,
       "text": "!כבר ניסינו את זה",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.12,
       "end": 18.08,
       "text": "!בטל",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "!קאט",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "!ווואאא",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -5591,7 +5591,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "...i kreten.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -5603,31 +5603,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "Zašto to čini?",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "Već smo to probali!",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "Prekid!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "Rez!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "Whoaaa!",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -5644,7 +5644,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "...és egy pöcs.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -5656,31 +5656,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "Miért csinálja ezt?",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "Ezt már megpróbáltuk egyszer!",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "Leállunk!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "Vágás!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "Whoaaa!",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -5697,7 +5697,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "...dan brengsek",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -5709,31 +5709,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "Kenapa dia mengatakan itu?",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "Kami sudah mencoba itu!",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "Batalkan!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "Hentikan!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "Whoaaa!",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -5750,7 +5750,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "...e stronzo.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -5762,31 +5762,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "Perchè fa così?",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "L'abbiamo già provata questa!",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "Annullare!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "Taglia!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "Whoa!",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -5803,7 +5803,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "...そして馬鹿だった",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -5815,31 +5815,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "なぜ彼はあんなことを？",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "すでに試したんだよ！",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "中止！",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "カット！",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "うわぁー！",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -5856,7 +5856,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "...en een lul.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -5868,31 +5868,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "Waarom doet hij dit?",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "Dat hebben we al geprobeerd!",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "Afbreken!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "Cut!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "Ooooh!",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -5909,7 +5909,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "... og en drittsekk.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -5921,31 +5921,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "Hvorfor gjør han dette?",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "Vi har allerede prøvd den!",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "Avbryt!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "Kutt!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "Whoaaa!",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -5962,7 +5962,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "...i byłem dupkiem.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -5974,31 +5974,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "Czemu on to robi?",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "Już to przerabialiśmy!",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "Przerwać!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "Cięcie!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "Waaaa!",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -6015,7 +6015,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "...и глуп.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -6027,31 +6027,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "Почему он это делает?",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "Мы же уже пробовали это!",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "Отмена!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "Стоп!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "Ааааааа?",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -6068,7 +6068,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "...і член.",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -6080,31 +6080,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "Чому він це робить?",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "Ми вже спробували це!",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "Аборт!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "Перерізайте!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "Що ж!",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": true
@@ -6121,7 +6121,7 @@
       "start": 5.1,
       "end": 6.6,
       "text": "...只是個小屁孩",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 6.6,
@@ -6133,31 +6133,31 @@
       "start": 10.6,
       "end": 11.6,
       "text": "他為啥要這麼說？",
-      "speaker": 2
+      "speaker": 0
      },
      {
       "start": 12.1,
       "end": 14.1,
       "text": "我們已經試過這個情景了！",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 17.1,
       "end": 18.1,
       "text": "中止！",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 18.6,
       "end": 19.6,
       "text": "停！",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 19.6,
       "end": 20.6,
       "text": "噢啊啊啊！",
-      "speaker": 5
+      "speaker": 1
      }
     ],
     "mt": false
@@ -6166,7 +6166,7 @@
   "sourceHash": "062d35a09ce4",
   "user": false,
   "origLang": "en",
-  "speakers": 6,
+  "speakers": 2,
   "pipeline": 3
  },
  {
@@ -6201,13 +6201,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "Neeeee!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "Zlomils mi srdce.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -6219,7 +6219,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "Zapomněls mě na Zemi.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -6231,13 +6231,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "Měla bych tě prostě rozmáčknout.",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "Já",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -6248,13 +6248,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "Nej!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "Du har knust mit hjerte.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -6266,7 +6266,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "Du glemte mig på Jorden.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -6278,13 +6278,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "Jeg burde knuse dig.",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "Jeg er...",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -6301,13 +6301,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "Neeein!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "Du hast mir das Herz gebrochen!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -6319,7 +6319,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "Du hast mich auf der Erde zurückgelassen.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -6331,13 +6331,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "Ich sollte dich einfach zermalmen!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "Es",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -6354,13 +6354,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "Όχι!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "Μου έσπασες την καρδιά.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -6372,7 +6372,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "Με ξέχασες στη γη.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -6384,13 +6384,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "Θα έπρεπε απλά να σε λιώσω.",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "Εγώ",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -6407,13 +6407,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "Nooooo!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "You broke my heart.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -6425,7 +6425,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "You forgot me on earth.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -6437,13 +6437,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "I should just crush you.",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "I'm",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -6460,13 +6460,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "¡Nooooo!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "Me rompiste el corazón.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -6478,7 +6478,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "Me olvidaste en la tierra.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -6490,13 +6490,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "Debería triturarte.",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "Lo",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -6513,13 +6513,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "Nooooonnn !",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "T'as brisé mon coeur",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -6531,7 +6531,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "Tu m'as oubliée sur terre.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -6543,13 +6543,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "Je devrais t'écraser.",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "Je",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -6566,13 +6566,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "!לאאאא",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "!אתה שברת את ליבי",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -6584,7 +6584,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": ".אתה שכחת אותי על כדור הארץ",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -6596,13 +6596,13 @@
       "start": 11.08,
       "end": 13.6,
       "text": "!אני צריכה למחוץ אותך",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "אני",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -6619,13 +6619,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "Neeeee!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "Slomio si mi srce.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -6637,7 +6637,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "Zaboravio si me na zemlji.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -6649,13 +6649,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "Trebala sam te zdrobiti samo.",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "Oo",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -6672,13 +6672,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "Neeeeem!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "Összetörted a szívem.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -6690,7 +6690,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "Elfelejtettél itt a földön.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -6702,13 +6702,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "Csak össze kellene, hogy zúzzalak.",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "Én,",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -6725,13 +6725,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "Tidaaaaakkkkkk!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "Kamu melukai hatiku",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -6743,7 +6743,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "Kamu melupakanku di Bumi",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -6755,13 +6755,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "Matilah kau.",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "Aku...",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -6778,13 +6778,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "No!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "Mi hai spezzato il cuore.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -6796,7 +6796,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "Mi hai dimenticato sulla terra.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -6808,13 +6808,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "Dovrei semplicemente schiacciarti!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "Mi...",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -6831,13 +6831,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "だめだぁー！",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "あなたは私を傷つけた",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -6849,7 +6849,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "地球にいる私を忘れた",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -6861,13 +6861,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "あなたを殺すかもしれない",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "本当は―",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -6884,13 +6884,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "Neeee!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "Jij brak mijn hart.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -6902,7 +6902,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "Je vergat me hier op aarde.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -6914,13 +6914,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "Ik zou je gewoon moeten vermorzelen.",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "Ik",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -6937,13 +6937,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "Neeeei!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "Du knuste hjertet mitt!",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -6955,7 +6955,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "Du glemte meg på jorden.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -6967,13 +6967,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "Jeg burde knuse deg!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "Jeg",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -6990,13 +6990,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "Nieeee!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "Złamałeś mi serce.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -7008,7 +7008,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "Zapomniałeś o mnie, tu na Ziemi.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -7020,13 +7020,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "Powinnam cię zmiażdżyć.",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "Ja",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -7043,13 +7043,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "Нееет!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "Ты разбил мне сердце.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -7061,7 +7061,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "Ты забыл меня на Земле.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -7073,13 +7073,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "Я должна раздавить тебя!",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "Я...",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -7096,13 +7096,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "Ні, ні!",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "Ти зламав моє серце.",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -7114,7 +7114,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "Ти забув мене на землі.",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -7126,13 +7126,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "Я повинен тебе просто зруйнувати.",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "Я так думаю.",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": true
@@ -7149,13 +7149,13 @@
       "start": 1.6,
       "end": 3.6,
       "text": "不...",
-      "speaker": 1
+      "speaker": 0
      },
      {
       "start": 3.6,
       "end": 5.6,
       "text": "你傷透了我的心",
-      "speaker": 2
+      "speaker": 1
      },
      {
       "start": 6.6,
@@ -7167,7 +7167,7 @@
       "start": 7.6,
       "end": 9.6,
       "text": "你把我拋棄在地球上",
-      "speaker": 3
+      "speaker": 1
      },
      {
       "start": 9.6,
@@ -7179,13 +7179,13 @@
       "start": 11.1,
       "end": 13.6,
       "text": "我應該把你碎屍萬段",
-      "speaker": 4
+      "speaker": 1
      },
      {
       "start": 16.6,
       "end": 17.6,
       "text": "對...",
-      "speaker": 5
+      "speaker": 0
      }
     ],
     "mt": false
@@ -7194,7 +7194,7 @@
   "sourceHash": "062d35a09ce4",
   "user": false,
   "origLang": "en",
-  "speakers": 6,
+  "speakers": 2,
   "pipeline": 3
  },
  {

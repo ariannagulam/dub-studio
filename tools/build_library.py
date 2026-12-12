@@ -364,10 +364,10 @@ def translate(texts, src, tgt):
 
 
 # ---------- Звук без голосів ----------
-def demucs_split(wav_in, wdir):
+def demucs_split(wav_in, wdir, model=None):
     """Повертає (музика+звуки без голосів, лише голоси)."""
     outdir = wdir / 'demucs'
-    run([sys.executable, '-m', 'demucs', '--two-stems', 'vocals', '-n', os.environ.get('DEMUCS_MODEL', 'htdemucs_ft'), '-o', outdir, wav_in])
+    run([sys.executable, '-m', 'demucs', '--two-stems', 'vocals', '-n', model or os.environ.get('DEMUCS_MODEL', 'htdemucs_ft'), '-o', outdir, wav_in])
     nv, vo = list(outdir.rglob('no_vocals.wav')), list(outdir.rglob('vocals.wav'))
     if not nv:
         raise RuntimeError('Demucs не створив no_vocals.wav')
@@ -386,13 +386,38 @@ def demucs_no_vocals(wav_in, wdir):
 
 # ---------- Хто говорить (розподіл реплік між персонажами) ----------
 _enc = None
-def diarize(lines, audio16, offset=0.0, threshold=None):
-    """Голосовий відбиток кожної репліки -> групуємо схожі голоси. Повертає номер персонажа для кожної репліки."""
+CONT_END = re.compile(r'(,|;|:|\w-|—)\s*["»”]?$')
+def is_continuation(prev, cur):
+    """Наступна репліка продовжує попередню (той самий персонаж): «…» на стику, кома, мала літера."""
+    a, b = prev['text'].strip(), cur['text'].strip()
+    if cur['start'] - prev['end'] > 1.2:
+        return False
+    return bool(CONT_END.search(a)) or b.startswith(('...', '…')) or (b[:1].islower() and not a.endswith(('.', '!', '?')))
+
+
+def silhouette(S, labels):
+    import numpy as np
+    D = 1 - S
+    ks = sorted(set(labels))
+    if len(ks) < 2:
+        return -1
+    sc = []
+    for i, li in enumerate(labels):
+        same = [j for j, lj in enumerate(labels) if lj == li and j != i]
+        if not same:
+            sc.append(0.0); continue
+        a = D[i, same].mean()
+        b = min(D[i, [j for j, lj in enumerate(labels) if lj == k]].mean() for k in ks if k != li)
+        sc.append((b - a) / max(a, b, 1e-9))
+    return float(np.mean(sc))
+
+
+def diarize(lines, audio16, offset=0.0):
+    """Хто говорить: голосовий відбиток кожного шматка мовлення -> кластери. Повертає номер персонажа для кожної репліки."""
     import numpy as np
     global _enc
     if not lines:
         return []
-    threshold = threshold or float(os.environ.get('DIAR_THRESHOLD', '0.74'))
     try:
         from resemblyzer import VoiceEncoder
         if _enc is None:
@@ -401,46 +426,60 @@ def diarize(lines, audio16, offset=0.0, threshold=None):
     except Exception as e:
         log('  розпізнавання голосів недоступне:', e)
         return [0] * len(lines)
-    embs, idx = [], []
-    for i, l in enumerate(lines):
-        a, b = l['start'] + offset, l['end'] + offset
-        if b - a < 1.0:
-            c = (a + b) / 2; a, b = max(0.0, c - 0.5), c + 0.5
-        seg = x[int(a * 16000):int(b * 16000)]
-        if len(seg) < 6000 or np.abs(seg).max() < 1e-3:
+    # 1) склеюємо продовження реплік в одне висловлювання
+    units = [[0]]
+    for i in range(1, len(lines)):
+        (units[-1].append(i) if is_continuation(lines[i - 1], lines[i]) else units.append([i]))
+    # 2) відбиток кожного висловлювання
+    embs, ok = [], []
+    for u, members in enumerate(units):
+        parts = []
+        for i in members:
+            a, b = lines[i]['start'] + offset, lines[i]['end'] + offset
+            if b - a < 0.8:
+                c = (a + b) / 2; a, b = max(0.0, c - 0.4), c + 0.4
+            parts.append(x[int(a * 16000):int(b * 16000)])
+        seg = np.concatenate(parts) if parts else np.zeros(0)
+        if len(seg) < 8000 or np.abs(seg).max() < 1e-3:
             continue
         e = _enc.embed_utterance(seg.astype(np.float32))
-        embs.append(e / (np.linalg.norm(e) + 1e-9)); idx.append(i)
-    if not embs:
+        embs.append(e / (np.linalg.norm(e) + 1e-9)); ok.append(u)
+    if len(embs) < 2:
         return [0] * len(lines)
-    E = np.array(embs)
-    S = E @ E.T
-    clusters = [[k] for k in range(len(E))]
-    max_spk = int(os.environ.get('DIAR_MAX', '6'))
+    E = np.array(embs); S = E @ E.T
+    # 3) ієрархічне групування; кількість персонажів — за найкращим силуетом
+    n = len(E); kmax = min(int(os.environ.get('DIAR_MAX', '5')), n)
+    clusters = [[k] for k in range(n)]; best = (-1.0, [0] * n)
     while len(clusters) > 1:
-        best, pair = -1.0, None
+        if len(clusters) <= kmax:
+            lab = [0] * n
+            for c, mem in enumerate(clusters):
+                for m in mem:
+                    lab[m] = c
+            sil = silhouette(S, lab)
+            if sil >= best[0]:
+                best = (sil, lab)
+        bv, pair = -2.0, None
         for i in range(len(clusters)):
             for j in range(i + 1, len(clusters)):
                 v = float(S[np.ix_(clusters[i], clusters[j])].mean())
-                if v > best:
-                    best, pair = v, (i, j)
-        if best < threshold and len(clusters) <= max_spk:
-            break
-        i, j = pair
-        clusters[i] += clusters[j]; del clusters[j]
-    lab = {}
-    for c, members in enumerate(clusters):
-        for m in members:
-            lab[idx[m]] = c
-    out, last = [], None
-    for i in range(len(lines)):          # репліки без відбитка — тому ж, хто говорив перед ними
-        last = lab.get(i, last if last is not None else 0)
-        out.append(last)
+                if v > bv:
+                    bv, pair = v, (i, j)
+        i, j = pair; clusters[i] += clusters[j]; del clusters[j]
+    sil, lab = best
+    min_sil = float(os.environ.get('DIAR_MIN_SIL', '0.10'))
+    if sil < min_sil:
+        lab = [0] * n
+    unit_lab = {ok[k]: lab[k] for k in range(n)}
+    out, last = [], 0
+    for u, members in enumerate(units):
+        last = unit_lab.get(u, last)
+        out += [last] * len(members)
     order = {}
-    for v in out:                         # нумерація за першою появою: Персонаж 1, 2, …
+    for v in out:
         order.setdefault(v, len(order))
     res = [order[v] for v in out]
-    log(f'  персонажів: {len(order)} ({" ".join(str(r + 1) for r in res)})')
+    log(f'  персонажів: {len(order)} (силует {sil:.2f}; {" ".join(str(r + 1) for r in res)})')
     return res
 
 
@@ -534,7 +573,18 @@ def make_clips(sid, src, video, subs, heard, lang0, windows, me_wav, me_lag, wdi
         # хто говорить кожну репліку
         base = langs[lang0]['lines']
         if voice16 and not args.no_diarize:
-            for l, spk in zip(base, diarize(base, voice16, offset=a)):
+            vsrc, voff = voice16, a
+            if src.get('diarize_on_vocals', True) and not src.get('user'):
+                try:   # голоси окремо від музики — відбитки чистіші
+                    raw = wdir / f'{cid}_dmix.wav'
+                    run(['ffmpeg', '-y', '-v', 'error', '-ss', f'{a:.3f}', '-t', f'{dur:.3f}', '-i', video, '-vn', '-ac', '2', '-ar', '44100', raw])
+                    _, vo = demucs_split(raw, wdir, model='htdemucs')
+                    if vo:
+                        vsrc, voff = wdir / f'{cid}_v16.wav', 0.0
+                        run(['ffmpeg', '-y', '-v', 'error', '-i', vo, '-ac', '1', '-ar', '16000', vsrc])
+                except Exception as e:
+                    log('  голоси для розпізнавання не виділено:', e)
+            for l, spk in zip(base, diarize(base, vsrc, offset=voff)):
                 l['speaker'] = spk
         else:
             for l in base:

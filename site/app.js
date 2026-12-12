@@ -313,24 +313,26 @@
     const defs = allDefs().filter(d => {
       if (!defLangs(d).includes(lang)) return false;
       if (genre === 'mini' && !d.mini) return false;
-      if ((genre === 'cartoon' || genre === 'film') && (d.mini || d.genre !== genre)) return false;
+      if (genre === 'user' && !d.user) return false;
+      if ((genre === 'cartoon' || genre === 'film') && (d.mini || d.user || d.genre !== genre)) return false;
       if (q) { const all = d.type === 'video' ? [d.film, ...Object.values(d.title || {})].join(' ') : Object.values(d.title).join(' '); if (!all.toLowerCase().includes(q)) return false; }
       return true;
     });
     const cards = defs.map(d => {
       const r = Clips.resolve(d, lang);
-      const genreLbl = d.mini ? 'мінісцена DUB' : d.genre === 'film' ? 'фільм' : 'мультфільм';
+      const genreLbl = d.mini ? 'мінісцена DUB' : d.user ? 'свій фрагмент' : d.genre === 'film' ? 'фільм' : 'мультфільм';
       return `<button class="clip ${sel === d.id ? 'sel' : ''} ${d.mini ? 'mini' : ''}" data-id="${esc(d.id)}">
         <div class="th">${d.type === 'video' ? `<img src="${esc(d.poster)}" alt="" loading="lazy"><video muted playsinline preload="none" src="${esc(d.src)}"></video>` : `<canvas width="480" height="270"></canvas>`}
-        <span class="gen ${d.genre === 'film' ? 'film' : ''} ${d.mini ? 'minig' : ''}">${genreLbl}</span><span class="dur">${fmt(d.duration)}</span></div>
+        <span class="gen ${d.genre === 'film' ? 'film' : ''} ${d.mini ? 'minig' : ''} ${d.user ? 'user' : ''}">${genreLbl}</span><span class="dur">${fmt(d.duration)}</span></div>
         <div class="info"><b>${esc(r.title)}</b><small>${r.lines.length} реплік · ${defLangs(d).map(x => x.toUpperCase()).join(' ')}${r.mt ? ' · машинний переклад' : ''}</small>${d.credit ? `<small class="cr">${esc(d.credit)}</small>` : ''}</div></button>`;
     });
-    if (genre !== 'mini') cards.push(`<a class="clip add" href="${REPO}#як-додати-нові-сцени" target="_blank" rel="noopener"><span>Додати сцену з фільму</span></a>`);
+    if (genre !== 'mini') cards.push(`<button class="clip add" id="addClip"><span>Свій фрагмент</span></button>`);
     const realCount = S.userClips.length;
     $('libNote').textContent = realCount
       ? `${realCount} сцен із фільмів: голоси вирізано, музика й звуки залишились. Наведи курсор, щоб побачити рух.`
       : 'Сцени з фільмів ще збираються на GitHub (кілька хвилин після першого запуску). Поки що доступні мінісцени DUB/STUDIO.';
     $('libGrid').innerHTML = cards.join('') || '<div class="empty"><strong>Нічого не знайдено</strong>Спробуй іншу мову чи фільтр.</div>';
+    const add = $('addClip'); if (add) add.addEventListener('click', openUpload);
     $('libGrid').querySelectorAll('.clip[data-id]').forEach(card => {
       const d = getDef(card.dataset.id), cv = card.querySelector('canvas'), v = card.querySelector('video');
       if (cv) drawThumb(cv, d, thumbT(d));
@@ -339,6 +341,26 @@
       card.addEventListener('click', () => pickClip(d));
     });
   }
+  // ---------- Свій фрагмент: завантаження в uploads/ на GitHub, обробка в Actions ----------
+  const REPO_API = 'https://api.github.com/repos/ariannagulam/dub-studio/contents/uploads';
+  function openUpload() {
+    $('upGo').href = `${REPO}/upload/main/uploads`;
+    $('upDlg').showModal(); checkUploads();
+  }
+  async function checkUploads() {
+    const box = $('upQueue'); box.innerHTML = '';
+    try {
+      const list = await (await fetch(REPO_API, { cache: 'no-cache' })).json();
+      if (!Array.isArray(list)) return;
+      const vids = list.filter(f => /\.(mp4|mov|mkv|webm|avi|m4v)$/i.test(f.name));
+      const errs = list.filter(f => /\.error\.txt$/i.test(f.name));
+      box.innerHTML = vids.map(f => `<div>Обробляється: ${esc(f.name)}</div>`).join('') +
+        errs.map(f => `<div class="err">Не вдалося: ${esc(f.name.replace(/\.error\.txt$/i, ''))} — причина у файлі на GitHub</div>`).join('');
+    } catch { }
+  }
+  $('upClose').addEventListener('click', () => $('upDlg').close());
+  $('upRefresh').addEventListener('click', async () => { await loadUserClips(); checkUploads(); toast(`У бібліотеці ${S.userClips.length} сцен із відео`); });
+
   function pickClip(d) {
     if (!S.room) { toast('Спершу створи кімнату або почни локальну гру'); return; }
     if (!isHost()) { toast('Сцену обирає ведучий'); return; }

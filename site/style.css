@@ -236,3 +236,13 @@ dialog::backdrop { background: rgba(5,5,8,.8); backdrop-filter: blur(4px); }
 .clip.mini .info b { color: #cfcedb; }
 .cr { display: block; font-size: 11px !important; color: #77768a !important; margin-top: 4px; }
 a.clip.add { text-decoration: none; }
+
+.up-steps { padding-left: 20px; margin: 0 0 14px; display: grid; gap: 8px; font-size: 15px; color: #d6d5e0; }
+.up-steps b { color: var(--ink); }
+code { font: 600 13px ui-monospace, Menlo, Consolas, monospace; background: #0d0d12; padding: 1px 5px; border: 1px solid var(--line); }
+.small { font-size: 13px; }
+.up-queue { display: grid; gap: 6px; margin-top: 8px; }
+.up-queue div { font-size: 13px; font-weight: 700; padding: 8px 12px; background: #0d0d12; border-left: 3px solid var(--vio); }
+.up-queue div.err { border-color: var(--red); color: #ffb3ad; }
+.clip .gen.user { background: var(--lime); color: #111; }
+a.btn { text-decoration: none; }

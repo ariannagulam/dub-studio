@@ -24,7 +24,12 @@ WORK = Path(os.environ.get('DUB_WORK', ROOT / '.work'))
 SOURCES = ROOT / 'library-sources.json'
 
 REQUIRED_LANGS = ['uk', 'en', 'de', 'pl', 'es']
-NLLB = {'uk': 'ukr_Cyrl', 'en': 'eng_Latn', 'de': 'deu_Latn', 'pl': 'pol_Latn', 'es': 'spa_Latn', 'fr': 'fra_Latn', 'it': 'ita_Latn', 'ru': 'rus_Cyrl', 'nl': 'nld_Latn', 'pt': 'por_Latn'}
+NLLB = {'uk': 'ukr_Cyrl', 'en': 'eng_Latn', 'de': 'deu_Latn', 'pl': 'pol_Latn', 'es': 'spa_Latn', 'fr': 'fra_Latn', 'it': 'ita_Latn', 'ru': 'rus_Cyrl',
+        'nl': 'nld_Latn', 'pt': 'por_Latn', 'cs': 'ces_Latn', 'ja': 'jpn_Jpan', 'zh': 'zho_Hans', 'ko': 'kor_Hang', 'tr': 'tur_Latn', 'sv': 'swe_Latn',
+        'ro': 'ron_Latn', 'hu': 'hun_Latn', 'el': 'ell_Grek', 'he': 'heb_Hebr', 'da': 'dan_Latn', 'fi': 'fin_Latn', 'no': 'nob_Latn', 'be': 'bel_Cyrl',
+        'lt': 'lit_Latn', 'lv': 'lvs_Latn', 'ka': 'kat_Geor', 'ar': 'arb_Arab', 'bg': 'bul_Cyrl', 'sk': 'slk_Latn', 'hr': 'hrv_Latn', 'sr': 'srp_Cyrl'}
+UPLOADS = ROOT / 'uploads'
+VIDEO_EXT = ('.mp4', '.mov', '.mkv', '.webm', '.avi', '.m4v')
 SCENE = {'uk': 'сцена', 'en': 'scene', 'de': 'Szene', 'pl': 'scena', 'es': 'escena', 'fr': 'scène', 'it': 'scena', 'nl': 'scène', 'ru': 'сцена', 'pt': 'cena'}
 
 # назва файлу субтитрів -> код мови
@@ -258,19 +263,19 @@ def speech_series(lines, total, hop=0.1):
 
 # ---------- Whisper ----------
 _whisper = None
-def transcribe(audio16, lang):
+def transcribe(audio16, lang, with_lang=False):
     global _whisper
     from faster_whisper import WhisperModel
     if _whisper is None:
         _whisper = WhisperModel(os.environ.get('WHISPER_MODEL', 'small'), device='cpu', compute_type='int8')
-    segs, _ = _whisper.transcribe(str(audio16), language=lang, vad_filter=True, beam_size=5)
+    segs, info = _whisper.transcribe(str(audio16), language=lang, vad_filter=True, beam_size=5)
     out = []
     for s in segs:
         t = clean_text(s.text)
         if t:
             out.append({'start': float(s.start), 'end': float(s.end), 'text': t})
-    log(f'  Whisper: {len(out)} реплік')
-    return out
+    log(f'  Whisper: {len(out)} реплік, мова {info.language}')
+    return (out, info.language) if with_lang else out
 
 
 # ---------- Вибір сцен ----------
@@ -401,6 +406,10 @@ def build_source(src, args):
         if peak < 6:
             log('  збіг слабкий — вважаю зсув нульовим'); me_lag = 0.0
 
+    return make_clips(sid, src, video, subs, heard, lang0, windows, me_wav, me_lag, wdir, args)
+
+
+def make_clips(sid, src, video, subs, heard, lang0, windows, me_wav, me_lag, wdir, args):
     entries = []
     for n, (a, b) in enumerate(windows, 1):
         cid = f'{sid}-{n:02d}'
@@ -410,11 +419,11 @@ def build_source(src, args):
             if ls is heard and code != lang0:
                 continue
             sel = lines_in(ls, a, b)
-            if len(sel) >= max(2, src.get('min_lines', 3) - 1):
+            if len(sel) >= max(1, src.get('min_lines', 3) - 1):
                 langs[code] = {'lines': sel, 'mt': False}
         if lang0 not in langs:
             continue
-        if not args.no_translate:
+        if not args.no_translate and lang0 in NLLB:
             base = langs[lang0]['lines']
             for tgt in REQUIRED_LANGS:
                 if tgt in langs or tgt == lang0:
@@ -446,14 +455,89 @@ def build_source(src, args):
              '-vf', "scale=640:-2", '-q:v', '4', jpg])
         entries.append({
             'id': cid, 'film': src['film'], 'genre': src.get('genre', 'film'), 'year': src.get('year'),
-            'title': {k: f'{src["film"]} · {v} {n}' for k, v in SCENE.items()},
+            'title': src.get('titles') or {k: f'{src["film"]} · {v} {n}' for k, v in SCENE.items()},
             'src': f'library/clips/{cid}.mp4', 'poster': f'library/clips/{cid}.jpg', 'duration': round(ffprobe_duration(mp4) or dur, 2),
-            'credit': src['credit'], 'license': src.get('license'), 'sourceUrl': src.get('page'),
+            'credit': src.get('credit', ''), 'license': src.get('license'), 'sourceUrl': src.get('page'),
             'from': round(a, 2), 'voiceRemoval': 'official M&E track' if me_wav else 'Demucs',
-            'langs': dict(sorted(langs.items())), 'sourceHash': src_hash(src)
+            'langs': dict(sorted(langs.items())), 'sourceHash': src_hash(src), 'user': bool(src.get('user')), 'origLang': lang0
         })
         log(f'  ✓ {cid}: {dur} с, мови: {", ".join(sorted(langs))}')
     return entries
+
+
+# ---------- Свої фрагменти (папка uploads/) ----------
+def slug(name):
+    t = re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')[:24]
+    return t or 'clip'
+
+
+def build_upload(path, args):
+    """Один завантажений фрагмент: голоси геть (Demucs), субтитри (Whisper або свій .srt), переклад."""
+    meta_p = path.with_suffix('.json')
+    meta = json.loads(meta_p.read_text()) if meta_p.exists() else {}
+    title = meta.get('title') or re.sub(r'[_\-]+', ' ', path.stem).strip()
+    h = hashlib.sha1(path.read_bytes()[:4_000_000]).hexdigest()[:6]
+    sid = f'up-{slug(path.stem)}-{h}'
+    wdir = WORK / sid
+    wdir.mkdir(parents=True, exist_ok=True)
+    log(f'=== Свій фрагмент: {path.name} ({sid}) ===')
+    video = wdir / ('video' + path.suffix.lower())
+    shutil.copy(path, video)
+    duration = ffprobe_duration(video)
+    if duration > 20 * 60:
+        raise RuntimeError('Фрагмент задовгий: максимум 20 хвилин')
+    mix16 = wdir / 'mix16.wav'
+    run(['ffmpeg', '-y', '-v', 'error', '-i', video, '-vn', '-ac', '1', '-ar', '16000', mix16])
+
+    subs, lang0, heard = {}, meta.get('lang'), None
+    for srt in sorted(path.parent.glob(path.stem + '*.srt')):
+        code = lang_of(srt.name.replace(path.stem, '')) or meta.get('lang')
+        if code:
+            subs[code] = parse_srt(decode_bytes(srt.read_bytes()))
+            log(f'  свої субтитри {code}: {len(subs[code])} реплік')
+    if not subs or (lang0 and lang0 not in subs):
+        heard, detected = transcribe(mix16, lang0, with_lang=True)
+        lang0 = lang0 or detected
+        subs.setdefault(lang0, heard)
+    lang0 = lang0 or next(iter(subs))
+    if lang0 not in subs:
+        lang0 = next(iter(subs))
+    if len(subs[lang0]) < 1:
+        raise RuntimeError('У фрагменті не знайдено реплік')
+
+    if duration <= 75:
+        windows = [(0.0, duration)]
+    else:
+        windows = choose_windows(subs[lang0], duration, {'min_lines': 2, 'max_gap': 6, 'max_clips': 6})
+        if not windows:
+            windows = [(0.0, min(duration, 60.0))]
+    src = {'id': sid, 'film': title, 'genre': meta.get('genre', 'film'), 'user': True, 'min_lines': 1,
+           'credit': meta.get('credit') or f'Свій фрагмент: {title}',
+           'titles': {k: title if len(windows) == 1 else f'{title} · {v} {{n}}' for k, v in SCENE.items()}}
+    entries = make_clips(sid, src, video, subs, heard if heard is not subs.get(lang0) else None, lang0, windows, None, 0.0, wdir, args)
+    for e in entries:  # підставляємо номер сцени в назву
+        n = int(e['id'].rsplit('-', 1)[1])
+        e['title'] = {k: v.replace('{n}', str(n)) for k, v in e['title'].items()}
+    shutil.rmtree(wdir, ignore_errors=True)
+    return entries
+
+
+def process_uploads(args, manifest):
+    if not UPLOADS.exists():
+        return manifest
+    files = [p for p in sorted(UPLOADS.iterdir()) if p.suffix.lower() in VIDEO_EXT]
+    for p in files:
+        try:
+            entries = build_upload(p, args)
+            manifest = [e for e in manifest if not e['id'].startswith(entries[0]['id'].rsplit('-', 1)[0] + '-')] + entries if entries else manifest
+            for extra in [p, p.with_suffix('.json'), *p.parent.glob(p.stem + '*.srt'), p.with_suffix('.error.txt')]:
+                extra.unlink(missing_ok=True)
+            log(f'  ✓ {p.name}: {len(entries)} сцен додано, файл прибрано з uploads/')
+        except Exception as e:
+            log(f'!!! {p.name}: {e}')
+            p.with_suffix('.error.txt').write_text(f'Не вдалося обробити {p.name}: {e}\n')
+        MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=1))
+    return manifest
 
 
 def main():
@@ -463,6 +547,7 @@ def main():
     ap.add_argument('--no-translate', action='store_true')
     ap.add_argument('--no-whisper', action='store_true')
     ap.add_argument('--sources', default=str(SOURCES))
+    ap.add_argument('--skip-films', action='store_true')
     args = ap.parse_args()
 
     OUT.mkdir(parents=True, exist_ok=True)
@@ -472,8 +557,8 @@ def main():
     for e in manifest:
         by_src.setdefault(e['id'].rsplit('-', 1)[0], []).append(e)
 
-    result, failed = [], []
-    for src in sources:
+    result, failed = [e for e in manifest if e.get('user')], []
+    for src in ([] if args.skip_films else sources):
         if src.get('disabled'):
             continue
         sid = src['id']
@@ -496,6 +581,9 @@ def main():
         MANIFEST.write_text(json.dumps(result, ensure_ascii=False, indent=1))
         shutil.rmtree(WORK / sid, ignore_errors=True)
 
+    if args.skip_films:
+        result += [e for e in manifest if not e.get('user')]
+    result = process_uploads(args, result)
     MANIFEST.write_text(json.dumps(result, ensure_ascii=False, indent=1))
     log(f'Готово: {len(result)} сцен у бібліотеці.' + (f' Не вдалося: {", ".join(failed)}' if failed else ''))
     if failed and not result:

@@ -151,7 +151,7 @@
         <input id="libSearch" placeholder="Пошук сцени" aria-label="Пошук сцени">
         <div class="seg small" id="libLang"></div>
         <div class="seg small" id="libGenre">
-          <button data-v="all" class="on">Усі</button><button data-v="film">Фільми</button><button data-v="cartoon">Мультфільми</button><button data-v="mini">Мінісцени</button>
+          <button data-v="all" class="on">Усі</button><button data-v="film">Фільми</button><button data-v="cartoon">Мультфільми</button><button data-v="user">Свої</button><button data-v="mini">Мінісцени</button>
         </div>
       </div>
     </div>
@@ -228,6 +228,23 @@
     </div>
   </section>
 </main>
+
+<dialog id="upDlg" class="cut">
+  <h2>Свій фрагмент</h2>
+  <p class="muted">Завантаж відео зі сценою, а решту зробить автоматика: прибере голоси, залишить музику й звуки, розпізнає репліки й зробить караоке-субтитри п’ятьма мовами.</p>
+  <ol class="up-steps">
+    <li><b>Натисни «Завантажити відео»</b> — відкриється папка <code>uploads</code> на GitHub (потрібен вхід у GitHub-акаунт із доступом до репозиторію).</li>
+    <li><b>Перетягни файл</b> (MP4, MOV, MKV, WebM, до 20 хв) і натисни <b>Commit changes</b>.</li>
+    <li><b>Зачекай 5–15 хвилин.</b> Сцена з’явиться тут, у розділі «Свої». Довге відео поділиться на кілька сцен.</li>
+  </ol>
+  <p class="muted small">Свої субтитри можна покласти поруч як <code>назва.uk.srt</code>. Завантажуй лише відео, які маєш право поширювати: сайт публічний.</p>
+  <div class="up-queue" id="upQueue"></div>
+  <div class="dlg-actions">
+    <button class="btn ghost" id="upClose">Закрити</button>
+    <button class="btn" id="upRefresh">Оновити бібліотеку</button>
+    <a class="btn primary" id="upGo" target="_blank" rel="noopener">Завантажити відео</a>
+  </div>
+</dialog>
 
 <div class="toast" id="toast" role="status"></div>
 

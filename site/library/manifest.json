@@ -1,1 +1,9871 @@
-[]
+[
+ {
+  "id": "tos-01",
+  "film": "Tears of Steel",
+  "genre": "film",
+  "year": 2012,
+  "title": {
+   "uk": "Tears of Steel · сцена 1",
+   "en": "Tears of Steel · scene 1",
+   "de": "Tears of Steel · Szene 1",
+   "pl": "Tears of Steel · scena 1",
+   "es": "Tears of Steel · escena 1",
+   "fr": "Tears of Steel · scène 1",
+   "it": "Tears of Steel · scena 1",
+   "nl": "Tears of Steel · scène 1",
+   "ru": "Tears of Steel · сцена 1",
+   "pt": "Tears of Steel · cena 1"
+  },
+  "src": "library/clips/tos-01.mp4",
+  "poster": "library/clips/tos-01.jpg",
+  "duration": 29.7,
+  "credit": "Tears of Steel © Blender Foundation | mango.blender.org | CC BY 3.0",
+  "license": "CC BY 3.0",
+  "sourceUrl": "https://mango.blender.org",
+  "from": 25.4,
+  "voiceRemoval": "official M&E track",
+  "langs": {
+   "cs": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Podívej, Cilie, musíme jít za svými sny;"
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "...ty máš svoji robotiku, a já prostě chci být borec ve vesmíru."
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "Nemůžeš prostě přiznat, že jsi vyklepanej z mojí robotický ruky?"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "Já nejsem vyklepanej- totiž..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "...jo! Dobře!"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "Jsem děsem bez sebe! Mívám noční můry, že mě pronásledujou..."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "...ty mohutné robotické smrtící pařáty..."
+     },
+     {
+      "start": 16.6,
+      "end": 18.1,
+      "text": "O 40 LET POZDĚJI"
+     },
+     {
+      "start": 18.6,
+      "end": 21.1,
+      "text": "To je jedno, Thome. Mezi náma je konec."
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "Paměť robota synchronizována a zachycena!"
+     },
+     {
+      "start": 29.1,
+      "end": 29.7,
+      "text": "SIMULACE PŘIPRAVENA"
+     }
+    ],
+    "mt": false
+   },
+   "da": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Hør Celia, vi er nødt til at følge vores drømme;"
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "...du har dine robotter, og jeg ønsker bare at virke imponerende i det ydre rum."
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "Hvorfor indrømmer du ikke bare at min robothånd skræmmer dig?"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "Den skræmmer mig ikke... den..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "...i orden! Fint!"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "Jeg er bange for den! Jeg har haft mareridt, hvor jeg bliver jagtet..."
+     },
+     {
+      "start": 15.6,
+      "end": 17.6,
+      "text": "...af frygtelige mekaniske klør, der vil slå mig ihjel..."
+     },
+     {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Det er ligegyldigt, Thom. Vi er færdige."
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "Robottens hukommelse er synkroniseret og låst!"
+     }
+    ],
+    "mt": false
+   },
+   "de": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Schau Celia, wir müssen beide unserer Bestimmung folgen."
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "Du hast deinen Roboterkram, und ich will einfach nur superflott durch's Weltall düsen."
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "Wieso gibst du nicht einfach zu dass dich meine Roboterhand irre macht?"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "Sie macht mich nicht irre, es ist nur..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "Na schön! Gut!"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "Sie macht mich irre! Ich habe Albträume dass ich verfolgt werde ..."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "...von diesen riesigen Roboter Todesklauen..."
+     },
+     {
+      "start": 16.8,
+      "end": 19.6,
+      "text": "\"40 Jahre später\" Was auch immer, Thom. Das war's mit uns."
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "Speicher von Roboter jetzt synchronisiert und ausgerichtet."
+     }
+    ],
+    "mt": false
+   },
+   "el": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Κοίτα, Σίλια, πρέπει να κάνουμε αυτό που αγαπάμε..."
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "...εσύ έχεις τη ρομποτική σου, και εγώ απλά θέλω είμαι τέλεια στο διάστημα."
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "Γιατί δεν παραδέχεσαι επιτέλους πως απλά σε φρικάρει το ρομποτικό μου χέρι;"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "Δε με φρικάρει! Είναι..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "...Καλά! Εντάξει!"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "Με φρικάρει! Βλέπω εφιάλτες πως με κυνηγάνε..."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "...αυτά τα γιγάντια θανάσιμα ρομποτικά νύχια..."
+     },
+     {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Καλά ότι πεις Τομ. Τελειώσαμε."
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "Ρομποτική μνήμη: Συγχρονίστηκε και κλειδώθηκε!"
+     }
+    ],
+    "mt": false
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Look Celia, we have to follow our passions;"
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "...you have your robotics, and I just want to be awesome in space."
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "Why don't you just admit that you're freaked out by my robot hand?"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "I'm not freaked out by- it's..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "...alright! Fine!"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "I'm freaked out! I have nightmares that I'm being chased..."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "...by these giant robotic claws of death..."
+     },
+     {
+      "start": 16.8,
+      "end": 19.6,
+      "text": "\"Fourty years later\" Whatever, Thom. We're done."
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "Robot's memory synced and locked!"
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Mira Celia, debemos seguir nuestras pasiones;"
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "...tú tienes tu robótica, y yo solo quiero ser fantástico en el espacio."
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "¡¿Por qué no admites que estás asustado de mi brazo robot?!"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "No estoy asustado de- es..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "...bueno! ¡Está bien!"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "¡Estoy asustado! Tengo pesadillas de ser perseguido..."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "...por esas garras robóticas de la muerte..."
+     },
+     {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Lo que sea, Thom. Esto se terminó."
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "¡Memoria del robot sincronizada y guardada!"
+     }
+    ],
+    "mt": false
+   },
+   "fr": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Celia, on doit poursuivre nos passions ;"
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "...toi t'as la robotique, et moi je veux juste être super dans l'espace."
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "Pourquoi est-ce que t'admets pas que t'as peur de ma main robotique?"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "J'ai pas peur, c'est..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "...d'accord! Parfait!"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "J'ai peur! j'ai des cauchemars où je suis poursuivi..."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "...par des pinces robotiques géantes..."
+     },
+     {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Quoi qu'il en soit, Thom. C'est fini."
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "Mémoire Robot synchronisée et verrouillée."
+     }
+    ],
+    "mt": false
+   },
+   "he": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": ";תראי סיליה, אנחנו צריכים לרדוף אחר התשוקה שלנו"
+     },
+     {
+      "start": 1.6,
+      "end": 5.08,
+      "text": "לך יש את הרובוטיקה שלך, ואני... .רק רוצה להיות מגניב בחלל"
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "למה שלא תודה בזה, ?שאתה מתחרפן מהיד הרובוטית שלי"
+     },
+     {
+      "start": 9.08,
+      "end": 10.6,
+      "text": "...אני לא מתחרפן מ, זה"
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "!או קיי! בסדר"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "אני כן מתחרפן! יש לי סיוטים ...שרודפים אחריי"
+     },
+     {
+      "start": 16.83,
+      "end": 19.83,
+      "text": "ארבעים שנים מאוחר יותר"
+     },
+     {
+      "start": 17.6,
+      "end": 19.6,
+      "text": ".לא משנה, תום. אנחנו גמרנו"
+     },
+     {
+      "start": 24.6,
+      "end": 28.12,
+      "text": "!זכרון הרובוט מסונכרן ונעול"
+     }
+    ],
+    "mt": false
+   },
+   "hr": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Gledaj Celia, trebamo slijediti naše strasti;"
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "...imaš svoju robotiku, a ja samo želim biti nevjerovjatan u svemiru."
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "Zašto jednostavno ne priznaš da si izbezumljen mojom robotskom rukom?"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "Nisam izbezumljen, to je..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "... OK! U redu!"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "Izbezumljen sam! Imam noćne more da sam proganjan..."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "...s ovim ogromnim robotskim panđama smrti..."
+     },
+     {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Kako god, Tom. Prekidamo."
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "Robotska memorija sinkronizirana i zaključana!"
+     }
+    ],
+    "mt": false
+   },
+   "hu": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Nézd Celia, követnünk kell a szenvedélyünket;"
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "... neked ott a robotika, én pedig egyszerüen csak jó &#369;rhajós akarok lenni."
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "Miért nem ismered be egyszer&#369;en, hogy viszolyogsz a robotkezemt&#337;l?"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "Én nem viszolygok, csak..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "...rendben van! Nagyszer&#369;!"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "Meg&#337;rülök! Már rémálmaim vannak arról, hogy hatalmas, gyilkos..."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "...robotkezek üldöznek..."
+     },
+     {
+      "start": 16.7,
+      "end": 17.5,
+      "text": "40 ÉVVEL KÉS&#336;BB"
+     },
+     {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Mindegy Thom. Végeztünk."
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "A robot memóriája szinkronizálva és zárolva!"
+     }
+    ],
+    "mt": false
+   },
+   "id": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Dengar Celia, kita harus mengejar mimpi kita;"
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "...mau memiliki keahlian robot, dan aku hanya ingin berhasil di angkasa"
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "Kenapa kamu tidak mengakui Kalau kamu takut dengan tangan robotku?"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "Aku tidak takut dengan ..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "...Oke! Baiklah!"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "Aku takut! Aku mimpi buruk Aku dikejar..."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "...oleh robot besar dengan cakar mematikan..."
+     },
+     {
+      "start": 17.6,
+      "end": 19.6,
+      "text": ". Terserah, Thom. Kita selesai."
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "Ingatan robot tersambung dan terkunci!"
+     }
+    ],
+    "mt": false
+   },
+   "it": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Senti Celia, dobbiamo seguire le nostre passioni;"
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "...tu hai la robotica, io voglio essere fantastico nello spazio!"
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "Dillo che la mia mano robotica ti fa senso!"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "Non mi fa senso, è che..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "...ok, va bene!"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "Mi spaventa! Ho incubi in cui sono inseguito..."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "...da enormi artigli della morte..."
+     },
+     {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Basta, Thom. È finita."
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "Memoria del robot sincronizzata e pronta!"
+     }
+    ],
+    "mt": false
+   },
+   "ja": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "セリア、僕たちは夢を追いかけないと"
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "...君はロボット工学があるし、 僕も宇宙に行きたいだけなんだ"
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "なぜ私のロボットハンドが 怖くなったっていわないの？"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "僕は怖くなんか..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "...ああそうとも！"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "怖いさ！ 夢の中で 追いかけられて..."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "...巨大なロボットの爪に..."
+     },
+     {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "とにかくトム、もう終わりね"
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "ロボットのメモリとの同期・ロック完了！"
+     }
+    ],
+    "mt": false
+   },
+   "nl": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Kijk Celia, we moeten onze passies volgen;"
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "...jij hebt jouw robotica, en ik wil gewoon lekker de ruimte in."
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "Waarom erken je niet gewoon dat je eng wordt van mijn robot hand?"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "Ik vind het niet eng - het is..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "...goed dan! OK!"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "I word er gek van! Ik heb nachtmerries dat ik word opgejaagd..."
+     },
+     {
+      "start": 15.6,
+      "end": 17.1,
+      "text": "...door enorme dodelijke robotklauwen."
+     },
+     {
+      "start": 17.1,
+      "end": 19.6,
+      "text": "Acht wat, Thom. Het is gedaan met ons."
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "Robot geheugen loopt gelijk en staat klaar!"
+     }
+    ],
+    "mt": false
+   },
+   "no": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Celia, vi må følge våre lidenskaper;"
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "... du har din robotikk, og jeg vil bare være helt rå i verdensrommet."
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "Hvorfor kan du ikke bare innrømme at du er vettskremt av robothånden min?"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "Jeg er ikke skremt av--den er ..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "... OK! Greit!"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "Jeg er redd! Jeg har mareritt der jeg blir forfulgt ..."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "... av disse gigantiske robotklørne ..."
+     },
+     {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Uansett, Thom. Det er slutt mellom oss."
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "Robotminne synkronisert og låst!"
+     }
+    ],
+    "mt": false
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Słuchaj Celia, powinniśmy kierować się własnymi pasjami;"
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "...ty masz swoją robotykę, a ja chcę tylko stać się zajebisty w kosmosie."
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "Czemu się po prostu nie przyznasz, że odwala ci z powodu mojej cybernetycznej ręki?"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "Wcale mi nie odwala - po prostu..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "...dobra! W porządku!"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "Jestem przerażony! Mam koszmary w których jestem ścigany..."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "...przez te olbrzymie mechaniczne \"Szczypce Śmierci\"..."
+     },
+     {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Co tylko wymyślisz, Thom. Z nami koniec."
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "Pamięć cybernetyczna zsynchronizowana i zabezpieczona!"
+     }
+    ],
+    "mt": false
+   },
+   "ru": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Послушай Селия, мы должны следовать нашим желаниям..."
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "...у тебя есть твои роботы, а я хочу быть самым крутым в космосе."
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "Почему ты просто не признаешь, что психуешь из-за моей руки?"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "Я не психую, я..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "...ладно! Хорошо!"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "Я психую! У меня кошмары, что за мной гонятся..."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "...эти огромные клешни..."
+     },
+     {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "Неважно, Том. Всё кончено."
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "Память робота синхронизирована и заблокирована."
+     }
+    ],
+    "mt": false
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "Подивіться, Селія, ми повинні слідувати нашим страстям;"
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "У вас є робота, і я просто хочу бути чудовим у космосі."
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "Чому ти просто не визнаєш, що ти злякаєш від моєї роботичної руки?"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "Я не злякаюся від... це..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "Добре, добре!"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "У мене є кошмари, що мене переслідують..."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "...за допомогою цих гігантських роботизованих лапав смерті..."
+     },
+     {
+      "start": 16.8,
+      "end": 19.6,
+      "text": "\"Четыредцять років тому\" Що ж, Том, ми закінчили."
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "Пам'ять робота синхронізована і заблокована!"
+     }
+    ],
+    "mt": true
+   },
+   "zh": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.6,
+      "text": "聽著希莉亞，我們必須順著我們的感覺走"
+     },
+     {
+      "start": 1.6,
+      "end": 5.1,
+      "text": "...你熱愛機械工學， 而我只是想去太空中耍帥一下"
+     },
+     {
+      "start": 5.4,
+      "end": 8.6,
+      "text": "你為什麼不肯承認你被我的機械手臂嚇壞了？"
+     },
+     {
+      "start": 9.1,
+      "end": 10.6,
+      "text": "我沒有害怕，只是..."
+     },
+     {
+      "start": 11.6,
+      "end": 12.6,
+      "text": "...好好好！我承認"
+     },
+     {
+      "start": 12.6,
+      "end": 15.6,
+      "text": "我被嚇傻了！我還做惡夢被它追著跑..."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "...被這些巨大的奪命機器爪子追殺..."
+     },
+     {
+      "start": 17.6,
+      "end": 19.6,
+      "text": "隨便你怎麼說。湯姆，我們之間玩完了"
+     },
+     {
+      "start": 24.6,
+      "end": 28.1,
+      "text": "機器人記憶同步鎖定完成！"
+     }
+    ],
+    "mt": false
+   }
+  },
+  "sourceHash": "062d35a09ce4"
+ },
+ {
+  "id": "tos-02",
+  "film": "Tears of Steel",
+  "genre": "film",
+  "year": 2012,
+  "title": {
+   "uk": "Tears of Steel · сцена 2",
+   "en": "Tears of Steel · scene 2",
+   "de": "Tears of Steel · Szene 2",
+   "pl": "Tears of Steel · scena 2",
+   "es": "Tears of Steel · escena 2",
+   "fr": "Tears of Steel · scène 2",
+   "it": "Tears of Steel · scena 2",
+   "nl": "Tears of Steel · scène 2",
+   "ru": "Tears of Steel · сцена 2",
+   "pt": "Tears of Steel · cena 2"
+  },
+  "src": "library/clips/tos-02.mp4",
+  "poster": "library/clips/tos-02.jpg",
+  "duration": 29.2,
+  "credit": "Tears of Steel © Blender Foundation | mango.blender.org | CC BY 3.0",
+  "license": "CC BY 3.0",
+  "sourceUrl": "https://mango.blender.org",
+  "from": 189.4,
+  "voiceRemoval": "official M&E track",
+  "langs": {
+   "cs": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Připraven?"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Jistěže připraven, jsi přece hvězda."
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Jak to vypadá, Barley?"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Měli bychom mít asi deset minut..."
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "Tak to je vynikající."
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "Jdeme na to! Všechny systémy zapnout! Jo, vy, zapnout!"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "Zapnout! Hněte zadkem! Hej hej hej!"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "To je ono! No tak, do toho!"
+     }
+    ],
+    "mt": false
+   },
+   "da": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Er du parat?"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Selvfølgelig er du det."
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Hvordan ser det ud, Barley?"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Vi har cirka ti minutter..."
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "Det lyder godt."
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "Så er det nu! Tænd alle systemer! Ja, kom så!"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "Af sted! Let røven!"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "Fantastisk! Kom så!"
+     }
+    ],
+    "mt": false
+   },
+   "de": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Bist du bereit?"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Klar bist du bereit, du bist ein Rockstar!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Wie schaut's aus, Barley?"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Wir haben etwa zehn Minuten."
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "Okay, perfekt."
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "Gleich geht's los! Alle Systeme starten! Ja genau, ihr, los!"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "Los! Bewegt eure Ärsche! Los los los!"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "So mag ich's. Kommt schon, los!"
+     }
+    ],
+    "mt": false
+   },
+   "el": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Έτοιμος;"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Φυσικά και είσαι έτοιμος! Σαν αστέρας του ροκ!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Πως πάει Μπάρλεϋ;"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Έχουμε περίπου 10 λεπτά..."
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "Τέλεια."
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "Ξεκινάμε αμέσως! Όλα τα συστήματα εμπρός! Εμπρός, πάμε!"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "Παμε, κουνηθείτε! Πάμε, πάμε, πάμε!"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "Το λατρεύω! Εμπρός, φύγαμε!"
+     }
+    ],
+    "mt": false
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Are you ready?"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Of course you're ready, you're a rockstar."
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "How's it looking, Barley?"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "We should have about ten minutes..."
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "Well that's perfect."
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "We're on in one! All systems go! Yeah you, go!"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "Go! Move your asses! Go go go!"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "I love it! Come on, go!"
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "¿Estás listo?"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Claro que estás listo. ¡Eres una estrella!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "¿Cómo lo ves, Barley?"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Debemos tener unos diez minutos..."
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "Bueno, perfecto."
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "¡Empezamos en uno! ¡Todos los sistemas encendidos! Sí, tú. ¡Vé!"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "¡Vamos! ¡Muevan el trasero! ¡Vamos, vamos, vamos!"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "¡Me encanta! ¡Vamos!"
+     }
+    ],
+    "mt": false
+   },
+   "fr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Est-ce que t'es prêt ?"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Bien sûr que t'es prêt. T'es une rockstar."
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Alors, Barley?"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "On a une petite dizaine de minutes…"
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "Et bien c'est parfait."
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "On est en ligne dans une minute! tous en route! Oui, toi, vas-y!"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "Allez-y ! bougez vos culs ! Allez allez allez !"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "J'adore ça ! allez y, allez !"
+     }
+    ],
+    "mt": false
+   },
+   "he": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "?אתה מוכן"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": ".כמובן שאתה מוכן, אתה כוכב"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "?איך זה נראה, ברלי"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": ".יש לנו כעשר דקות"
+     },
+     {
+      "start": 12.12,
+      "end": 13.6,
+      "text": ".ובכן, זה מושלם"
+     },
+     {
+      "start": 14.12,
+      "end": 17.08,
+      "text": ".אתה באחד, כל המערכות מוכנות !כן אתה, קדימה"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "!זוז! תזיזו את התחת! זוז זוז זוז"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "!אני אוהב את זה! קדימה, קדימה"
+     }
+    ],
+    "mt": false
+   },
+   "hr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Jesi li spreman?"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Naravno da si spreman, ti si rok zvjezda."
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Kakva je situacija, Barley?"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Trebali bi imati oko 10 min..."
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "Savršeno."
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "Mi smo u jednom! Svi sistemi rade! ??? Hej ti, kreni!"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "Krenite! Mičite svoje guzice! Ajd aj aj!"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "Obožavam to! Ajde, krenite!"
+     }
+    ],
+    "mt": false
+   },
+   "hu": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.03,
+      "text": "Készen vagy?"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Persze, hogy készen hisz egy rocksztár vagy."
+     },
+     {
+      "start": 7.6,
+      "end": 9.01,
+      "text": "Hogy néz ki, Barley?"
+     },
+     {
+      "start": 9.6,
+      "end": 11.84,
+      "text": "Még kb. tíz percünk van."
+     },
+     {
+      "start": 12.1,
+      "end": 13.76,
+      "text": "Nos, ez tökéletes."
+     },
+     {
+      "start": 14.1,
+      "end": 18.5,
+      "text": "Egyre indulunk! Minden rendszer mehet! Ez az, már mész is!"
+     },
+     {
+      "start": 18.6,
+      "end": 23.13,
+      "text": "Gyerünk! Csipkedjétek magatokat! Gyerünk! Gyerünk! Gyerünk!"
+     },
+     {
+      "start": 23.6,
+      "end": 28.61,
+      "text": "Imádom! Gyerünk, menj!"
+     }
+    ],
+    "mt": false
+   },
+   "id": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Kamu siap?"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Tentu kamu siap, kamu seorang rockstar"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Bagaimana keadaannya, Barley?"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Kita punya waktu sekitar 10 menit"
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "Baiklah ini sempurna."
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "Kita hidupkan sekarang!Semua sistem hidup! Yeah kamu, hidupkan!"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "Ayo! Bergerak! Go Go Go!"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "Aku suka ini! Ayo!"
+     }
+    ],
+    "mt": false
+   },
+   "it": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Sei pronto?"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Certo che lo sei, sei una rockstar."
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Com'è la situazione, Barley?"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Dovremmo avere dieci minuti circa..."
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "Bene, perfetto."
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "Si parte tra un secondo! Via a tutti i sistemi! Si, tu! Vai!"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "Avanti! Muovete il culo! Via via via!"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "Ottimo! Forza, andiamo!"
+     }
+    ],
+    "mt": false
+   },
+   "ja": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "準備はいいか？"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "当然だな、君はロックスターだ"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "バーレイ、そっちはどうだ？"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "10分ぐらいしかないですね..."
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "ばっちりだ"
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "みんな行くぞ！ 全システム起動！ よし行け！"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "急げ！ 早くしろ！"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "よしいいぞ！ 頑張れ！"
+     }
+    ],
+    "mt": false
+   },
+   "nl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Ben je klaar?"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Natuurlijk ben je klaar, je bent een popster!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Hoe gaat ie daar, Barley?"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "We kunnen nog ongeveer tien minuten..."
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "Zo, da's perfect."
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "We gaan er zo in! Alle systemen los! Ja jullie, gaan!"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "Gaan! Opschieten! Gaan, gaan!"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "Prachtig! Kom op, doorgaan!"
+     }
+    ],
+    "mt": false
+   },
+   "no": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Er du klar?"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Selvfølgelig er du klar, du er en rockestjerne."
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Hvordan ser det ut, Barley?"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Vi bør ha omtrent ti minutter ..."
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "Det er perfekt."
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "Vi er på om ett minutt! Sett i gang alle systemer! Du, kom igjen!"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "Heng i! Sett i gang!"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "Jeg liker det. Kom igjen!"
+     }
+    ],
+    "mt": false
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Jesteś gotowy?"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Oczywiście że jesteś, jesteś przecież gwiazdą."
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Jak to wygląda, Barley?"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Powinniśmy mieć jakieś 10 minut..."
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "W sumie to idealnie."
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "Startujemy na raz! Wszystkie systemy: odpalać! Tak Ty! Odpalaj!"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "Jedziesz! Ruszajcie swoje dupy! Dawaj, dawaj, dawaj!"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "Kocham to! Dajesz!"
+     }
+    ],
+    "mt": false
+   },
+   "ru": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Ты готов?"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Конечно, ты готов, ты у нас звезда!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Как там дела, Барли?"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "У нас около десяти минут..."
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "Ну и отлично."
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "Всем внимание! Старт всех систем! Да ты, давай!"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "Вперед! Шевелите задницами!"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "Мне нравится! Давайте!"
+     }
+    ],
+    "mt": false
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Ти готовий?"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Звичайно, ти готовий, ти рок-зірка."
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Як все виглядає, Барлі?"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "Ми повинні мати близько десяти хвилин..."
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "Ну, це ідеально."
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "Ми в одній, всі системи підключаються!"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "Двиніться задниці, ідіть, ідіть!"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "Я люблю це!"
+     }
+    ],
+    "mt": true
+   },
+   "zh": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "準備好了嗎？"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "你當然準備好了，你是個搖滾明星嘛"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "情況如何，貝里？"
+     },
+     {
+      "start": 9.6,
+      "end": 11.6,
+      "text": "我們應該有10分鐘左右的時間..."
+     },
+     {
+      "start": 12.1,
+      "end": 13.6,
+      "text": "好的，棒極了"
+     },
+     {
+      "start": 14.1,
+      "end": 17.1,
+      "text": "一分鐘後開始！ 全部的系統啟動！ 對，你也是，快點！"
+     },
+     {
+      "start": 18.6,
+      "end": 22.6,
+      "text": "快！動起來！快快快！"
+     },
+     {
+      "start": 23.6,
+      "end": 27.6,
+      "text": "這個我喜歡！拜託，快！"
+     }
+    ],
+    "mt": false
+   }
+  },
+  "sourceHash": "062d35a09ce4"
+ },
+ {
+  "id": "tos-03",
+  "film": "Tears of Steel",
+  "genre": "film",
+  "year": 2012,
+  "title": {
+   "uk": "Tears of Steel · сцена 3",
+   "en": "Tears of Steel · scene 3",
+   "de": "Tears of Steel · Szene 3",
+   "pl": "Tears of Steel · scena 3",
+   "es": "Tears of Steel · escena 3",
+   "fr": "Tears of Steel · scène 3",
+   "it": "Tears of Steel · scena 3",
+   "nl": "Tears of Steel · scène 3",
+   "ru": "Tears of Steel · сцена 3",
+   "pt": "Tears of Steel · cena 3"
+  },
+  "src": "library/clips/tos-03.mp4",
+  "poster": "library/clips/tos-03.jpg",
+  "duration": 25.2,
+  "credit": "Tears of Steel © Blender Foundation | mango.blender.org | CC BY 3.0",
+  "license": "CC BY 3.0",
+  "sourceUrl": "https://mango.blender.org",
+  "from": 224.4,
+  "voiceRemoval": "official M&E track",
+  "langs": {
+   "cs": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.29,
+      "text": "Není čeho se bát."
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Thome."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "To je ona."
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Teď."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Ty ji miluješ."
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "Ona je tvým snem!"
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Buď k ní něžný."
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "Buď upřímný! Eh- buď něžný."
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "Připomeň jí, co je to láska."
+     }
+    ],
+    "mt": false
+   },
+   "da": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "Der er intet at være bange for."
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Thom."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Dér er hun."
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Nuvel."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Du elsker hende."
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "Du begærer hende!"
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Vær følsom."
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "Vær ærlig! Øhm... vær følsom."
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "Mind hende om, hvad det vil sige at elske."
+     }
+    ],
+    "mt": false
+   },
+   "de": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "Kein Grund zur Sorge."
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Thom!"
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Da ist sie."
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Also:"
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Du liebst sie."
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "Sie ist dein Ein und Alles."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Sei zärtlich zu ihr."
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "Sei ehrlich! Ähm - sei zärtlich."
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "Erinnere sie daran was Liebe ist."
+     }
+    ],
+    "mt": false
+   },
+   "el": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "Δεν υπάρχει τίποτε το ανησυχητικό."
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Τομ."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Νάτη, εκεί είναι."
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Λοιπόν."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Την αγαπάς."
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "Είναι το πάθος σου!"
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Να είσαι τρυφερός μαζί της."
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "Να είσαι ειλικρινής! Εεε- να είσαι τρυφερός."
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "Θύμισε της τι είναι η αγάπη."
+     }
+    ],
+    "mt": false
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "Nothing to worry about."
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Thom."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "There she is."
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Now."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "You love her."
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "She is your passion!"
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Be tender to her."
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "Be honest! Eh- be tender."
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "Remind her what love is."
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "Nada de qué preocuparse."
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Thom."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Allí está ella."
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Ahora."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Tú la amas."
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "¡Ella es tu pasión!"
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Sé tierno con ella."
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "¡Sé honesto! Eh- sé tierno."
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "Recuérdale lo que es el amor."
+     }
+    ],
+    "mt": false
+   },
+   "fr": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "Rien d'inquiétant."
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Thom."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Elle est là."
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Maintenant."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Tu l'aimes."
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "C'est ta passion."
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Sois tendre avec elle."
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "Sois honnête! Et -sois tendre."
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "Rappelle-lui ce que c'est l'amour."
+     }
+    ],
+    "mt": false
+   },
+   "he": {
+    "lines": [
+     {
+      "start": 0.08,
+      "end": 1.32,
+      "text": ".אין מה לדאוג"
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": ".תום"
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": ".הנה היא"
+     },
+     {
+      "start": 9.12,
+      "end": 10.08,
+      "text": ".עכשיו"
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": ".אתה אוהב אותה"
+     },
+     {
+      "start": 12.6,
+      "end": 14.08,
+      "text": "!היא התשוקה שלך"
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": ".תהייה עדין אליה"
+     },
+     {
+      "start": 17.12,
+      "end": 20.08,
+      "text": ".תהייה כן, אהה - תהייה עדין"
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": ".תזכיר לה מהיא אהבה"
+     }
+    ],
+    "mt": false
+   },
+   "hr": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "Nema brige."
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Tom."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Evo je."
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Sad."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Voliš je."
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "Ona je tvoja strast!"
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Budi nježan prema njoj."
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "Budi iskren! Eh- budi nježan."
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "Podsjeti ju što je ljubav."
+     }
+    ],
+    "mt": false
+   },
+   "hu": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "Nincs miért aggódni."
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Thom."
+     },
+     {
+      "start": 6.6,
+      "end": 8.79,
+      "text": "Thom, itt van &#336;."
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Most."
+     },
+     {
+      "start": 10.6,
+      "end": 11.96,
+      "text": "Szereted &#337;t."
+     },
+     {
+      "start": 12.6,
+      "end": 14.69,
+      "text": "&#336; a szerelmed!"
+     },
+     {
+      "start": 15.6,
+      "end": 16.81,
+      "text": "Légy gyengéd hozzá."
+     },
+     {
+      "start": 17.1,
+      "end": 20.33,
+      "text": "Légy tisztességes! Ööö- Légy gyengéd."
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "Emlékeztesd rá, mi az a szerelem."
+     }
+    ],
+    "mt": false
+   },
+   "id": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "Tidak ada yang perlu dikhawatirkan"
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Thom."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "dia di sana"
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Now."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Kamu mencintainya."
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "Dia adalah yang kamu impikan!"
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Lembutlah kepadanya"
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "Jujurlah! Eh- lembutlah."
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "Ingatkan dia apa itu cinta."
+     }
+    ],
+    "mt": false
+   },
+   "it": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "Tutto è sotto controllo."
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Thom."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Eccola lì."
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Ora."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Tu la ami."
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "È la tua passione!"
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Sii tenero con lei."
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "Sii onesto! Eh- sii tenero."
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "Ricordale cos'è l'amore."
+     }
+    ],
+    "mt": false
+   },
+   "ja": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "心配するな"
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "トム、"
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "あそこに彼女がいる"
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "今"
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "君は彼女が大好きだ"
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "彼女は君の夢だ！"
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "やさしくしてやれ"
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "誠実に！...やさしくな"
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "愛を思い出させるんだ"
+     }
+    ],
+    "mt": false
+   },
+   "nl": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "Niks om zorgen te maken."
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Thom."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Daar is ze."
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Nu."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Je houdt van haar."
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "Ze is jouw passie!"
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Wees zacht voor haar."
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "Wees eerlijk! Eh- doe maar zacht."
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "Herinner haar aan de liefde."
+     }
+    ],
+    "mt": false
+   },
+   "no": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "Ingenting å bekymre seg for."
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Thom."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Der er hun."
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Nå."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Du elsker henne."
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "Du er besatt av henne!"
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Vær øm med henne."
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "Vær ærlig! Eh-vær øm."
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "Påminn henne hva kjærlighet er."
+     }
+    ],
+    "mt": false
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "Nie ma się czym przejmować."
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Thom."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Ona tam jest."
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Teraz."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Kochasz ją."
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "Ona jest twoją namiętnością!"
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Bądź delikatny."
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "Bądź szczery! Hmmm- bądź delikatny."
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "Przypomnij jej, czym jest miłość."
+     }
+    ],
+    "mt": false
+   },
+   "ru": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "Не о чем волноваться."
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Том."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Вот она."
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Здесь."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Ты её любишь."
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "Она твоя страсть!"
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Будь ласков с ней."
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "Будь честен! Будь... ласков."
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "Напомни ей, что такое любовь."
+     }
+    ],
+    "mt": false
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "Нічого не турбуйтеся."
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Том."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Ось і вона."
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "Тепер."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Ти її кохаєш."
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "Вона твоя пристрасть!"
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "Будь ласкавий до неї."
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "Будь чесний, будь ніжний."
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "Нагадайте їй, що таке любов."
+     }
+    ],
+    "mt": true
+   },
+   "zh": {
+    "lines": [
+     {
+      "start": 0.1,
+      "end": 1.3,
+      "text": "沒什麼好擔心的"
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "湯姆"
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "她在那"
+     },
+     {
+      "start": 9.1,
+      "end": 10.1,
+      "text": "就是現在"
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "你是愛她的"
+     },
+     {
+      "start": 12.6,
+      "end": 14.1,
+      "text": "她就是你的熱情"
+     },
+     {
+      "start": 15.6,
+      "end": 16.6,
+      "text": "溫柔點"
+     },
+     {
+      "start": 17.1,
+      "end": 20.1,
+      "text": "要誠懇！溫柔些"
+     },
+     {
+      "start": 20.6,
+      "end": 23.6,
+      "text": "讓她回憶起什麼是愛"
+     }
+    ],
+    "mt": false
+   }
+  },
+  "sourceHash": "062d35a09ce4"
+ },
+ {
+  "id": "tos-04",
+  "film": "Tears of Steel",
+  "genre": "film",
+  "year": 2012,
+  "title": {
+   "uk": "Tears of Steel · сцена 4",
+   "en": "Tears of Steel · scene 4",
+   "de": "Tears of Steel · Szene 4",
+   "pl": "Tears of Steel · scena 4",
+   "es": "Tears of Steel · escena 4",
+   "fr": "Tears of Steel · scène 4",
+   "it": "Tears of Steel · scena 4",
+   "nl": "Tears of Steel · scène 4",
+   "ru": "Tears of Steel · сцена 4",
+   "pt": "Tears of Steel · cena 4"
+  },
+  "src": "library/clips/tos-04.mp4",
+  "poster": "library/clips/tos-04.jpg",
+  "duration": 16.2,
+  "credit": "Tears of Steel © Blender Foundation | mango.blender.org | CC BY 3.0",
+  "license": "CC BY 3.0",
+  "sourceUrl": "https://mango.blender.org",
+  "from": 290.4,
+  "voiceRemoval": "official M&E track",
+  "langs": {
+   "cs": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...tak, akce!"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "Přepis paměti zahájen!"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Jseš pěkná mrcha, Thome!"
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "Umm- Promiň! Omlouvám se."
+     }
+    ],
+    "mt": false
+   },
+   "da": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...og action!"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "Overskrivning af hukommelse undervejs!"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Du er et skvat, Thom."
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "Ups... Det må I undskylde!"
+     }
+    ],
+    "mt": false
+   },
+   "de": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...und, Action!"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "Überschreiben von Speicher läuft!"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Du bist ein Vollidiot, Thom!"
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "Oh - Entschuldigung."
+     }
+    ],
+    "mt": false
+   },
+   "el": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...και, δράση!"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "Αντικατάσταση μνήμης σε εξέλιξη!"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Είσαι άθλιος, Τομ!"
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "Ούπς...Συγνώμη! Συγνώμη."
+     }
+    ],
+    "mt": false
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...and, action!"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "Memory overwrite in progress!"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "You're a jerk, Thom!"
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "Ohp- Sorry! Sorry."
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...y, acción!"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "¡Sobreescritura de la memoria en progreso!"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "¡Eres un imbécil, Thom!"
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "Ups- ¡Perdón! Perdón."
+     }
+    ],
+    "mt": false
+   },
+   "fr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "…et, action!"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "Écrasement de mémoire en cours!"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "T'es un salaud, Thom."
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "Oh -Désolé! pardon."
+     }
+    ],
+    "mt": false
+   },
+   "he": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "!ו, אקשן..."
+     },
+     {
+      "start": 6.08,
+      "end": 7.6,
+      "text": "!דריסת זכרון התחילה"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "!אתה אדיוט, תום"
+     },
+     {
+      "start": 12.08,
+      "end": 14.6,
+      "text": ".אהופ - סליחה! סליחה"
+     }
+    ],
+    "mt": false
+   },
+   "hr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...i, akcija!"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "Izmjenjivanje sjećanja u procesu!"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Ti si kreten, Tom!"
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "Ohp- Oprosti! Oprosti."
+     }
+    ],
+    "mt": false
+   },
+   "hu": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...ééés, action!"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "A memória felülírása folyamatban!"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Hogy te mekkora idióta vagy, Thom!"
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "Oh- Bocsánat! Bocsáss meg."
+     }
+    ],
+    "mt": false
+   },
+   "id": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...dan, action!"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "penulisan ulang ingatan dalam proses!"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Kamu bajingan, Thom!"
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "Ohp- Maaf! Maaf."
+     }
+    ],
+    "mt": false
+   },
+   "it": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...e, azione!"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "Sovrascrittura memoria in corso!"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Sei un idiota, Thom!"
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "Oh, scusate! Scusate."
+     }
+    ],
+    "mt": false
+   },
+   "ja": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...よし、アクション！"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "メモリ上書き進行中！"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "あなたは馬鹿よ、トム！"
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "おっと、すまんすまん！"
+     }
+    ],
+    "mt": false
+   },
+   "nl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...en, actie!"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "Geheugen overschrijven begonnen!"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Je bent een eikel, Thom."
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "Oeps- Sorry! Sorry."
+     }
+    ],
+    "mt": false
+   },
+   "no": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "... og action!"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "Minneoverskriving er satt i gang!"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Du er en dust, Thom!"
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "Ops-Sorry! Unnskyld."
+     }
+    ],
+    "mt": false
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...i, akcja!"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "Nadpisywanie pamięci w toku!"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Jesteś frajerem, Thom!"
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "Ups- Sorry! Sorry."
+     }
+    ],
+    "mt": false
+   },
+   "ru": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...и, начали!"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "Начата перезапись памяти!"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Ты придурок, Том!"
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "Ой, простите! Простите..."
+     }
+    ],
+    "mt": false
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...і, акція!"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "Перезапис пам'яті в процесі!"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "Ти дурень, Том!"
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "Вибачте, вибачте."
+     }
+    ],
+    "mt": true
+   },
+   "zh": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...好，開演！"
+     },
+     {
+      "start": 6.1,
+      "end": 7.6,
+      "text": "記憶覆寫開始！"
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "你真是爛透了，湯姆！"
+     },
+     {
+      "start": 12.1,
+      "end": 14.6,
+      "text": "噢，抱歉，不好意思"
+     }
+    ],
+    "mt": false
+   }
+  },
+  "sourceHash": "062d35a09ce4"
+ },
+ {
+  "id": "tos-05",
+  "film": "Tears of Steel",
+  "genre": "film",
+  "year": 2012,
+  "title": {
+   "uk": "Tears of Steel · сцена 5",
+   "en": "Tears of Steel · scene 5",
+   "de": "Tears of Steel · Szene 5",
+   "pl": "Tears of Steel · scena 5",
+   "es": "Tears of Steel · escena 5",
+   "fr": "Tears of Steel · scène 5",
+   "it": "Tears of Steel · scena 5",
+   "nl": "Tears of Steel · scène 5",
+   "ru": "Tears of Steel · сцена 5",
+   "pt": "Tears of Steel · cena 5"
+  },
+  "src": "library/clips/tos-05.mp4",
+  "poster": "library/clips/tos-05.jpg",
+  "duration": 15.2,
+  "credit": "Tears of Steel © Blender Foundation | mango.blender.org | CC BY 3.0",
+  "license": "CC BY 3.0",
+  "sourceUrl": "https://mango.blender.org",
+  "from": 314.4,
+  "voiceRemoval": "official M&E track",
+  "langs": {
+   "cs": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 1.1,
+      "text": "\"CILIE, PODÍVEJ, MUSÍME JÍT ZA SVÝMI SNY..."
+     },
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Cilie, podívej."
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Musíme jít za svými sny."
+     },
+     {
+      "start": 6.6,
+      "end": 8.1,
+      "text": "Ty máš svoji robotiku..."
+     },
+     {
+      "start": 8.6,
+      "end": 10.6,
+      "text": "...A JÁ PROSTĚ CHCI BÝT BOREC VE VESMÍRU.\""
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "...a já prostě chci být borec ve vesmíru."
+     }
+    ],
+    "mt": false
+   },
+   "da": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Hør Celia."
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Vi er nødt til at følge vores drømme."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Du har dine robotter..."
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "...og jeg ønsker bare at virke imponerende i det ydre rum."
+     }
+    ],
+    "mt": false
+   },
+   "de": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Schau Celia."
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Wir müssen beide unserer Bestimmung folgen."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Du hast deinen Roboterkram..."
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "...und ich will einfach nur superflott durch das Weltall düsen."
+     }
+    ],
+    "mt": false
+   },
+   "el": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Κοίτα Σίλια."
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "πρέπει να κάνουμε αυτό που αγαπάμε..."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Εσύ έχεις τη ρομποτική σου..."
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "...και εγώ απλά θέλω είμαι τέλεια στο διάστημα."
+     }
+    ],
+    "mt": false
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Look Celia."
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "We have to follow our passions."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "You have your robotics..."
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "...and I just want to be awesome in space."
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Mira Celia."
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Debemos seguir nuestras pasiones."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Tú tienes tu robótica..."
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "...y yo sólo quiero ser el fantástico en el espacio."
+     }
+    ],
+    "mt": false
+   },
+   "fr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Celia."
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "On doit suivre nos passions."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "...t'as la robotique,"
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "et je veux juste être super dans l'espace."
+     }
+    ],
+    "mt": false
+   },
+   "he": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": ".תראי סיליה"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": ".אנחנו צריכים לרדוף אחרי התשוקה שלנו"
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "...לך יש את הרובוטיקה שלך"
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": ".ואני רק רוצה להיות מגניב בחלל..."
+     }
+    ],
+    "mt": false
+   },
+   "hr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Gledaj Celia."
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Trebamo slijediti naše strasti."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Imaš svoju robotiku..."
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "...i ja samo želim biti nevjerovatan u svemiru."
+     }
+    ],
+    "mt": false
+   },
+   "hu": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Nézd Celia."
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Követnünk kell a szenvedélyünket."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Neked ott a robotika..."
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "...én pedig egyszerüen csak jó &#369;rhajós akarok lenni."
+     }
+    ],
+    "mt": false
+   },
+   "id": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Dengar Celia."
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Kita harus mengikuti mimpi kita."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Kamu punya keahlian robot..."
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "...dan Aku hanya ingin berhasil di angkasa"
+     }
+    ],
+    "mt": false
+   },
+   "it": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Senti, Celia."
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Dobbiamo seguire le nostre passioni."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Tu hai la robotica..."
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "...e io voglio essere fantastico nello spazio."
+     }
+    ],
+    "mt": false
+   },
+   "ja": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "セリア、"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "僕たちは夢を追いかけないと"
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "君はロボット工学があるし..."
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "...僕も宇宙に行きたいだけなんだ"
+     }
+    ],
+    "mt": false
+   },
+   "nl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Kijk Celia."
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "We moeten onze passies volgen."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Jij hebt jouw robotica,"
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "...en ik wil gewoon lekker de ruimte in."
+     }
+    ],
+    "mt": false
+   },
+   "no": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Hør, Celia!"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Vi må følge våre lidenskaper."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Du har din robotikk ..."
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "... og jeg vil bare være rå i verdensrommet."
+     }
+    ],
+    "mt": false
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Słuchaj Celia."
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "powinniśmy kierować się własnymi pasjami."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Ty masz swoją robotykę..."
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "...a ja chcę tylko stać się zajebisty w kosmosie."
+     }
+    ],
+    "mt": false
+   },
+   "ru": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Послушай Селия."
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Мы должны следовать нашим желаниям."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "У тебя есть твои роботы..."
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "...а я хочу быть самым крутым в космосе."
+     }
+    ],
+    "mt": false
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "Подивіться, Селія."
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Ми повинні піти за своїми страстями."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Ти маєш свою робототехніку..."
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "...і я просто хочу бути чудовим у космосі."
+     }
+    ],
+    "mt": true
+   },
+   "zh": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 2.6,
+      "text": "聽著，希莉亞"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "我們必須順著我們的感覺走"
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "你熱愛機械工學..."
+     },
+     {
+      "start": 10.6,
+      "end": 13.6,
+      "text": "...而我只是想去太空中耍帥一下"
+     }
+    ],
+    "mt": false
+   }
+  },
+  "sourceHash": "062d35a09ce4"
+ },
+ {
+  "id": "tos-06",
+  "film": "Tears of Steel",
+  "genre": "film",
+  "year": 2012,
+  "title": {
+   "uk": "Tears of Steel · сцена 6",
+   "en": "Tears of Steel · scene 6",
+   "de": "Tears of Steel · Szene 6",
+   "pl": "Tears of Steel · scena 6",
+   "es": "Tears of Steel · escena 6",
+   "fr": "Tears of Steel · scène 6",
+   "it": "Tears of Steel · scena 6",
+   "nl": "Tears of Steel · scène 6",
+   "ru": "Tears of Steel · сцена 6",
+   "pt": "Tears of Steel · cena 6"
+  },
+  "src": "library/clips/tos-06.mp4",
+  "poster": "library/clips/tos-06.jpg",
+  "duration": 14.2,
+  "credit": "Tears of Steel © Blender Foundation | mango.blender.org | CC BY 3.0",
+  "license": "CC BY 3.0",
+  "sourceUrl": "https://mango.blender.org",
+  "from": 337.4,
+  "voiceRemoval": "official M&E track",
+  "langs": {
+   "cs": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Takže už jdou. Zbývají dvě minuty!"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "Přidej, Thome!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Vivacissimo!"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "Nemůžeš prostě přiznat, že jsi vyklepanej z mojí robotický ruky?"
+     }
+    ],
+    "mt": false
+   },
+   "da": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Okay, de er på vej. I har to minutter!"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "Skynd dig nu, Thom!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Vivacissimo!"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "Hvorfor indrømmer du ikke bare at min robothånd skræmmer dig?"
+     }
+    ],
+    "mt": false
+   },
+   "de": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Okay, sie kommen. Noch zwei Minuten!"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "Mach hin, Thom!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Vivacissimo!"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "Wieso gibst du nicht einfach zu dass dich meine Roboterhand irre macht?"
+     }
+    ],
+    "mt": false
+   },
+   "el": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Έρχονται. Δύο λεπτά ακόμα!"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "Λίγο πιο γρήγορα, Τομ!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Λίγο πιο ζωηρά!"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "Γιατί δεν παραδέχεσαι επιτέλους πως απλά σε φρικάρει το ρομποτικό μου χέρι;"
+     }
+    ],
+    "mt": false
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Okay, they're coming. Two minutes left!"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "Speed it up, Thom!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Vivacissimo!"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "Why don't you just admit that you're freaked out by my robot hand?"
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Están en camino. ¡Quedan dos minutos!"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "¡Apresúrate, Thom!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "¡Vivacissimo!"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "¡¿Por qué no admites que te da miedo mi brazo robot?!"
+     }
+    ],
+    "mt": false
+   },
+   "fr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "D'accord, ils arrivent. Deux minutes !"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "Plus vite, Thom !"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Vivacissimo !"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "Pourquoi est ce que t'admets pas que t'as peur de ma main robotique?"
+     }
+    ],
+    "mt": false
+   },
+   "he": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "!בסדר, הם באים. נשארו שתי דקות"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "!תמהר, תום"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Vivacissimo!"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "למה שלא תודה שאתה מתחרפן ?מהיד הרובוטית שלי"
+     }
+    ],
+    "mt": false
+   },
+   "hr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "U redu, dolaze. Dvije minute ostalo!"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "Ubrzaj, Tom!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Vivacissimo!"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "Zašto jednostavno ne priznaš da si izbezumljen mojom robotskom rukom?"
+     }
+    ],
+    "mt": false
+   },
+   "hu": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Oké, jönnek. Még két perc van hátra!"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "Gyorsabban, Thom!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Vivacissimo!"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "Miért nem ismered be egyszer&#369;en, hogy viszolyogsz a robotkezemt&#337;l?"
+     }
+    ],
+    "mt": false
+   },
+   "id": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Okay, mereka datang. Tinggal dua menit!"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "Percepat, Thom!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Lincah!"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "Kenapa kamu tidak mengakui Kalau kamu takut dengan tangan robotku?"
+     }
+    ],
+    "mt": false
+   },
+   "it": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Okay, arrivano. Abbiamo due minuti!"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "Più veloce, Thom!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Vivacissimo!"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "Dillo che la mia mano robotica ti fa senso!"
+     }
+    ],
+    "mt": false
+   },
+   "ja": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "やつらが来ました。あと2分！"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "トム、急いでくれ！"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "ヴィヴァチッシモ！"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "なぜ私のロボットハンドが 怖くなったっていわないの？"
+     }
+    ],
+    "mt": false
+   },
+   "nl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Okee, ze komen! Nog twee minuten!"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "Sneller, Thom!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Vivacissimo!"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "Waarom erken je niet gewoon dat je eng wordt van mijn robot hand?"
+     }
+    ],
+    "mt": false
+   },
+   "no": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "De kommer. To minutter igjen!"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "Skynd deg, Thom!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Vivacissimo!"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "Hvorfor kan du ikke bare innrømme at du er vettskremt av robothånden min?"
+     }
+    ],
+    "mt": false
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Ok, nadchodzą. Dwie minuty!"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "Przyspiesz, Thom!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Vivacissimo!"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "Czemu się po prostu nie przyznasz, że odwala ci z powodu mojej cybernetycznej ręki?"
+     }
+    ],
+    "mt": false
+   },
+   "ru": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Так, они идут. У нас две минуты!"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "Поднажми, Том!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Поживее!"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "Почему ты просто не признаешь, что психуешь из-за моей руки?"
+     }
+    ],
+    "mt": false
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Добре, вони приїжджають."
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "Поспішіть, Том!"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "Вівацизімо!"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "Чому ти просто не визнаєш, що ти злякаєш від моєї роботичної руки?"
+     }
+    ],
+    "mt": true
+   },
+   "zh": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "好的，它們來了。還有兩分鐘！"
+     },
+     {
+      "start": 5.6,
+      "end": 6.6,
+      "text": "快點，湯姆！"
+     },
+     {
+      "start": 7.6,
+      "end": 8.6,
+      "text": "生動一點！"
+     },
+     {
+      "start": 9.6,
+      "end": 12.6,
+      "text": "你為什麼不肯承認被我的機械手臂嚇壞了？"
+     }
+    ],
+    "mt": false
+   }
+  },
+  "sourceHash": "062d35a09ce4"
+ },
+ {
+  "id": "tos-07",
+  "film": "Tears of Steel",
+  "genre": "film",
+  "year": 2012,
+  "title": {
+   "uk": "Tears of Steel · сцена 7",
+   "en": "Tears of Steel · scene 7",
+   "de": "Tears of Steel · Szene 7",
+   "pl": "Tears of Steel · scena 7",
+   "es": "Tears of Steel · escena 7",
+   "fr": "Tears of Steel · scène 7",
+   "it": "Tears of Steel · scena 7",
+   "nl": "Tears of Steel · scène 7",
+   "ru": "Tears of Steel · сцена 7",
+   "pt": "Tears of Steel · cena 7"
+  },
+  "src": "library/clips/tos-07.mp4",
+  "poster": "library/clips/tos-07.jpg",
+  "duration": 22.2,
+  "credit": "Tears of Steel © Blender Foundation | mango.blender.org | CC BY 3.0",
+  "license": "CC BY 3.0",
+  "sourceUrl": "https://mango.blender.org",
+  "from": 354.4,
+  "voiceRemoval": "official M&E track",
+  "langs": {
+   "cs": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 2.1,
+      "text": "CILIE, MNĚ SE TVOJE ROBOTICKÁ RUKA MOC LÍBÍ"
+     },
+     {
+      "start": 2.6,
+      "end": 4.6,
+      "text": "Cilie, poslouchej, byl jsem mladej..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "...a parchant."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Ale kvůli tomu není potřeba ničit svět."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Proč to dělá?"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "Tuhle už jsme zkoušeli!"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "Přerušit!"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "Střih!"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "Uááááá!"
+     }
+    ],
+    "mt": false
+   },
+   "da": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "Hør Celia, jeg var ung..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "...og et fjols."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Men det er ingen grund til at udrydde verden"
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Hvorfor gør han det?"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "Vi har allerede prøvet det!"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "Afbryd!"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "Cut!"
+     }
+    ],
+    "mt": false
+   },
+   "de": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "Pass auf, Celia, ich war jung..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "... und ein Arsch."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Aber das ist noch lange kein Grund die Welt zu zerstören."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Warum tut er das?"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "Das haben wir doch schon probiert!"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "Abbruch!"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "Schnitt!"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "Aaahh!"
+     }
+    ],
+    "mt": false
+   },
+   "el": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "Άκου Σίλια, ήμουν μικρός τότε..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "...και ένα αρχίδι."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Άλλα αυτό δεν είναι λόγος να καταστρέψεις τον κόσμο."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Γιατί κάνει αυτό;"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "Αφού το έχουμε ήδη δοκιμάσει αυτό!"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "Κλείσε το!"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "Σταμάτα το!"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "ουάαααα!"
+     }
+    ],
+    "mt": false
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "Listen Celia, I was young..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "...and a dick."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "But that's no reason to destroy the world."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Why does he do this?"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "We already tried that one!"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "Abort!"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "Cut!"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "Whoaaa!"
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "Escucha Celia, yo era joven..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "...y un idiota."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Pero esa no es razón para destruir el mundo."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "¿Por qué hace eso?"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "¡Ya lo intentamos!"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "¡Aborten!"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "¡Corte!"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "¡Woaaa!"
+     }
+    ],
+    "mt": false
+   },
+   "fr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "Ecoute Celia, j'étais jeune..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "...et con."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Mais ce n'est pas une raison pour détruire la planète."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Pourquoi est-ce qu'il fait ça?"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "On a déjà essayé celui-là !"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "Arrête !"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "Coupez !"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "Whoaaa !"
+     }
+    ],
+    "mt": false
+   },
+   "he": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "...תקשיבי סיליה, הייתי צעיר"
+     },
+     {
+      "start": 5.12,
+      "end": 6.6,
+      "text": ".ואידיוט..."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "אבל זו לא סיבה .להשמיד את העולם"
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "?למה הוא עושה את זה"
+     },
+     {
+      "start": 12.08,
+      "end": 14.08,
+      "text": "!כבר ניסינו את זה"
+     },
+     {
+      "start": 17.12,
+      "end": 18.08,
+      "text": "!בטל"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "!קאט"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "!ווואאא"
+     }
+    ],
+    "mt": false
+   },
+   "hr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "Gledaj Celia, Bio sam mlad..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "...i kreten."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Ali to nije razlog za uništiti svijet."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Zašto to čini?"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "Već smo to probali!"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "Prekid!"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "Rez!"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "Whoaaa!"
+     }
+    ],
+    "mt": false
+   },
+   "hu": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "Nézd Celia, fiatal voltam..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "...és egy pöcs."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "De ez nem ok arra, hogy elpusztítsd a világot."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Miért csinálja ezt?"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "Ezt már megpróbáltuk egyszer!"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "Leállunk!"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "Vágás!"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "Whoaaa!"
+     }
+    ],
+    "mt": false
+   },
+   "id": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "Dengarkan Celia, aku masih muda..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "...dan brengsek"
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Tapi itu bukan alasan untuk menghancurkan dunia."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Kenapa dia mengatakan itu?"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "Kami sudah mencoba itu!"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "Batalkan!"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "Hentikan!"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "Whoaaa!"
+     }
+    ],
+    "mt": false
+   },
+   "it": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "Senti Celia, ero giovane..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "...e stronzo."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Ma non è un buon motivo per distruggere il mondo."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Perchè fa così?"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "L'abbiamo già provata questa!"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "Annullare!"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "Taglia!"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "Whoa!"
+     }
+    ],
+    "mt": false
+   },
+   "ja": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "聞いてくれセリア、僕は若かった..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "...そして馬鹿だった"
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "でもそれは世界を滅ぼす 理由にはならないよ"
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "なぜ彼はあんなことを？"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "すでに試したんだよ！"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "中止！"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "カット！"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "うわぁー！"
+     }
+    ],
+    "mt": false
+   },
+   "nl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "Luister Celia, ik was jong..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "...en een lul."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Maar dat is nog geen reden om de wereld te vernietigen."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Waarom doet hij dit?"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "Dat hebben we al geprobeerd!"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "Afbreken!"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "Cut!"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "Ooooh!"
+     }
+    ],
+    "mt": false
+   },
+   "no": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "Hør, Celia. Jeg var ung ..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "... og en drittsekk."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Men det er ingen grunn til å ødelegge verden."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Hvorfor gjør han dette?"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "Vi har allerede prøvd den!"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "Avbryt!"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "Kutt!"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "Whoaaa!"
+     }
+    ],
+    "mt": false
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "Posłuchaj Celia, byłem młody..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "...i byłem dupkiem."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Lecz to nie jest powód dla którego trzeba niszczyć Ziemię."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Czemu on to robi?"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "Już to przerabialiśmy!"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "Przerwać!"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "Cięcie!"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "Waaaa!"
+     }
+    ],
+    "mt": false
+   },
+   "ru": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "Послушай, Селия. Я был молод..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "...и глуп."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Но это не причина, чтобы разрушать весь мир."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Почему он это делает?"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "Мы же уже пробовали это!"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "Отмена!"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "Стоп!"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "Ааааааа?"
+     }
+    ],
+    "mt": false
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "Слухай, Селія, я був молодий..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "...і член."
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "Але це не причина руйнувати світ."
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "Чому він це робить?"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "Ми вже спробували це!"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "Аборт!"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "Перерізайте!"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "Що ж!"
+     }
+    ],
+    "mt": true
+   },
+   "zh": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.6,
+      "text": "聽著，希莉亞，我那時還年輕..."
+     },
+     {
+      "start": 5.1,
+      "end": 6.6,
+      "text": "...只是個小屁孩"
+     },
+     {
+      "start": 6.6,
+      "end": 8.6,
+      "text": "但是這不是毀滅這個世界的理由"
+     },
+     {
+      "start": 10.6,
+      "end": 11.6,
+      "text": "他為啥要這麼說？"
+     },
+     {
+      "start": 12.1,
+      "end": 14.1,
+      "text": "我們已經試過這個情景了！"
+     },
+     {
+      "start": 17.1,
+      "end": 18.1,
+      "text": "中止！"
+     },
+     {
+      "start": 18.6,
+      "end": 19.6,
+      "text": "停！"
+     },
+     {
+      "start": 19.6,
+      "end": 20.6,
+      "text": "噢啊啊啊！"
+     }
+    ],
+    "mt": false
+   }
+  },
+  "sourceHash": "062d35a09ce4"
+ },
+ {
+  "id": "tos-08",
+  "film": "Tears of Steel",
+  "genre": "film",
+  "year": 2012,
+  "title": {
+   "uk": "Tears of Steel · сцена 8",
+   "en": "Tears of Steel · scene 8",
+   "de": "Tears of Steel · Szene 8",
+   "pl": "Tears of Steel · scena 8",
+   "es": "Tears of Steel · escena 8",
+   "fr": "Tears of Steel · scène 8",
+   "it": "Tears of Steel · scena 8",
+   "nl": "Tears of Steel · scène 8",
+   "ru": "Tears of Steel · сцена 8",
+   "pt": "Tears of Steel · cena 8"
+  },
+  "src": "library/clips/tos-08.mp4",
+  "poster": "library/clips/tos-08.jpg",
+  "duration": 19.2,
+  "credit": "Tears of Steel © Blender Foundation | mango.blender.org | CC BY 3.0",
+  "license": "CC BY 3.0",
+  "sourceUrl": "https://mango.blender.org",
+  "from": 379.4,
+  "voiceRemoval": "official M&E track",
+  "langs": {
+   "cs": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Neeeee!"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Zlomils mi srdce."
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Já vím."
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Zapomněls mě na Zemi."
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Já vím."
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "Měla bych tě prostě rozmáčknout."
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Já"
+     }
+    ],
+    "mt": false
+   },
+   "da": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Nej!"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Du har knust mit hjerte."
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Det ved jeg."
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Du glemte mig på Jorden."
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Det ved jeg."
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "Jeg burde knuse dig."
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Jeg er..."
+     }
+    ],
+    "mt": false
+   },
+   "de": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "Aaahhh!"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Neeein!"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Du hast mir das Herz gebrochen!"
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Ich weiß."
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Du hast mich auf der Erde zurückgelassen."
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Ich weiß."
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "Ich sollte dich einfach zermalmen!"
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Es"
+     }
+    ],
+    "mt": false
+   },
+   "el": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "Γουάαααα!"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Όχι!"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Μου έσπασες την καρδιά."
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Το ξέρω."
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Με ξέχασες στη γη."
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Το ξέρω."
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "Θα έπρεπε απλά να σε λιώσω."
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Εγώ"
+     }
+    ],
+    "mt": false
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "Whoaaa!"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Nooooo!"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "You broke my heart."
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "I know."
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "You forgot me on earth."
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "I know."
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "I should just crush you."
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "I'm"
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "¡Woaaa!"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "¡Nooooo!"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Me rompiste el corazón."
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Lo sé."
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Me olvidaste en la tierra."
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Lo sé."
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "Debería triturarte."
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Lo"
+     }
+    ],
+    "mt": false
+   },
+   "fr": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "Whoaaa !"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Nooooonnn !"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "T'as brisé mon coeur"
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Je sais."
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Tu m'as oubliée sur terre."
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Je sais"
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "Je devrais t'écraser."
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Je"
+     }
+    ],
+    "mt": false
+   },
+   "he": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "!ווואאא"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "!לאאאא"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "!אתה שברת את ליבי"
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": ".אני יודע"
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": ".אתה שכחת אותי על כדור הארץ"
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": ".אני יודע"
+     },
+     {
+      "start": 11.08,
+      "end": 13.6,
+      "text": "!אני צריכה למחוץ אותך"
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "אני"
+     }
+    ],
+    "mt": false
+   },
+   "hr": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "Whoaaa!"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Neeeee!"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Slomio si mi srce."
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Znam."
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Zaboravio si me na zemlji."
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Znam."
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "Trebala sam te zdrobiti samo."
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Oo"
+     }
+    ],
+    "mt": false
+   },
+   "hu": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "Whoaaa!"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Neeeeem!"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Összetörted a szívem."
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Tudom."
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Elfelejtettél itt a földön."
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Tudom."
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "Csak össze kellene, hogy zúzzalak."
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Én,"
+     }
+    ],
+    "mt": false
+   },
+   "id": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "Whoaaa!"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Tidaaaaakkkkkk!"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Kamu melukai hatiku"
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Aku tahu."
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Kamu melupakanku di Bumi"
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Aku tahu."
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "Matilah kau."
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Aku..."
+     }
+    ],
+    "mt": false
+   },
+   "it": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "Whoa!"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "No!"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Mi hai spezzato il cuore."
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Lo so."
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Mi hai dimenticato sulla terra."
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Lo so."
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "Dovrei semplicemente schiacciarti!"
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Mi..."
+     }
+    ],
+    "mt": false
+   },
+   "ja": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "うわ！"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "だめだぁー！"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "あなたは私を傷つけた"
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "わかってる"
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "地球にいる私を忘れた"
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "わかってる"
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "あなたを殺すかもしれない"
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "本当は―"
+     }
+    ],
+    "mt": false
+   },
+   "nl": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "Ooooh!"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Neeee!"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Jij brak mijn hart."
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Weet ik."
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Je vergat me hier op aarde."
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Weet ik."
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "Ik zou je gewoon moeten vermorzelen."
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Ik"
+     }
+    ],
+    "mt": false
+   },
+   "no": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "Nei!"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Neeeei!"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Du knuste hjertet mitt!"
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Jeg vet."
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Du glemte meg på jorden."
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Jeg vet."
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "Jeg burde knuse deg!"
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Jeg"
+     }
+    ],
+    "mt": false
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "Waaaa!"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Nieeee!"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Złamałeś mi serce."
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Wiem."
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Zapomniałeś o mnie, tu na Ziemi."
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Wiem."
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "Powinnam cię zmiażdżyć."
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Ja"
+     }
+    ],
+    "mt": false
+   },
+   "ru": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "Ааааааа?"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Нееет!"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Ты разбил мне сердце."
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Я знаю."
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Ты забыл меня на Земле."
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Я знаю."
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "Я должна раздавить тебя!"
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Я..."
+     }
+    ],
+    "mt": false
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "Що ж!"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "Ні, ні!"
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "Ти зламав моє серце."
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "Я знаю. Я знаю."
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "Ти забув мене на землі."
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "Я знаю. Я знаю."
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "Я повинен тебе просто зруйнувати."
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "Я так думаю."
+     }
+    ],
+    "mt": true
+   },
+   "zh": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "噢啊啊啊！"
+     },
+     {
+      "start": 1.6,
+      "end": 3.6,
+      "text": "不..."
+     },
+     {
+      "start": 3.6,
+      "end": 5.6,
+      "text": "你傷透了我的心"
+     },
+     {
+      "start": 6.6,
+      "end": 7.6,
+      "text": "我知道"
+     },
+     {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "你把我拋棄在地球上"
+     },
+     {
+      "start": 9.6,
+      "end": 10.6,
+      "text": "我知道"
+     },
+     {
+      "start": 11.1,
+      "end": 13.6,
+      "text": "我應該把你碎屍萬段"
+     },
+     {
+      "start": 16.6,
+      "end": 17.6,
+      "text": "對..."
+     }
+    ],
+    "mt": false
+   }
+  },
+  "sourceHash": "062d35a09ce4"
+ },
+ {
+  "id": "sintel-01",
+  "film": "Sintel",
+  "genre": "cartoon",
+  "year": 2010,
+  "title": {
+   "uk": "Sintel · сцена 1",
+   "en": "Sintel · scene 1",
+   "de": "Sintel · Szene 1",
+   "pl": "Sintel · scena 1",
+   "es": "Sintel · escena 1",
+   "fr": "Sintel · scène 1",
+   "it": "Sintel · scena 1",
+   "nl": "Sintel · scène 1",
+   "ru": "Sintel · сцена 1",
+   "pt": "Sintel · cena 1"
+  },
+  "src": "library/clips/sintel-01.mp4",
+  "poster": "library/clips/sintel-01.jpg",
+  "duration": 33.6,
+  "credit": "Sintel © Blender Foundation | durian.blender.org | CC BY 3.0",
+  "license": "CC BY 3.0",
+  "sourceUrl": "https://durian.blender.org",
+  "from": 110.2,
+  "voiceRemoval": "official M&E track",
+  "langs": {
+   "cs": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Tato čepel má temnou minulost."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Prolila mnoho nevinné krve."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Jsi blázen, že cestuješ sama, úplně nepřipravená."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Máš štěstí, že jsi stále naživu."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Děkuji."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Takže..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "Co tě přivádí do země Strážců brány?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Někoho hledám."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Někoho velmi drahého? Spřízněnou duši?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "Draka."
+     }
+    ],
+    "mt": false
+   },
+   "da": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Denne klinge har en mørk fortid."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Det har udgydt meget uskyldigt blod."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Du er et fjols for at rejse alene, helt uforberedt."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Du er heldig, dit blod flyder stadig rundt i dig."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Tak."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Så..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "Hvad bringer dig til The Land of the Gatekeepers?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Jeg leder efter nogen."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Nogen meget kær? En åndsfælle?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "En drage."
+     }
+    ],
+    "mt": false
+   },
+   "de": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Diese Klinge birgt eine finstere Vergangenheit."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Durch sie wurde viel unschuldiges Blut vergossen."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Es ist töricht, so ganz allein und unvorbereitet zu reisen!"
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Du kannst von Glück sagen, dass dein Blut noch in deinen Adern fließt."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Danke."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Also..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "...was führt dich in die Lande der Torwaechter?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Ich suche jemanden."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Ein teurer Freund? Eine verwandte Seele?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "Ein Drache."
+     }
+    ],
+    "mt": false
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "This blade has a dark past."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "It has shed much innocent blood."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "You're a fool for traveling alone, so completely unprepared."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "You're lucky your blood's still flowing."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Thank you."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "So..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "What brings you to the land of the gatekeepers?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "I'm searching for someone."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Someone very dear? A kindred spirit?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "A dragon."
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Esta hoja tiene un pasado oscuro."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Ha derramado mucha sangre inocente."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Eres una tonta por viajar sola, sin ninguna preparación."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Tienes suerte de que aún corra sangre por tus venas."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Gracias."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Entonces..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "Qué te trae a la tierra de los guardianes?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Estoy buscando a alguien."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Alguien muy querido? Un alma gemela?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "Un dragón."
+     }
+    ],
+    "mt": false
+   },
+   "fi": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Tällä terällä o pimmee menneesyys."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Se o vuoattanna palajo viatonta verta."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Et oo kovinkaa fiksu ku itekses kuleksit tuolleesa, iliman kunnon valamistaatumista."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Tuurilla oot hengissä vielj."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Kiitosta."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Niin..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "Minkäs takija sinä tänne portivvartijoitten mualimmaan kolusit?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Etiskelen yhtäkuta."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Jottai hirveen rakasta? Syvänkäpystä?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "Lohkiärmettä."
+     }
+    ],
+    "mt": false
+   },
+   "fr": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Cette lame a un sombre passé."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Elle a fait couler bien du sang innocent."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Tu es bien idiote de voyager seule sans la moindre préparation."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Tu as de la chance que ton sang coule encore dans tes veines."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Merci."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Alors..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "Qu'est-ce qui t'amène sur la terre des gardiens ?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Je recherche quelqu'un."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Quelqu'un de très cher ? Une âme sœur ?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "Un dragon."
+     }
+    ],
+    "mt": false
+   },
+   "he": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": ".ללהב הזה יש עבר אפל"
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": ".הוא שפך כמויות רבות של דם חף מפשע"
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "לטייל כאן לבד ללא שום הכנות מראש .זו משאלת מוות"
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": ".יש לך מזל שעדיין זורם דם בעורקיך"
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": ".תודה לך"
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "...ובכן"
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "מה מביא אותך ?לארץ שומרי הסף"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": ".אני מחפשת מישהו"
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "?מישהו יקר ללבך ?נפש תאומה"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": ".דרקון"
+     }
+    ],
+    "mt": false
+   },
+   "hr": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Ova oštrica ima mračnu prošlost."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Prolila je mnogo nevine krvi."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Glupo je što putuješ sama, potpuno nepripremljena."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Možeš biti sretna da ti krv još teče."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Hvala."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Dakle..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "Što te vodi u zemlju stražara?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Tražim nekoga."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Dragu osobu? Srodnu dušu?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "Zmaja."
+     }
+    ],
+    "mt": false
+   },
+   "hu": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Sötét a múltja ennek a pengének."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Oly sok ártatlan vért ontott."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Őrültség így egyedül kószálni, teljesen felkészületlenül."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Szerencsés vagy, hogy a véred még a testedben kering."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Köszönöm."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Nos..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "Mi szél hozott az őrzők földjére?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Keresek valakit."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Valakit, aki nagyon kedves számodra? Egy rokon lelket?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "Egy sárkányt."
+     }
+    ],
+    "mt": false
+   },
+   "id": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Mata tombak ini mempunyai masa lalu yang kelam."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Banyak menumpahkan darah yang tidak bersalah."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Kau orang yang bodoh untuk berkelana sendirian, tanpa persiapan apa-apa."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Kau beruntung darahmu masih mengalir."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Terima kasih."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Jadi..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "Apa yang membuatmu ke daratan sang penjaga gerbang?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Aku mencari seseorang."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Seseorang yang kau sayangi? Seorang arwah keluarga?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "Seekor naga."
+     }
+    ],
+    "mt": false
+   },
+   "it": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Questa lama ha un oscuro passato."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Ha sparso molto sangue innocente."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Sei sciocca a viaggiare sola, completamente impreparata."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Sei fortunato che il tuo sangue scorra ancora."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Grazie."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Quindi..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "Cosa ti porta nella terra dei guardiani?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Sto cercando qualcuno."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Qualcuno molto caro? Un'anima gemella?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "Un drago."
+     }
+    ],
+    "mt": false
+   },
+   "ja": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "この剣には暗い過去が"
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "多くの罪なき人の血で汚れている"
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "そんな頼りないのに 一人旅とは無茶なことを"
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "生きているのが不思議な位じゃ"
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "ありがとう"
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "で…"
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "なぜ「門番の地」に来たのかね？"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "探しているんです"
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "大切な人？ 親類かい？"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "ドラゴンを"
+     }
+    ],
+    "mt": false
+   },
+   "nl": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Dit wapen heeft een donker verleden."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Het heeft veel onschuldig bloed doen vloeien."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Het is dom dat je alleen reist, zo onvoorbereid."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Je hebt geluk dat je bloed nog stroomt."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Dank u."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Dus..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "Wat brengt je naar het land van de poortwachters?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Ik ben op zoek naar iemand. 9 00:02:18,000 --> 00:02:22,200 Een dierbare? Een zielsverwant?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "Een draak."
+     }
+    ],
+    "mt": false
+   },
+   "no": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Dette våpenet har en mørk fortid."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Det har spilt mye uskyldig blod."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Det er idiotisk av deg å reise alene, så fullstendig uforberedt."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Vær glad du fortsatt er i live."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Takk."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Så ..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "Hva bringer deg til portvokternes land?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Jeg leter etter noen."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Noen du har kjær? En åndsfrende?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "En drage."
+     }
+    ],
+    "mt": false
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "To ostrze ma mroczą przeszłość."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Wytoczyło wiele niewinnej krwi."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Jesteś szalona podróżując samotnie bez najmniejszego przygotowania."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Masz szczęście, że jeszcze żyjesz."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Dziękuję."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "No więc..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "Co cię przywiodło do krainy Wartowników?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Poszukuję kogoś."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Kogoś bliskiego? Bratnia dusza?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "Smok."
+     }
+    ],
+    "mt": false
+   },
+   "pt": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Esta lâmina tem um passado escuro."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Ela já derramou muito sangue inocente."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Somente uma tola viajaria assim, sozinha e despreparada."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Você tem sorte de ainda ter sangue."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Obrigada."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Pois bem..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "O que a traz à terra dos guardiões do portal?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Eu preciso encontrar alguém."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Alguém próximo? Uma alma gêmea?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "Um dragão."
+     }
+    ],
+    "mt": false
+   },
+   "ro": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Acest tăiş ascunde un trecut înfiorător."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Cu el s-a vărsat mult sânge nevinovat."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Este foarte nechibzuit să călătoreşti singură şi nepregătită!"
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Chiar că ai noroc că mai curge sânge în vânele tale."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Mulţumesc."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Deci..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "...ce te duce pe tine în ţinutul apărătorilor porţii?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Caut pe cineva."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Un prieten scump? Un suflet pereche?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "Un dragon."
+     }
+    ],
+    "mt": false
+   },
+   "ru": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "О! Это копьё с темным прошлым."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Его лезвие выпило немало невинной крови."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Только глупец путешествует в одиночку, да еще без оружия."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Тебе повезло, что осталась жива."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Спасибо."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Раскажи,"
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "что привело тебя в страну хранителей?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Я ищу кое кого."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Кого-то очень дорогого? Родственную душу?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "Дракона."
+     }
+    ],
+    "mt": false
+   },
+   "sv": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Detta vapen har en mörk historia."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Den har spillt mycket oskyldigt blod."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Du är en dåre som reser ensam så oförberedd."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Du har tur att ditt blod fortfarande flyter."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Tack."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Så..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "Vad för dig till portväktarnas land?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Jag letar efter någon."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Någon nära dig? En tvillingsjäl?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "En drake."
+     }
+    ],
+    "mt": false
+   },
+   "tr": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Bu bıçağın karanlık bir geçmişi var."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Çok fazla masum kan döktü."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Bu kadar hazırlıksız ve yalnız başına seyahat etmekle aptallık ediyorsun."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Damarlarındaki kan hala aktığı için şanslısın."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Teşekkür ederim."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Pekala..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "Seni bekçilerinin diyarına getiren nedir?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Birini arıyorum."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Çok sevdiğin birini? Sana yakın bir ruh?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "Bir ejderha."
+     }
+    ],
+    "mt": false
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Це лезо має темне минуле."
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "Воно пролило багато невинної крові."
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "Ти нерозсудлива, подорожуючи наодинці, без жодної підготовки."
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "Тобі пощастило, що твоя кров ще не застигла."
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "Дякую."
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "Тож..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "Що ж тебе привело до землі вартових?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "Я шукаю декого."
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "Когось дуже дорогого? Другу половинку?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "Дракона."
+     }
+    ],
+    "mt": false
+   },
+   "zh": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "這把刀有著一段黑暗的過去"
+     },
+     {
+      "start": 1.6,
+      "end": 5.6,
+      "text": "上面沾滿了太多無辜的鮮血"
+     },
+     {
+      "start": 7.8,
+      "end": 11.25,
+      "text": "毫無準備地一個人來到這裡 真是愚蠢"
+     },
+     {
+      "start": 11.55,
+      "end": 14.6,
+      "text": "你該慶幸你的心臟還在跳"
+     },
+     {
+      "start": 15.05,
+      "end": 16.1,
+      "text": "謝謝"
+     },
+     {
+      "start": 17.3,
+      "end": 18.8,
+      "text": "那麼..."
+     },
+     {
+      "start": 19.2,
+      "end": 23.6,
+      "text": "是什麼風把你吹到這守門人之地?"
+     },
+     {
+      "start": 24.8,
+      "end": 27.3,
+      "text": "我在找人"
+     },
+     {
+      "start": 27.8,
+      "end": 32.0,
+      "text": "很親近的人? 知心的朋友?"
+     },
+     {
+      "start": 33.2,
+      "end": 33.6,
+      "text": "是一條龍"
+     }
+    ],
+    "mt": false
+   }
+  },
+  "sourceHash": "3aa6e522d51e"
+ },
+ {
+  "id": "sintel-02",
+  "film": "Sintel",
+  "genre": "cartoon",
+  "year": 2010,
+  "title": {
+   "uk": "Sintel · сцена 2",
+   "en": "Sintel · scene 2",
+   "de": "Sintel · Szene 2",
+   "pl": "Sintel · scena 2",
+   "es": "Sintel · escena 2",
+   "fr": "Sintel · scène 2",
+   "it": "Sintel · scena 2",
+   "nl": "Sintel · scène 2",
+   "ru": "Sintel · сцена 2",
+   "pt": "Sintel · cena 2"
+  },
+  "src": "library/clips/sintel-02.mp4",
+  "poster": "library/clips/sintel-02.jpg",
+  "duration": 10.22,
+  "credit": "Sintel © Blender Foundation | durian.blender.org | CC BY 3.0",
+  "license": "CC BY 3.0",
+  "sourceUrl": "https://durian.blender.org",
+  "from": 147.25,
+  "voiceRemoval": "official M&E track",
+  "langs": {
+   "cs": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "Nebezpečný úkol pro osamělého lovce."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Byla jsem sama, co si pamatuji."
+     }
+    ],
+    "mt": false
+   },
+   "da": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "Det er en farlig søgen for en enlig jæger."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Jeg har været alene, så længe som jeg kan huske."
+     }
+    ],
+    "mt": false
+   },
+   "de": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "Ein gefährliches Unterfangen für eine einsame Jägerin."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Ich bin einsam, solange ich mich erinnern kann."
+     }
+    ],
+    "mt": false
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "A dangerous quest for a lone hunter."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "I've been alone for as long as I can remember."
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "Una aventura peligrosa para una cazadora solitaria."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "He estado sola desde que tengo memoria."
+     }
+    ],
+    "mt": false
+   },
+   "fi": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "Vuaralline seekkailu yksinäeselle."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Minnoon ollu yksi nii pitkää ku muistan."
+     }
+    ],
+    "mt": false
+   },
+   "fr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "Une quête dangereuse pour une chasseresse solitaire."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "J'ai été seule aussi longtemps que je m'en souvienne."
+     }
+    ],
+    "mt": false
+   },
+   "he": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": ".משימה מסוכנת לציידת בודדה"
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "אני לבד מאז שאני מכירה .את עצמי"
+     }
+    ],
+    "mt": false
+   },
+   "hr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "Opasan pothvat za samotnog lovca."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Sama sam otkako znam za sebe."
+     }
+    ],
+    "mt": false
+   },
+   "hu": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "Veszélyes küldetés ez egy magányos harcosnak."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Egyedül vagyok, amióta csak az eszemet tudom."
+     }
+    ],
+    "mt": false
+   },
+   "id": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "Pencarian berbahaya untuk seorang pemburu."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Aku selalu sendiri selama yang aku dapat ingat."
+     }
+    ],
+    "mt": false
+   },
+   "it": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "Una ricerca pericolosa per una cacciatrice solitaria."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Sono stata sola per quanto possa ricordare."
+     }
+    ],
+    "mt": false
+   },
+   "ja": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "ハンター一人だと危険じゃな"
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "私は物心ついた時からずっと一人でした"
+     }
+    ],
+    "mt": false
+   },
+   "nl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "Een gevaarlijke queeste voor een eenzame jager."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Ik ben alleen, al zo lang als ik me herinner."
+     }
+    ],
+    "mt": false
+   },
+   "no": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "En farlig søken for en ensom jeger."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Jeg har vært alene så lenge jeg kan huske."
+     }
+    ],
+    "mt": false
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "Niebezpieczna to wyprawa dla samotnego łowcy."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Byłam samotna jak tylko sięgam pamięcią."
+     }
+    ],
+    "mt": false
+   },
+   "pt": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "Uma tarefa perigosa para uma aventureira só."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Eu sigo sozinha há mais tempo que eu me lembre."
+     }
+    ],
+    "mt": false
+   },
+   "ro": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "O misiune periculoasă pentru o luptătoare singuratică."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Sunt singură de când mă ştiu."
+     }
+    ],
+    "mt": false
+   },
+   "ru": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "Опасное занятие для одиночки."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Сколько себя помню, я всегда была одна."
+     }
+    ],
+    "mt": false
+   },
+   "sv": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "En farlig resa för en ensam jägare."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Jag har varit ensam så länge jag kan minnas."
+     }
+    ],
+    "mt": false
+   },
+   "tr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "Yalnız bir avcı için tehlikeli bir arayış."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Kendimi bildim bileli hep yalnız oldum."
+     }
+    ],
+    "mt": false
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "Небезпечне завдання, як для відлюного мисливця."
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "Скільки себе пам'ятаю, стільки я сама."
+     }
+    ],
+    "mt": false
+   },
+   "zh": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.5,
+      "text": "對一個孤單的獵人來說 這是個危險的任務"
+     },
+     {
+      "start": 5.7,
+      "end": 8.62,
+      "text": "從我還有印象以來 我一直都是一個人"
+     }
+    ],
+    "mt": false
+   }
+  },
+  "sourceHash": "3aa6e522d51e"
+ },
+ {
+  "id": "sintel-03",
+  "film": "Sintel",
+  "genre": "cartoon",
+  "year": 2010,
+  "title": {
+   "uk": "Sintel · сцена 3",
+   "en": "Sintel · scene 3",
+   "de": "Sintel · Szene 3",
+   "pl": "Sintel · scena 3",
+   "es": "Sintel · escena 3",
+   "fr": "Sintel · scène 3",
+   "it": "Sintel · scena 3",
+   "nl": "Sintel · scène 3",
+   "ru": "Sintel · сцена 3",
+   "pt": "Sintel · cena 3"
+  },
+  "src": "library/clips/sintel-03.mp4",
+  "poster": "library/clips/sintel-03.jpg",
+  "duration": 9.45,
+  "credit": "Sintel © Blender Foundation | durian.blender.org | CC BY 3.0",
+  "license": "CC BY 3.0",
+  "sourceUrl": "https://durian.blender.org",
+  "from": 205.65,
+  "voiceRemoval": "official M&E track",
+  "langs": {
+   "cs": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Jsme skoro hotovi. Šššš..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Hej, seď klidně."
+     }
+    ],
+    "mt": false
+   },
+   "da": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Vi er næsten færdig. Shhh..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Hey, sid stille."
+     }
+    ],
+    "mt": false
+   },
+   "de": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Wir sind fast fertig. Ruhig..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "He, halt still."
+     }
+    ],
+    "mt": false
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "We're almost done. Shhh..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Hey, sit still."
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Ya casi terminamos. Shhh..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Hey, quédate quieto."
+     }
+    ],
+    "mt": false
+   },
+   "fi": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Melekei valamista. Hyss..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Hei, oopa hilijoo."
+     }
+    ],
+    "mt": false
+   },
+   "fr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "C'est bientôt fini. Chut..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Ne bouge pas !"
+     }
+    ],
+    "mt": false
+   },
+   "he": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "...כמעט סיימנו. ששש"
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": ".הי, תפסיק לזוז"
+     }
+    ],
+    "mt": false
+   },
+   "hr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Još malo pa smo gotovi. Tiho..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Hej, smiri se."
+     }
+    ],
+    "mt": false
+   },
+   "hu": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Már majdnem kész. Shhh..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Hé, maradj nyugton."
+     }
+    ],
+    "mt": false
+   },
+   "id": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Kita akan segera selesai. Shhh..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Hey, tetap diam!"
+     }
+    ],
+    "mt": false
+   },
+   "it": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Ci siamo quasi. Shhh..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Hey, siediti tranquilla."
+     }
+    ],
+    "mt": false
+   },
+   "ja": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "もう大丈夫だから…よしよし…"
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "ここに座って…"
+     }
+    ],
+    "mt": false
+   },
+   "nl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "We zijn bijna klaar. Shhh..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "He, stil zitten."
+     }
+    ],
+    "mt": false
+   },
+   "no": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Vi er nesten ferdige. Hysj..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Hei, sitt stille."
+     }
+    ],
+    "mt": false
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Już prawie skończyłam, ciiiii...."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Ej, siedź spokojnie."
+     }
+    ],
+    "mt": false
+   },
+   "pt": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Eu já estou terminando. Shhh..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Ei, não se meixa."
+     }
+    ],
+    "mt": false
+   },
+   "ro": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Suntem aproape gata. Răbdare..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Hei, stai liniştit."
+     }
+    ],
+    "mt": false
+   },
+   "ru": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Уже почти всё. Шшшш..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Спокойно!"
+     }
+    ],
+    "mt": false
+   },
+   "sv": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Vi är nästan klara. Shhh..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Hej, sitt stilla."
+     }
+    ],
+    "mt": false
+   },
+   "tr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Neredeyse bitti. Shhh..."
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Hey, kımıldama."
+     }
+    ],
+    "mt": false
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.85,
+      "text": "Майже закінчила. Тссс…"
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "Ну, сиди тихіше."
+     }
+    ],
+    "mt": false
+   },
+   "zh": {
+    "lines": [
+     {
+      "start": 0.6,
+      "end": 4.85,
+      "text": "嘘... 就快好了"
+     },
+     {
+      "start": 5.1,
+      "end": 7.85,
+      "text": "嘿 別亂動"
+     }
+    ],
+    "mt": false
+   }
+  },
+  "sourceHash": "3aa6e522d51e"
+ },
+ {
+  "id": "sintel-04",
+  "film": "Sintel",
+  "genre": "cartoon",
+  "year": 2010,
+  "title": {
+   "uk": "Sintel · сцена 4",
+   "en": "Sintel · scene 4",
+   "de": "Sintel · Szene 4",
+   "pl": "Sintel · scena 4",
+   "es": "Sintel · escena 4",
+   "fr": "Sintel · scène 4",
+   "it": "Sintel · scena 4",
+   "nl": "Sintel · scène 4",
+   "ru": "Sintel · сцена 4",
+   "pt": "Sintel · cena 4"
+  },
+  "src": "library/clips/sintel-04.mp4",
+  "poster": "library/clips/sintel-04.jpg",
+  "duration": 21.35,
+  "credit": "Sintel © Blender Foundation | durian.blender.org | CC BY 3.0",
+  "license": "CC BY 3.0",
+  "sourceUrl": "https://durian.blender.org",
+  "from": 444.25,
+  "voiceRemoval": "official M&E track",
+  "langs": {
+   "cs": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "Selhala jsem."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Neselhala jsi, jen ses špatně dívala..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Toto jsou dračí země, Sintel."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Jsi blíž, než si myslíš."
+     }
+    ],
+    "mt": false
+   },
+   "da": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "Jeg har svigtet."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Det er kun dit syn der har svigtet..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Disse er dragelande, Sintel."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Du er tættere på end du tror."
+     }
+    ],
+    "mt": false
+   },
+   "de": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "Ich habe versagt."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Du hast es nur nicht vermocht, genauer hinzusehen."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Dies ist das Reich der Drachen, Sintel."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Du bist näher, als du ahnst."
+     }
+    ],
+    "mt": false
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "I have failed."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "You've only failed to see..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "These are dragon lands, Sintel."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "You are closer than you know."
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "He fallado."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Sólo fallaste en ver..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Éstas son tierras de dragones, Sintel."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Estás más cerca de lo que crees."
+     }
+    ],
+    "mt": false
+   },
+   "fi": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "Sähelsin koko homman."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Ettoo vuan tajunna..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Nämä oovat lohkiärmeitten maeta, Sintelli."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Oot lähempännä ku tajjuutkaa."
+     }
+    ],
+    "mt": false
+   },
+   "fr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "J'ai échoué."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Tu n'as juste pas su ouvrir les yeux..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Ce sont des terres à dragons, Sintel."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Tu es plus proche que tu ne le crois."
+     }
+    ],
+    "mt": false
+   },
+   "he": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": ".זו הייתה טעות שלי"
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "...הטעות היא שלא הצלחת להבחין"
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": ".אלו אדמות של דרקונים, סינטל"
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": ".את קרובה יותר משנדמה לך"
+     }
+    ],
+    "mt": false
+   },
+   "hr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "Zakazala sam."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Samo nisi uspjela vidjeti..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Ovo je zemlja zmajeva, Sintel."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Bliže si nego što misliš."
+     }
+    ],
+    "mt": false
+   },
+   "hu": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "Kudarcot vallottam."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Csak abban, hogy nem vetted észre..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Ezek már sárkány földek, Sintel."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Közelebb vagy, mint ahogy hiszed."
+     }
+    ],
+    "mt": false
+   },
+   "id": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "Aku telah gagal."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Kau hanya gagal untuk melihat..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Ini adalah daratan naga, Sintel."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Kau sangat dekat dari yang kau bayangkan."
+     }
+    ],
+    "mt": false
+   },
+   "it": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "Ho fallito."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Hai solo fallito nel vedere..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Queste sono le terre dei draghi, Sintel."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Sei piť vicino di quanto immagini."
+     }
+    ],
+    "mt": false
+   },
+   "ja": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "もうダメかも"
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "案ずるなシンテル"
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "ここは「ドラゴンの地」じゃ"
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "お前さんが思うよりずっと近い"
+     }
+    ],
+    "mt": false
+   },
+   "nl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "Ik heb gefaald."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Je hebt enkel gefaald om te zien..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Dit is draken land, Sintel."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Je bent dichter bij dan je denkt."
+     }
+    ],
+    "mt": false
+   },
+   "no": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "Jeg har mislyktes."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Du har bare mislyktes i å se ..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Dette er drageland, Sintel."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Du er nærmere enn du tror."
+     }
+    ],
+    "mt": false
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "Zawiodłam."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Zawiódł Cię tylko twój wzrok..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "To jest Smocza Włócznia..."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "..jesteś bliżej niż myślisz."
+     }
+    ],
+    "mt": false
+   },
+   "pt": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "Eu falhei."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "A sua única falha foi enxergar e não ver..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Estas são terras dos dragões, Sintel."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Você está mais próxima do que imagina."
+     }
+    ],
+    "mt": false
+   },
+   "ro": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "Am greşit."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Tu doar nu ai fost în stare să priveşti cu atenţie."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Aceasta este sabia dragonilor, Sintel."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Eşti mai aproape decât crezi."
+     }
+    ],
+    "mt": false
+   },
+   "ru": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "У меня ничего не получилось."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Не получилось только понять,"
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "что ты дошла до земли драконов, Синтэль."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "И теперь ближе к цели, чем ты думаешь."
+     }
+    ],
+    "mt": false
+   },
+   "sv": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "Jag har misslyckats."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Du har bara misslyckats att se..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Detta är drakarnas land, Sintel."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Du är närmare än du tror."
+     }
+    ],
+    "mt": false
+   },
+   "tr": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "Başarısız oldum."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Yalnızca görmeyi başaramadın..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Burası ejdarhalar diyarı, Sintel."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Sandığından daha yakınsın."
+     }
+    ],
+    "mt": false
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "Я не змогла."
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "Ти не змогла лише побачити…"
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "Це землі драконів, Сайнтело."
+     },
+     {
+      "start": 16.6,
+      "end": 19.75,
+      "text": "Ти ближче, ніж ти гадаєш."
+     }
+    ],
+    "mt": false
+   },
+   "zh": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 3.25,
+      "text": "我沒能成功"
+     },
+     {
+      "start": 8.55,
+      "end": 12.25,
+      "text": "你只是沒能看見..."
+     },
+     {
+      "start": 13.55,
+      "end": 16.25,
+      "text": "這裡是龍的國度 辛特爾"
+     },
+     {
+      "start": 16.4,
+      "end": 19.75,
+      "text": "你比你認為的還接近"
+     }
+    ],
+    "mt": false
+   }
+  },
+  "sourceHash": "3aa6e522d51e"
+ },
+ {
+  "id": "cosmos-01",
+  "film": "Cosmos Laundromat",
+  "genre": "cartoon",
+  "year": 2015,
+  "title": {
+   "uk": "Cosmos Laundromat · сцена 1",
+   "en": "Cosmos Laundromat · scene 1",
+   "de": "Cosmos Laundromat · Szene 1",
+   "pl": "Cosmos Laundromat · scena 1",
+   "es": "Cosmos Laundromat · escena 1",
+   "fr": "Cosmos Laundromat · scène 1",
+   "it": "Cosmos Laundromat · scena 1",
+   "nl": "Cosmos Laundromat · scène 1",
+   "ru": "Cosmos Laundromat · сцена 1",
+   "pt": "Cosmos Laundromat · cena 1"
+  },
+  "src": "library/clips/cosmos-01.mp4",
+  "poster": "library/clips/cosmos-01.jpg",
+  "duration": 29.72,
+  "credit": "Cosmos Laundromat © Blender Foundation | gooseberry.blender.org | CC BY-SA 4.0",
+  "license": "CC BY-SA 4.0",
+  "sourceUrl": "https://gooseberry.blender.org",
+  "from": 178.82,
+  "voiceRemoval": "Demucs",
+  "langs": {
+   "de": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.64,
+      "text": "Du bist so viel mehr als nur ein Schaf, nicht wahr?"
+     },
+     {
+      "start": 5.84,
+      "end": 7.68,
+      "text": "Oh, ja."
+     },
+     {
+      "start": 7.68,
+      "end": 13.58,
+      "text": "Woher weißt du, dass du ein Abenteurer bist?"
+     },
+     {
+      "start": 14.94,
+      "end": 17.66,
+      "text": "Du bist wie ich ein einsamer Wolf."
+     },
+     {
+      "start": 19.64,
+      "end": 21.64,
+      "text": "Sagen Sie mir, ob man wählt"
+     },
+     {
+      "start": 22.12,
+      "end": 23.96,
+      "text": "Alleine zu sein."
+     },
+     {
+      "start": 23.96,
+      "end": 25.96,
+      "text": "Nein, das tut man nicht."
+     },
+     {
+      "start": 26.12,
+      "end": 28.12,
+      "text": "Man wählt nicht einmal aus, ein Wolf zu sein."
+     }
+    ],
+    "mt": true
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.64,
+      "text": "You are so much more than just a sheep aren't you?"
+     },
+     {
+      "start": 5.84,
+      "end": 7.68,
+      "text": "oh, yeah"
+     },
+     {
+      "start": 7.68,
+      "end": 13.58,
+      "text": "How would you know look at you you're an adventurer frank"
+     },
+     {
+      "start": 14.94,
+      "end": 17.66,
+      "text": "Just like me you're a lone wolf"
+     },
+     {
+      "start": 19.64,
+      "end": 21.64,
+      "text": "Tell me does one choose"
+     },
+     {
+      "start": 22.12,
+      "end": 23.96,
+      "text": "To be alone"
+     },
+     {
+      "start": 23.96,
+      "end": 25.96,
+      "text": "No, one doesn't"
+     },
+     {
+      "start": 26.12,
+      "end": 28.12,
+      "text": "One doesn't even choose to be a wolf"
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.64,
+      "text": "Eres mucho más que una oveja, ¿verdad?"
+     },
+     {
+      "start": 5.84,
+      "end": 7.68,
+      "text": "Oh, sí que sí."
+     },
+     {
+      "start": 7.68,
+      "end": 13.58,
+      "text": "¿Cómo sabrías que eres un aventurero Frank?"
+     },
+     {
+      "start": 14.94,
+      "end": 17.66,
+      "text": "Al igual que yo eres un lobo solitario."
+     },
+     {
+      "start": 19.64,
+      "end": 21.64,
+      "text": "Dime si uno elige"
+     },
+     {
+      "start": 22.12,
+      "end": 23.96,
+      "text": "Estar solo"
+     },
+     {
+      "start": 23.96,
+      "end": 25.96,
+      "text": "No, uno no lo hace."
+     },
+     {
+      "start": 26.12,
+      "end": 28.12,
+      "text": "Uno ni siquiera elige ser un lobo."
+     }
+    ],
+    "mt": true
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.64,
+      "text": "Jesteś czymś więcej niż tylko owcą, prawda?"
+     },
+     {
+      "start": 5.84,
+      "end": 7.68,
+      "text": "Oh, tak."
+     },
+     {
+      "start": 7.68,
+      "end": 13.58,
+      "text": "Skąd wiesz, że jesteś przygódcą, Frank?"
+     },
+     {
+      "start": 14.94,
+      "end": 17.66,
+      "text": "Tak jak ja jesteś samotnym wilkiem."
+     },
+     {
+      "start": 19.64,
+      "end": 21.64,
+      "text": "Powiedz mi, czy ktoś wybiera"
+     },
+     {
+      "start": 22.12,
+      "end": 23.96,
+      "text": "Być samą."
+     },
+     {
+      "start": 23.96,
+      "end": 25.96,
+      "text": "Nie, nikt tego nie robi."
+     },
+     {
+      "start": 26.12,
+      "end": 28.12,
+      "text": "Człowiek nawet nie chce być wilkiem."
+     }
+    ],
+    "mt": true
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.64,
+      "text": "Ти набагато більше, ніж просто вівча, чи не так?"
+     },
+     {
+      "start": 5.84,
+      "end": 7.68,
+      "text": "О, так."
+     },
+     {
+      "start": 7.68,
+      "end": 13.58,
+      "text": "Звідки ти знаєш, що ти авантюрист, Фрэнк?"
+     },
+     {
+      "start": 14.94,
+      "end": 17.66,
+      "text": "Як і я, ти - самотній вовк."
+     },
+     {
+      "start": 19.64,
+      "end": 21.64,
+      "text": "Скажіть мені, чи один вибирає"
+     },
+     {
+      "start": 22.12,
+      "end": 23.96,
+      "text": "Бути одна."
+     },
+     {
+      "start": 23.96,
+      "end": 25.96,
+      "text": "Ні, ніхто не знає."
+     },
+     {
+      "start": 26.12,
+      "end": 28.12,
+      "text": "Ви навіть не вибираєте бути вовком."
+     }
+    ],
+    "mt": true
+   }
+  },
+  "sourceHash": "6de2576a069b"
+ },
+ {
+  "id": "cosmos-02",
+  "film": "Cosmos Laundromat",
+  "genre": "cartoon",
+  "year": 2015,
+  "title": {
+   "uk": "Cosmos Laundromat · сцена 2",
+   "en": "Cosmos Laundromat · scene 2",
+   "de": "Cosmos Laundromat · Szene 2",
+   "pl": "Cosmos Laundromat · scena 2",
+   "es": "Cosmos Laundromat · escena 2",
+   "fr": "Cosmos Laundromat · scène 2",
+   "it": "Cosmos Laundromat · scena 2",
+   "nl": "Cosmos Laundromat · scène 2",
+   "ru": "Cosmos Laundromat · сцена 2",
+   "pt": "Cosmos Laundromat · cena 2"
+  },
+  "src": "library/clips/cosmos-02.mp4",
+  "poster": "library/clips/cosmos-02.jpg",
+  "duration": 30.96,
+  "credit": "Cosmos Laundromat © Blender Foundation | gooseberry.blender.org | CC BY-SA 4.0",
+  "license": "CC BY-SA 4.0",
+  "sourceUrl": "https://gooseberry.blender.org",
+  "from": 216.53,
+  "voiceRemoval": "Demucs",
+  "langs": {
+   "de": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 8.64,
+      "text": "Hector Victor Victor Ich weiß nicht, worüber Sie reden, aber ich bin nur ein Schaf, das sein eigenes Geschäft berät"
+     },
+     {
+      "start": 10.08,
+      "end": 12.08,
+      "text": "Ich schlage vor, dass du das Gleiche tust."
+     },
+     {
+      "start": 12.72,
+      "end": 14.72,
+      "text": "Nein, nein, nein, Frank, warten Sie, warten Sie."
+     },
+     {
+      "start": 15.36,
+      "end": 17.36,
+      "text": "Nein, das ist es nicht."
+     },
+     {
+      "start": 17.36,
+      "end": 19.36,
+      "text": "Geben Sie mir einen ."
+     },
+     {
+      "start": 19.36,
+      "end": 21.36,
+      "text": "Eine Minute deiner kostbaren Zeit"
+     },
+     {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "kostbare Zeit"
+     },
+     {
+      "start": 25.36,
+      "end": 29.36,
+      "text": "Ja, gib mir nur eine Minute. Du hättest noch eine Minute, oder?"
+     }
+    ],
+    "mt": true
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 8.64,
+      "text": "Hector victor victor i don't know what you're on about but but i'm just a sheep mining its own business"
+     },
+     {
+      "start": 10.08,
+      "end": 12.08,
+      "text": "I suggest you do the same"
+     },
+     {
+      "start": 12.72,
+      "end": 14.72,
+      "text": "No, no no no frank wait wait wait"
+     },
+     {
+      "start": 15.36,
+      "end": 17.36,
+      "text": "No, this is not"
+     },
+     {
+      "start": 17.36,
+      "end": 19.36,
+      "text": "The way just give me one"
+     },
+     {
+      "start": 19.36,
+      "end": 21.36,
+      "text": "Minute of your precious time"
+     },
+     {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "precious time"
+     },
+     {
+      "start": 25.36,
+      "end": 29.36,
+      "text": "Yeah, just give me one minute you would have one more minute wouldn't you"
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 8.64,
+      "text": "Hector Victor Victor No sé de qué estás hablando pero soy sólo una oveja que mina su propio negocio"
+     },
+     {
+      "start": 10.08,
+      "end": 12.08,
+      "text": "Te sugiero que hagas lo mismo."
+     },
+     {
+      "start": 12.72,
+      "end": 14.72,
+      "text": "No, no, no, Frank espera espera espera"
+     },
+     {
+      "start": 15.36,
+      "end": 17.36,
+      "text": "No, esto no es"
+     },
+     {
+      "start": 17.36,
+      "end": 19.36,
+      "text": "El camino sólo darme uno"
+     },
+     {
+      "start": 19.36,
+      "end": 21.36,
+      "text": "Un minuto de tu precioso tiempo"
+     },
+     {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "tiempo precioso"
+     },
+     {
+      "start": 25.36,
+      "end": 29.36,
+      "text": "Sí, sólo dame un minuto. Tendrías un minuto más, ¿no?"
+     }
+    ],
+    "mt": true
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 8.64,
+      "text": "Hector Victor Victor nie wiem, o czym ty mówisz, ale jestem tylko owcą, która zajmuje się własnym interesem."
+     },
+     {
+      "start": 10.08,
+      "end": 12.08,
+      "text": "Sugeruję, żebyś zrobił to samo."
+     },
+     {
+      "start": 12.72,
+      "end": 14.72,
+      "text": "Nie, nie, nie, Frank, czekaj, czekaj, czekaj."
+     },
+     {
+      "start": 15.36,
+      "end": 17.36,
+      "text": "Nie, nie jest."
+     },
+     {
+      "start": 17.36,
+      "end": 19.36,
+      "text": "Daj mi jedną."
+     },
+     {
+      "start": 19.36,
+      "end": 21.36,
+      "text": "Minutkę twojego cennego czasu."
+     },
+     {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "cenny czas"
+     },
+     {
+      "start": 25.36,
+      "end": 29.36,
+      "text": "Tak, daj mi tylko minutę. Masz jeszcze minutę, prawda?"
+     }
+    ],
+    "mt": true
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 8.64,
+      "text": "Гектор Віктор Я не знаю, про що ти говориш, але я просто овця, яка займається власним бізнесом"
+     },
+     {
+      "start": 10.08,
+      "end": 12.08,
+      "text": "Я рекомендую вам зробити те ж саме."
+     },
+     {
+      "start": 12.72,
+      "end": 14.72,
+      "text": "Ні, ні, ні, ні, Френк, чекайте, чекайте"
+     },
+     {
+      "start": 15.36,
+      "end": 17.36,
+      "text": "Ні, це не так."
+     },
+     {
+      "start": 17.36,
+      "end": 19.36,
+      "text": "Дорога, просто дай мені одну."
+     },
+     {
+      "start": 19.36,
+      "end": 21.36,
+      "text": "Минуту вашого дорогоцінного часу"
+     },
+     {
+      "start": 22.0,
+      "end": 24.0,
+      "text": "дорогоцінний час"
+     },
+     {
+      "start": 25.36,
+      "end": 29.36,
+      "text": "Так, просто дай мені хвилину. У тебе буде ще хвилину, чи не так?"
+     }
+    ],
+    "mt": true
+   }
+  },
+  "sourceHash": "6de2576a069b"
+ },
+ {
+  "id": "cosmos-03",
+  "film": "Cosmos Laundromat",
+  "genre": "cartoon",
+  "year": 2015,
+  "title": {
+   "uk": "Cosmos Laundromat · сцена 3",
+   "en": "Cosmos Laundromat · scene 3",
+   "de": "Cosmos Laundromat · Szene 3",
+   "pl": "Cosmos Laundromat · scena 3",
+   "es": "Cosmos Laundromat · escena 3",
+   "fr": "Cosmos Laundromat · scène 3",
+   "it": "Cosmos Laundromat · scena 3",
+   "nl": "Cosmos Laundromat · scène 3",
+   "ru": "Cosmos Laundromat · сцена 3",
+   "pt": "Cosmos Laundromat · cena 3"
+  },
+  "src": "library/clips/cosmos-03.mp4",
+  "poster": "library/clips/cosmos-03.jpg",
+  "duration": 31.17,
+  "credit": "Cosmos Laundromat © Blender Foundation | gooseberry.blender.org | CC BY-SA 4.0",
+  "license": "CC BY-SA 4.0",
+  "sourceUrl": "https://gooseberry.blender.org",
+  "from": 274.08,
+  "voiceRemoval": "Demucs",
+  "langs": {
+   "de": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Die Abenteuer, die du erleben wirst"
+     },
+     {
+      "start": 1.6,
+      "end": 3.84,
+      "text": "All das Leben , das du dir gewünscht hast ."
+     },
+     {
+      "start": 5.36,
+      "end": 7.36,
+      "text": "Alles, was dir fehlt."
+     },
+     {
+      "start": 7.52,
+      "end": 11.68,
+      "text": "Hier ist das beste Produkt, das wir haben."
+     },
+     {
+      "start": 12.88,
+      "end": 16.16,
+      "text": "Variable Spinngeschwindigkeit exzellente Sturzleistung in einem"
+     },
+     {
+      "start": 16.88,
+      "end": 18.88,
+      "text": "Handliches Gerät schweifend sauber"
+     },
+     {
+      "start": 22.93,
+      "end": 24.77,
+      "text": "Nun, das ist..."
+     },
+     {
+      "start": 24.77,
+      "end": 26.77,
+      "text": "Ich hoffe, das ist gut."
+     },
+     {
+      "start": 27.09,
+      "end": 29.57,
+      "text": "Es dauerte jahrelang, um das Seil zu binden."
+     },
+     {
+      "start": 30.69,
+      "end": 31.17,
+      "text": "Mit meinen verdammten Haken ."
+     }
+    ],
+    "mt": true
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "The adventures you will have"
+     },
+     {
+      "start": 1.6,
+      "end": 3.84,
+      "text": "All the lives you ever wanted"
+     },
+     {
+      "start": 5.36,
+      "end": 7.36,
+      "text": "All you've been missing"
+     },
+     {
+      "start": 7.52,
+      "end": 11.68,
+      "text": "Here this is the best product we have in store"
+     },
+     {
+      "start": 12.88,
+      "end": 16.16,
+      "text": "Variable spin speed excellent tumble performance in one"
+     },
+     {
+      "start": 16.88,
+      "end": 18.88,
+      "text": "handy device squeaky clean"
+     },
+     {
+      "start": 22.93,
+      "end": 24.77,
+      "text": "Well, this uh"
+     },
+     {
+      "start": 24.77,
+      "end": 26.77,
+      "text": "This better be good"
+     },
+     {
+      "start": 27.09,
+      "end": 29.57,
+      "text": "Uh, it took me ages to tie that rope"
+     },
+     {
+      "start": 30.69,
+      "end": 31.17,
+      "text": "With my fucking hoofs"
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Las aventuras que tendrás"
+     },
+     {
+      "start": 1.6,
+      "end": 3.84,
+      "text": "Todas las vidas que querías"
+     },
+     {
+      "start": 5.36,
+      "end": 7.36,
+      "text": "Todo lo que has estado perdiendo"
+     },
+     {
+      "start": 7.52,
+      "end": 11.68,
+      "text": "Aquí está el mejor producto que tenemos en la tienda"
+     },
+     {
+      "start": 12.88,
+      "end": 16.16,
+      "text": "Variable velocidad de giro excelente rendimiento de caída en uno"
+     },
+     {
+      "start": 16.88,
+      "end": 18.88,
+      "text": "Dispositivo práctico limpio"
+     },
+     {
+      "start": 22.93,
+      "end": 24.77,
+      "text": "Bueno, este uh"
+     },
+     {
+      "start": 24.77,
+      "end": 26.77,
+      "text": "Será mejor que esto sea bueno."
+     },
+     {
+      "start": 27.09,
+      "end": 29.57,
+      "text": "Me tomó años atar esa cuerda."
+     },
+     {
+      "start": 30.69,
+      "end": 31.17,
+      "text": "Con mis malditos cascos ."
+     }
+    ],
+    "mt": true
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Przygody, które będziesz miał"
+     },
+     {
+      "start": 1.6,
+      "end": 3.84,
+      "text": "Wszystkie życie, które kiedykolwiek chciałeś"
+     },
+     {
+      "start": 5.36,
+      "end": 7.36,
+      "text": "Wszystko, czego brakowało."
+     },
+     {
+      "start": 7.52,
+      "end": 11.68,
+      "text": "Oto najlepszy produkt, który mamy w magazynie."
+     },
+     {
+      "start": 12.88,
+      "end": 16.16,
+      "text": "Zmienna prędkość obrotu doskonała wydajność upadku w jednym"
+     },
+     {
+      "start": 16.88,
+      "end": 18.88,
+      "text": "przenośne urządzenie szczesne czyste"
+     },
+     {
+      "start": 22.93,
+      "end": 24.77,
+      "text": "Cóż, to..."
+     },
+     {
+      "start": 24.77,
+      "end": 26.77,
+      "text": "Mam nadzieję, że będzie dobrze."
+     },
+     {
+      "start": 27.09,
+      "end": 29.57,
+      "text": "To zajęło mi wiele lat, by przywiązać ten liny."
+     },
+     {
+      "start": 30.69,
+      "end": 31.17,
+      "text": "Z moimi pieprzonymi kopkami."
+     }
+    ],
+    "mt": true
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Пригоди, які ви будете мати"
+     },
+     {
+      "start": 1.6,
+      "end": 3.84,
+      "text": "Все життя, яке ти хотіла."
+     },
+     {
+      "start": 5.36,
+      "end": 7.36,
+      "text": "Все, що тебе не вистачає"
+     },
+     {
+      "start": 7.52,
+      "end": 11.68,
+      "text": "Ось це найкращий продукт, який ми маємо в магазині."
+     },
+     {
+      "start": 12.88,
+      "end": 16.16,
+      "text": "Перемірна швидкість обертання відмінна ефективність падіння в одній"
+     },
+     {
+      "start": 16.88,
+      "end": 18.88,
+      "text": "зручний пристрій кричачи чистий"
+     },
+     {
+      "start": 22.93,
+      "end": 24.77,
+      "text": "Ну, це..."
+     },
+     {
+      "start": 24.77,
+      "end": 26.77,
+      "text": "Буде краще, щоб це було добре."
+     },
+     {
+      "start": 27.09,
+      "end": 29.57,
+      "text": "Мені знадобилося багато років, щоб прив'язати цю веревку."
+     },
+     {
+      "start": 30.69,
+      "end": 31.17,
+      "text": "З моїми проклятіми копами"
+     }
+    ],
+    "mt": true
+   }
+  },
+  "sourceHash": "6de2576a069b"
+ },
+ {
+  "id": "cosmos-04",
+  "film": "Cosmos Laundromat",
+  "genre": "cartoon",
+  "year": 2015,
+  "title": {
+   "uk": "Cosmos Laundromat · сцена 4",
+   "en": "Cosmos Laundromat · scene 4",
+   "de": "Cosmos Laundromat · Szene 4",
+   "pl": "Cosmos Laundromat · scena 4",
+   "es": "Cosmos Laundromat · escena 4",
+   "fr": "Cosmos Laundromat · scène 4",
+   "it": "Cosmos Laundromat · scena 4",
+   "nl": "Cosmos Laundromat · scène 4",
+   "ru": "Cosmos Laundromat · сцена 4",
+   "pt": "Cosmos Laundromat · cena 4"
+  },
+  "src": "library/clips/cosmos-04.mp4",
+  "poster": "library/clips/cosmos-04.jpg",
+  "duration": 33.89,
+  "credit": "Cosmos Laundromat © Blender Foundation | gooseberry.blender.org | CC BY-SA 4.0",
+  "license": "CC BY-SA 4.0",
+  "sourceUrl": "https://gooseberry.blender.org",
+  "from": 311.97,
+  "voiceRemoval": "Demucs",
+  "langs": {
+   "de": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.48,
+      "text": "Die Zeit fliegt, wartet, wartet, wartet, wartet, wartet, wartet."
+     },
+     {
+      "start": 4.88,
+      "end": 9.68,
+      "text": "Wie funktioniert das Ding? Ich meine, wie soll ich es funktionieren lassen?"
+     },
+     {
+      "start": 10.56,
+      "end": 14.0,
+      "text": "Ich habe ihn für dich eingeschaltet."
+     },
+     {
+      "start": 14.08,
+      "end": 16.08,
+      "text": "Wann kann ich gehen?"
+     },
+     {
+      "start": 16.96,
+      "end": 23.6,
+      "text": "Keine Sorge, bleiben Sie hier und bewegen Sie sich nicht."
+     },
+     {
+      "start": 24.32,
+      "end": 26.32,
+      "text": "Warten Sie ."
+     },
+     {
+      "start": 26.4,
+      "end": 29.97,
+      "text": "Das ist es."
+     },
+     {
+      "start": 30.61,
+      "end": 32.29,
+      "text": "Hey , was ist los ?"
+     },
+     {
+      "start": 32.29,
+      "end": 33.89,
+      "text": "Warten Sie, Mr."
+     }
+    ],
+    "mt": true
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.48,
+      "text": "Time flies wait wait wait wait wait wait wait"
+     },
+     {
+      "start": 4.88,
+      "end": 9.68,
+      "text": "How does this thing work? I mean how do I make it work? No, you don't"
+     },
+     {
+      "start": 10.56,
+      "end": 14.0,
+      "text": "I just turned it on for you"
+     },
+     {
+      "start": 14.08,
+      "end": 16.08,
+      "text": "When can I go?"
+     },
+     {
+      "start": 16.96,
+      "end": 23.6,
+      "text": "Where can I go you will pick you up? Don't worry just stay here in this exact place don't move"
+     },
+     {
+      "start": 24.32,
+      "end": 26.32,
+      "text": "Just wait"
+     },
+     {
+      "start": 26.4,
+      "end": 29.97,
+      "text": "That's it. Hey"
+     },
+     {
+      "start": 30.61,
+      "end": 32.29,
+      "text": "Hey"
+     },
+     {
+      "start": 32.29,
+      "end": 33.89,
+      "text": "Wait mr"
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.48,
+      "text": "Las moscas del tiempo esperan esperan esperan esperan esperan esperan esperan esperan"
+     },
+     {
+      "start": 4.88,
+      "end": 9.68,
+      "text": "¿Cómo funciona esto? ¿Cómo hago que funcione?"
+     },
+     {
+      "start": 10.56,
+      "end": 14.0,
+      "text": "Acabo de encenderlo para ti."
+     },
+     {
+      "start": 14.08,
+      "end": 16.08,
+      "text": "¿Cuándo puedo irme?"
+     },
+     {
+      "start": 16.96,
+      "end": 23.6,
+      "text": "No te preocupes, sólo quédate aquí en este lugar exacto, no te muevas."
+     },
+     {
+      "start": 24.32,
+      "end": 26.32,
+      "text": "Sólo espera ."
+     },
+     {
+      "start": 26.4,
+      "end": 29.97,
+      "text": "Eso es todo."
+     },
+     {
+      "start": 30.61,
+      "end": 32.29,
+      "text": "¿Qué pasa ?"
+     },
+     {
+      "start": 32.29,
+      "end": 33.89,
+      "text": "Espera Sr."
+     }
+    ],
+    "mt": true
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.48,
+      "text": "Czas leci czeka czeka czeka czeka czeka czeka czeka czeka czeka"
+     },
+     {
+      "start": 4.88,
+      "end": 9.68,
+      "text": "Jak to działa?"
+     },
+     {
+      "start": 10.56,
+      "end": 14.0,
+      "text": "Włączyłem go dla ciebie."
+     },
+     {
+      "start": 14.08,
+      "end": 16.08,
+      "text": "Kiedy mogę odejść?"
+     },
+     {
+      "start": 16.96,
+      "end": 23.6,
+      "text": "Nie martw się, zostań w tym miejscu i nie ruszaj się."
+     },
+     {
+      "start": 24.32,
+      "end": 26.32,
+      "text": "Poczekaj."
+     },
+     {
+      "start": 26.4,
+      "end": 29.97,
+      "text": "Wystarczy."
+     },
+     {
+      "start": 30.61,
+      "end": 32.29,
+      "text": "Cześć ."
+     },
+     {
+      "start": 32.29,
+      "end": 33.89,
+      "text": "Czekaj, panie."
+     }
+    ],
+    "mt": true
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 1.6,
+      "end": 4.48,
+      "text": "Час мухає чекати чекати чекати чекати чекати чекати чекати"
+     },
+     {
+      "start": 4.88,
+      "end": 9.68,
+      "text": "Як це працює? Я маю на увазі, як я змушу це працювати?"
+     },
+     {
+      "start": 10.56,
+      "end": 14.0,
+      "text": "Я просто включив його для тебе."
+     },
+     {
+      "start": 14.08,
+      "end": 16.08,
+      "text": "Коли я можу піти?"
+     },
+     {
+      "start": 16.96,
+      "end": 23.6,
+      "text": "Не хвилюйся, просто стоїть тут, не рухайся."
+     },
+     {
+      "start": 24.32,
+      "end": 26.32,
+      "text": "Почакай."
+     },
+     {
+      "start": 26.4,
+      "end": 29.97,
+      "text": "Ось і все."
+     },
+     {
+      "start": 30.61,
+      "end": 32.29,
+      "text": "Привіт."
+     },
+     {
+      "start": 32.29,
+      "end": 33.89,
+      "text": "Почакай, містер"
+     }
+    ],
+    "mt": true
+   }
+  },
+  "sourceHash": "6de2576a069b"
+ }
+]

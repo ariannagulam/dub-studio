@@ -262,19 +262,41 @@ def speech_series(lines, total, hop=0.1):
 
 
 # ---------- Whisper ----------
-_whisper = None
-def transcribe(audio16, lang, with_lang=False):
-    global _whisper
+_whisper = {}
+def words_to_lines(words, max_words=9, max_len=4.5, gap=0.55):
+    """Слова з таймінгом -> короткі репліки. Розрив на паузі, кінці речення або задовгому рядку."""
+    lines, cur = [], []
+    def flush():
+        if cur:
+            ws = [{'w': w['w'], 's': round(w['s'], 2), 'e': round(w['e'], 2)} for w in cur]
+            lines.append({'start': ws[0]['s'], 'end': ws[-1]['e'], 'text': ' '.join(w['w'] for w in ws), 'words': ws})
+        cur.clear()
+    for w in words:
+        if cur:
+            pause = w['s'] - cur[-1]['e']
+            sentence_end = cur[-1]['w'][-1:] in '.?!…'
+            if pause > gap or (sentence_end and pause > 0.12) or len(cur) >= max_words or w['e'] - cur[0]['s'] > max_len:
+                flush()
+        cur.append(w)
+    flush()
+    return lines
+
+
+def transcribe(audio16, lang, with_lang=False, model=None):
     from faster_whisper import WhisperModel
-    if _whisper is None:
-        _whisper = WhisperModel(os.environ.get('WHISPER_MODEL', 'small'), device='cpu', compute_type='int8')
-    segs, info = _whisper.transcribe(str(audio16), language=lang, vad_filter=True, beam_size=5)
-    out = []
-    for s in segs:
-        t = clean_text(s.text)
-        if t:
-            out.append({'start': float(s.start), 'end': float(s.end), 'text': t})
-    log(f'  Whisper: {len(out)} реплік, мова {info.language}')
+    name = model or os.environ.get('WHISPER_MODEL', 'small')
+    if name not in _whisper:
+        _whisper[name] = WhisperModel(name, device='cpu', compute_type='int8')
+    segs, info = _whisper[name].transcribe(str(audio16), language=lang, vad_filter=True, beam_size=5,
+                                           word_timestamps=True, condition_on_previous_text=False)
+    words = []
+    for seg in segs:
+        for w in (seg.words or []):
+            t = w.word.strip()
+            if t and not re.fullmatch(r'[♪#*.…,\s-]+', t):
+                words.append({'w': t, 's': float(w.start), 'e': max(float(w.end), float(w.start) + 0.08)})
+    out = words_to_lines(words)
+    log(f'  Whisper ({name}): {len(words)} слів → {len(out)} реплік, мова {info.language}')
     return (out, info.language) if with_lang else out
 
 
@@ -312,7 +334,10 @@ def lines_in(lines, a, b):
             s, e = max(0.0, l['start'] - a), min(b - a, l['end'] - a)
             if e - s < 0.6:
                 e = min(b - a, s + 0.9)
-            out.append({'start': round(s, 2), 'end': round(e, 2), 'text': l['text']})
+            item = {'start': round(s, 2), 'end': round(e, 2), 'text': l['text']}
+            if l.get('words'):
+                item['words'] = [{'w': w['w'], 's': round(max(0.0, w['s'] - a), 2), 'e': round(min(b - a, w['e'] - a), 2)} for w in l['words']]
+            out.append(item)
     return out
 
 
@@ -430,7 +455,7 @@ def make_clips(sid, src, video, subs, heard, lang0, windows, me_wav, me_lag, wdi
                     continue
                 try:
                     tr = translate([l['text'] for l in base], lang0, tgt)
-                    langs[tgt] = {'lines': [{**l, 'text': t} for l, t in zip(base, tr)], 'mt': True}
+                    langs[tgt] = {'lines': [{'start': l['start'], 'end': l['end'], 'text': t} for l, t in zip(base, tr)], 'mt': True}
                 except Exception as e:
                     log('  переклад', tgt, 'не вдався:', e)
         # аудіо
@@ -496,7 +521,7 @@ def build_upload(path, args):
             subs[code] = parse_srt(decode_bytes(srt.read_bytes()))
             log(f'  свої субтитри {code}: {len(subs[code])} реплік')
     if not subs or (lang0 and lang0 not in subs):
-        heard, detected = transcribe(mix16, lang0, with_lang=True)
+        heard, detected = transcribe(mix16, lang0, with_lang=True, model=os.environ.get('WHISPER_UPLOAD_MODEL', 'large-v3'))
         lang0 = lang0 or detected
         subs.setdefault(lang0, heard)
     lang0 = lang0 or next(iter(subs))

@@ -309,7 +309,7 @@
         return {
           id: def.id, type: 'video', src: def.src, poster: def.poster, genre: def.genre, duration: def.duration,
           title: (def.title && (def.title[L] || def.title.en)) || def.film, film: def.film, credit: def.credit, mt: !!(def.langs[L] || {}).mt, langs, lang: L,
-          lines: lines.map((l, i) => ({ idx: i, roleKey: 'v', role: l.role || def.roleLabel?.[L] || '', start: l.start, end: l.end, text: l.text }))
+          lines: lines.map((l, i) => ({ idx: i, roleKey: 'v', role: l.role || def.roleLabel?.[L] || '', start: l.start, end: l.end, text: l.text, words: l.words }))
         };
       }
       const L = def.title[lang] ? lang : 'en';

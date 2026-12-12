@@ -208,6 +208,8 @@
 
   // ---------- Караоке: таймінг слів ----------
   E.wordTiming = function (line) {
+    // точний таймінг кожного слова, якщо його дав Whisper
+    if (Array.isArray(line.words) && line.words.length) return line.words.map(w => ({ w: w.w, s: w.s, e: w.e }));
     const ws = line.text.split(/\s+/).filter(Boolean);
     const weights = ws.map(w => w.replace(/[^\p{L}\p{N}]/gu, '').length + 1.5);
     const sum = weights.reduce((a, b) => a + b, 0) || 1;

@@ -8877,54 +8877,59 @@
   },
   "src": "library/clips/cosmos-01.mp4",
   "poster": "library/clips/cosmos-01.jpg",
-  "duration": 29.72,
+  "duration": 27.32,
   "credit": "Cosmos Laundromat © Blender Foundation | gooseberry.blender.org | CC BY-SA 4.0",
   "license": "CC BY-SA 4.0",
   "sourceUrl": "https://gooseberry.blender.org",
-  "from": 178.82,
+  "from": 184.78,
   "voiceRemoval": "Demucs",
   "langs": {
    "de": {
     "lines": [
      {
-      "start": 1.6,
-      "end": 4.64,
-      "text": "Du bist so viel mehr als nur ein Schaf, nicht wahr?"
-     },
-     {
-      "start": 5.84,
-      "end": 7.68,
+      "start": 0.0,
+      "end": 0.9,
       "text": "Oh, ja."
      },
      {
-      "start": 7.68,
-      "end": 13.58,
-      "text": "Woher weißt du, dass du ein Abenteurer bist?"
+      "start": 1.6,
+      "end": 3.9,
+      "text": "Woher weißt du , wie du aussiehst ?"
      },
      {
-      "start": 14.94,
-      "end": 17.66,
+      "start": 5.72,
+      "end": 7.62,
+      "text": "Du bist ein Abenteurer, Frank."
+     },
+     {
+      "start": 8.72,
+      "end": 11.76,
       "text": "Du bist wie ich ein einsamer Wolf."
      },
      {
-      "start": 19.64,
-      "end": 21.64,
+      "start": 13.68,
+      "end": 15.24,
       "text": "Sagen Sie mir, ob man wählt"
      },
      {
-      "start": 22.12,
-      "end": 23.96,
-      "text": "Alleine zu sein."
+      "start": 15.8,
+      "end": 16.82,
+      "text": "Alleine zu sein?"
      },
      {
-      "start": 23.96,
-      "end": 25.96,
-      "text": "Nein, das tut man nicht."
+      "start": 17.78,
+      "end": 19.2,
+      "text": "Nein, das tut keiner."
      },
      {
-      "start": 26.12,
-      "end": 28.12,
+      "start": 19.94,
+      "end": 22.08,
       "text": "Man wählt nicht einmal aus, ein Wolf zu sein."
+     },
+     {
+      "start": 24.88,
+      "end": 25.72,
+      "text": "Oder gibt es einen?"
      }
     ],
     "mt": true
@@ -8932,44 +8937,277 @@
    "en": {
     "lines": [
      {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "oh, yeah",
+      "words": [
+       {
+        "w": "oh,",
+        "s": 0.0,
+        "e": 0.08
+       },
+       {
+        "w": "yeah",
+        "s": 0.08,
+        "e": 0.46
+       }
+      ]
+     },
+     {
       "start": 1.6,
-      "end": 4.64,
-      "text": "You are so much more than just a sheep aren't you?"
+      "end": 3.9,
+      "text": "How would you know look",
+      "words": [
+       {
+        "w": "How",
+        "s": 1.6,
+        "e": 2.16
+       },
+       {
+        "w": "would",
+        "s": 2.16,
+        "e": 2.48
+       },
+       {
+        "w": "you",
+        "s": 2.48,
+        "e": 2.76
+       },
+       {
+        "w": "know",
+        "s": 2.76,
+        "e": 3.1
+       },
+       {
+        "w": "look",
+        "s": 3.1,
+        "e": 3.9
+       }
+      ]
      },
      {
-      "start": 5.84,
-      "end": 7.68,
-      "text": "oh, yeah"
+      "start": 5.72,
+      "end": 7.62,
+      "text": "at you you're an adventurer frank",
+      "words": [
+       {
+        "w": "at",
+        "s": 5.72,
+        "e": 5.92
+       },
+       {
+        "w": "you",
+        "s": 5.92,
+        "e": 6.14
+       },
+       {
+        "w": "you're",
+        "s": 6.14,
+        "e": 6.38
+       },
+       {
+        "w": "an",
+        "s": 6.38,
+        "e": 6.48
+       },
+       {
+        "w": "adventurer",
+        "s": 6.48,
+        "e": 7.18
+       },
+       {
+        "w": "frank",
+        "s": 7.18,
+        "e": 7.62
+       }
+      ]
      },
      {
-      "start": 7.68,
-      "end": 13.58,
-      "text": "How would you know look at you you're an adventurer frank"
+      "start": 8.72,
+      "end": 11.76,
+      "text": "Just like me you're a lone wolf",
+      "words": [
+       {
+        "w": "Just",
+        "s": 8.72,
+        "e": 9.28
+       },
+       {
+        "w": "like",
+        "s": 9.28,
+        "e": 9.5
+       },
+       {
+        "w": "me",
+        "s": 9.5,
+        "e": 9.72
+       },
+       {
+        "w": "you're",
+        "s": 9.72,
+        "e": 10.04
+       },
+       {
+        "w": "a",
+        "s": 10.04,
+        "e": 10.9
+       },
+       {
+        "w": "lone",
+        "s": 10.9,
+        "e": 11.24
+       },
+       {
+        "w": "wolf",
+        "s": 11.24,
+        "e": 11.76
+       }
+      ]
      },
      {
-      "start": 14.94,
-      "end": 17.66,
-      "text": "Just like me you're a lone wolf"
+      "start": 13.68,
+      "end": 15.24,
+      "text": "Tell me does one choose",
+      "words": [
+       {
+        "w": "Tell",
+        "s": 13.68,
+        "e": 13.96
+       },
+       {
+        "w": "me",
+        "s": 13.96,
+        "e": 14.08
+       },
+       {
+        "w": "does",
+        "s": 14.08,
+        "e": 14.26
+       },
+       {
+        "w": "one",
+        "s": 14.26,
+        "e": 14.5
+       },
+       {
+        "w": "choose",
+        "s": 14.5,
+        "e": 15.24
+       }
+      ]
      },
      {
-      "start": 19.64,
-      "end": 21.64,
-      "text": "Tell me does one choose"
+      "start": 15.8,
+      "end": 16.82,
+      "text": "to be alone?",
+      "words": [
+       {
+        "w": "to",
+        "s": 15.8,
+        "e": 16.34
+       },
+       {
+        "w": "be",
+        "s": 16.34,
+        "e": 16.54
+       },
+       {
+        "w": "alone?",
+        "s": 16.54,
+        "e": 16.82
+       }
+      ]
      },
      {
-      "start": 22.12,
-      "end": 23.96,
-      "text": "To be alone"
+      "start": 17.78,
+      "end": 19.2,
+      "text": "No, one doesn't.",
+      "words": [
+       {
+        "w": "No,",
+        "s": 17.78,
+        "e": 18.32
+       },
+       {
+        "w": "one",
+        "s": 18.6,
+        "e": 18.76
+       },
+       {
+        "w": "doesn't.",
+        "s": 18.76,
+        "e": 19.2
+       }
+      ]
      },
      {
-      "start": 23.96,
-      "end": 25.96,
-      "text": "No, one doesn't"
+      "start": 19.94,
+      "end": 22.08,
+      "text": "One doesn't even choose to be a wolf.",
+      "words": [
+       {
+        "w": "One",
+        "s": 19.94,
+        "e": 20.48
+       },
+       {
+        "w": "doesn't",
+        "s": 20.48,
+        "e": 20.72
+       },
+       {
+        "w": "even",
+        "s": 20.72,
+        "e": 20.86
+       },
+       {
+        "w": "choose",
+        "s": 20.86,
+        "e": 21.18
+       },
+       {
+        "w": "to",
+        "s": 21.18,
+        "e": 21.54
+       },
+       {
+        "w": "be",
+        "s": 21.54,
+        "e": 21.68
+       },
+       {
+        "w": "a",
+        "s": 21.68,
+        "e": 21.84
+       },
+       {
+        "w": "wolf.",
+        "s": 21.84,
+        "e": 22.08
+       }
+      ]
      },
      {
-      "start": 26.12,
-      "end": 28.12,
-      "text": "One doesn't even choose to be a wolf"
+      "start": 24.88,
+      "end": 25.72,
+      "text": "Or does one?",
+      "words": [
+       {
+        "w": "Or",
+        "s": 24.88,
+        "e": 25.28
+       },
+       {
+        "w": "does",
+        "s": 25.28,
+        "e": 25.48
+       },
+       {
+        "w": "one?",
+        "s": 25.48,
+        "e": 25.72
+       }
+      ]
      }
     ],
     "mt": false
@@ -8977,44 +9215,49 @@
    "es": {
     "lines": [
      {
-      "start": 1.6,
-      "end": 4.64,
-      "text": "Eres mucho más que una oveja, ¿verdad?"
-     },
-     {
-      "start": 5.84,
-      "end": 7.68,
+      "start": 0.0,
+      "end": 0.9,
       "text": "Oh, sí que sí."
      },
      {
-      "start": 7.68,
-      "end": 13.58,
-      "text": "¿Cómo sabrías que eres un aventurero Frank?"
+      "start": 1.6,
+      "end": 3.9,
+      "text": "¿Cómo sabrías que se veía"
      },
      {
-      "start": 14.94,
-      "end": 17.66,
+      "start": 5.72,
+      "end": 7.62,
+      "text": "en ti eres un aventurero Frank"
+     },
+     {
+      "start": 8.72,
+      "end": 11.76,
       "text": "Al igual que yo eres un lobo solitario."
      },
      {
-      "start": 19.64,
-      "end": 21.64,
+      "start": 13.68,
+      "end": 15.24,
       "text": "Dime si uno elige"
      },
      {
-      "start": 22.12,
-      "end": 23.96,
-      "text": "Estar solo"
+      "start": 15.8,
+      "end": 16.82,
+      "text": "¿Para estar solo?"
      },
      {
-      "start": 23.96,
-      "end": 25.96,
+      "start": 17.78,
+      "end": 19.2,
       "text": "No, uno no lo hace."
      },
      {
-      "start": 26.12,
-      "end": 28.12,
+      "start": 19.94,
+      "end": 22.08,
       "text": "Uno ni siquiera elige ser un lobo."
+     },
+     {
+      "start": 24.88,
+      "end": 25.72,
+      "text": "¿O uno lo hace?"
      }
     ],
     "mt": true
@@ -9022,44 +9265,49 @@
    "pl": {
     "lines": [
      {
-      "start": 1.6,
-      "end": 4.64,
-      "text": "Jesteś czymś więcej niż tylko owcą, prawda?"
-     },
-     {
-      "start": 5.84,
-      "end": 7.68,
+      "start": 0.0,
+      "end": 0.9,
       "text": "Oh, tak."
      },
      {
-      "start": 7.68,
-      "end": 13.58,
-      "text": "Skąd wiesz, że jesteś przygódcą, Frank?"
+      "start": 1.6,
+      "end": 3.9,
+      "text": "Skąd wiesz, że wyglądasz"
      },
      {
-      "start": 14.94,
-      "end": 17.66,
+      "start": 5.72,
+      "end": 7.62,
+      "text": "Jesteś przygódcą, Frank."
+     },
+     {
+      "start": 8.72,
+      "end": 11.76,
       "text": "Tak jak ja jesteś samotnym wilkiem."
      },
      {
-      "start": 19.64,
-      "end": 21.64,
+      "start": 13.68,
+      "end": 15.24,
       "text": "Powiedz mi, czy ktoś wybiera"
      },
      {
-      "start": 22.12,
-      "end": 23.96,
-      "text": "Być samą."
+      "start": 15.8,
+      "end": 16.82,
+      "text": "Zostać samemu?"
      },
      {
-      "start": 23.96,
-      "end": 25.96,
+      "start": 17.78,
+      "end": 19.2,
       "text": "Nie, nikt tego nie robi."
      },
      {
-      "start": 26.12,
-      "end": 28.12,
-      "text": "Człowiek nawet nie chce być wilkiem."
+      "start": 19.94,
+      "end": 22.08,
+      "text": "Człowiek nawet nie decyduje się być wilkiem."
+     },
+     {
+      "start": 24.88,
+      "end": 25.72,
+      "text": "A może tak?"
      }
     ],
     "mt": true
@@ -9067,50 +9315,57 @@
    "uk": {
     "lines": [
      {
-      "start": 1.6,
-      "end": 4.64,
-      "text": "Ти набагато більше, ніж просто вівча, чи не так?"
-     },
-     {
-      "start": 5.84,
-      "end": 7.68,
+      "start": 0.0,
+      "end": 0.9,
       "text": "О, так."
      },
      {
-      "start": 7.68,
-      "end": 13.58,
-      "text": "Звідки ти знаєш, що ти авантюрист, Фрэнк?"
+      "start": 1.6,
+      "end": 3.9,
+      "text": "Як ви могли б знати виглядати"
      },
      {
-      "start": 14.94,
-      "end": 17.66,
+      "start": 5.72,
+      "end": 7.62,
+      "text": "У тебе ви авантюрист, Фрэнк."
+     },
+     {
+      "start": 8.72,
+      "end": 11.76,
       "text": "Як і я, ти - самотній вовк."
      },
      {
-      "start": 19.64,
-      "end": 21.64,
+      "start": 13.68,
+      "end": 15.24,
       "text": "Скажіть мені, чи один вибирає"
      },
      {
-      "start": 22.12,
-      "end": 23.96,
-      "text": "Бути одна."
+      "start": 15.8,
+      "end": 16.82,
+      "text": "бути одна?"
      },
      {
-      "start": 23.96,
-      "end": 25.96,
+      "start": 17.78,
+      "end": 19.2,
       "text": "Ні, ніхто не знає."
      },
      {
-      "start": 26.12,
-      "end": 28.12,
+      "start": 19.94,
+      "end": 22.08,
       "text": "Ви навіть не вибираєте бути вовком."
+     },
+     {
+      "start": 24.88,
+      "end": 25.72,
+      "text": "Або це так?"
      }
     ],
     "mt": true
    }
   },
-  "sourceHash": "6de2576a069b"
+  "sourceHash": "6de2576a069b",
+  "user": false,
+  "origLang": "en"
  },
  {
   "id": "cosmos-02",
@@ -9131,54 +9386,69 @@
   },
   "src": "library/clips/cosmos-02.mp4",
   "poster": "library/clips/cosmos-02.jpg",
-  "duration": 30.96,
+  "duration": 30.26,
   "credit": "Cosmos Laundromat © Blender Foundation | gooseberry.blender.org | CC BY-SA 4.0",
   "license": "CC BY-SA 4.0",
   "sourceUrl": "https://gooseberry.blender.org",
-  "from": 216.53,
+  "from": 218.25,
   "voiceRemoval": "Demucs",
   "langs": {
    "de": {
     "lines": [
      {
-      "start": 1.6,
-      "end": 8.64,
-      "text": "Hector Victor Victor Ich weiß nicht, worüber Sie reden, aber ich bin nur ein Schaf, das sein eigenes Geschäft berät"
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Hector."
      },
      {
-      "start": 10.08,
-      "end": 12.08,
+      "start": 0.64,
+      "end": 1.54,
+      "text": "- Ich weiß."
+     },
+     {
+      "start": 1.24,
+      "end": 2.14,
+      "text": "- Ich weiß."
+     },
+     {
+      "start": 1.6,
+      "end": 4.08,
+      "text": "Ich weiß nicht, worüber du redest, aber ich bin..."
+     },
+     {
+      "start": 4.08,
+      "end": 6.82,
+      "text": "Nur ein Schaf, das sich um seine eigenen Angelegenheiten kümmert."
+     },
+     {
+      "start": 8.12,
+      "end": 10.36,
       "text": "Ich schlage vor, dass du das Gleiche tust."
      },
      {
-      "start": 12.72,
-      "end": 14.72,
-      "text": "Nein, nein, nein, Frank, warten Sie, warten Sie."
+      "start": 11.06,
+      "end": 13.84,
+      "text": "Nein, nein, nein, Frank, warte, warte, warte"
      },
      {
-      "start": 15.36,
-      "end": 17.36,
-      "text": "Nein, das ist es nicht."
+      "start": 13.84,
+      "end": 16.96,
+      "text": "Das ist nicht der richtige Weg. Geben Sie mir einen."
      },
      {
-      "start": 17.36,
-      "end": 19.36,
-      "text": "Geben Sie mir einen ."
+      "start": 16.96,
+      "end": 20.7,
+      "text": "Eine Minute deiner wertvollen Zeit"
      },
      {
-      "start": 19.36,
-      "end": 21.36,
-      "text": "Eine Minute deiner kostbaren Zeit"
+      "start": 20.7,
+      "end": 25.16,
+      "text": "Zeit ja , gib mir nur eine Minute"
      },
      {
-      "start": 22.0,
-      "end": 24.0,
-      "text": "kostbare Zeit"
-     },
-     {
-      "start": 25.36,
-      "end": 29.36,
-      "text": "Ja, gib mir nur eine Minute. Du hättest noch eine Minute, oder?"
+      "start": 25.16,
+      "end": 28.66,
+      "text": "Du hättest noch eine Minute Zeit, oder?"
      }
     ],
     "mt": true
@@ -9186,44 +9456,406 @@
    "en": {
     "lines": [
      {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Hector.",
+      "words": [
+       {
+        "w": "Hector.",
+        "s": 0.0,
+        "e": 0.28
+       }
+      ]
+     },
+     {
+      "start": 0.64,
+      "end": 1.54,
+      "text": "Victor.",
+      "words": [
+       {
+        "w": "Victor.",
+        "s": 0.64,
+        "e": 0.78
+       }
+      ]
+     },
+     {
+      "start": 1.24,
+      "end": 2.14,
+      "text": "Victor.",
+      "words": [
+       {
+        "w": "Victor.",
+        "s": 1.24,
+        "e": 1.32
+       }
+      ]
+     },
+     {
       "start": 1.6,
-      "end": 8.64,
-      "text": "Hector victor victor i don't know what you're on about but but i'm just a sheep mining its own business"
+      "end": 4.08,
+      "text": "I don't know what you're on about, but I'm",
+      "words": [
+       {
+        "w": "I",
+        "s": 1.6,
+        "e": 1.8
+       },
+       {
+        "w": "don't",
+        "s": 1.8,
+        "e": 1.98
+       },
+       {
+        "w": "know",
+        "s": 1.98,
+        "e": 2.16
+       },
+       {
+        "w": "what",
+        "s": 2.16,
+        "e": 2.38
+       },
+       {
+        "w": "you're",
+        "s": 2.38,
+        "e": 2.58
+       },
+       {
+        "w": "on",
+        "s": 2.58,
+        "e": 2.74
+       },
+       {
+        "w": "about,",
+        "s": 2.74,
+        "e": 3.08
+       },
+       {
+        "w": "but",
+        "s": 3.36,
+        "e": 3.44
+       },
+       {
+        "w": "I'm",
+        "s": 3.36,
+        "e": 4.08
+       }
+      ]
      },
      {
-      "start": 10.08,
-      "end": 12.08,
-      "text": "I suggest you do the same"
+      "start": 4.08,
+      "end": 6.82,
+      "text": "just a sheep minding its own business.",
+      "words": [
+       {
+        "w": "just",
+        "s": 4.08,
+        "e": 4.4
+       },
+       {
+        "w": "a",
+        "s": 4.4,
+        "e": 4.74
+       },
+       {
+        "w": "sheep",
+        "s": 4.74,
+        "e": 5.14
+       },
+       {
+        "w": "minding",
+        "s": 5.14,
+        "e": 5.84
+       },
+       {
+        "w": "its",
+        "s": 5.84,
+        "e": 6.0
+       },
+       {
+        "w": "own",
+        "s": 6.0,
+        "e": 6.2
+       },
+       {
+        "w": "business.",
+        "s": 6.2,
+        "e": 6.82
+       }
+      ]
      },
      {
-      "start": 12.72,
-      "end": 14.72,
-      "text": "No, no no no frank wait wait wait"
+      "start": 8.12,
+      "end": 10.36,
+      "text": "I suggest you do the same.",
+      "words": [
+       {
+        "w": "I",
+        "s": 8.12,
+        "e": 8.66
+       },
+       {
+        "w": "suggest",
+        "s": 8.66,
+        "e": 9.16
+       },
+       {
+        "w": "you",
+        "s": 9.16,
+        "e": 9.72
+       },
+       {
+        "w": "do",
+        "s": 9.72,
+        "e": 9.9
+       },
+       {
+        "w": "the",
+        "s": 9.9,
+        "e": 10.1
+       },
+       {
+        "w": "same.",
+        "s": 10.1,
+        "e": 10.36
+       }
+      ]
      },
      {
-      "start": 15.36,
-      "end": 17.36,
-      "text": "No, this is not"
+      "start": 11.06,
+      "end": 13.84,
+      "text": "No, no, no, Frank, wait, wait wait wait no",
+      "words": [
+       {
+        "w": "No,",
+        "s": 11.06,
+        "e": 11.32
+       },
+       {
+        "w": "no,",
+        "s": 11.58,
+        "e": 11.72
+       },
+       {
+        "w": "no,",
+        "s": 11.76,
+        "e": 11.9
+       },
+       {
+        "w": "Frank,",
+        "s": 12.1,
+        "e": 12.22
+       },
+       {
+        "w": "wait,",
+        "s": 12.42,
+        "e": 12.54
+       },
+       {
+        "w": "wait",
+        "s": 12.54,
+        "e": 12.62
+       },
+       {
+        "w": "wait",
+        "s": 12.6,
+        "e": 12.9
+       },
+       {
+        "w": "wait",
+        "s": 12.9,
+        "e": 12.98
+       },
+       {
+        "w": "no",
+        "s": 12.96,
+        "e": 13.84
+       }
+      ]
      },
      {
-      "start": 17.36,
-      "end": 19.36,
-      "text": "The way just give me one"
+      "start": 13.84,
+      "end": 16.96,
+      "text": "this is not the way just give me one",
+      "words": [
+       {
+        "w": "this",
+        "s": 13.84,
+        "e": 14.52
+       },
+       {
+        "w": "is",
+        "s": 14.52,
+        "e": 14.64
+       },
+       {
+        "w": "not",
+        "s": 14.64,
+        "e": 14.82
+       },
+       {
+        "w": "the",
+        "s": 14.82,
+        "e": 15.84
+       },
+       {
+        "w": "way",
+        "s": 15.84,
+        "e": 16.04
+       },
+       {
+        "w": "just",
+        "s": 16.04,
+        "e": 16.44
+       },
+       {
+        "w": "give",
+        "s": 16.44,
+        "e": 16.58
+       },
+       {
+        "w": "me",
+        "s": 16.58,
+        "e": 16.66
+       },
+       {
+        "w": "one",
+        "s": 16.66,
+        "e": 16.96
+       }
+      ]
      },
      {
-      "start": 19.36,
-      "end": 21.36,
-      "text": "Minute of your precious time"
+      "start": 16.96,
+      "end": 20.7,
+      "text": "minute of your precious time precious",
+      "words": [
+       {
+        "w": "minute",
+        "s": 16.96,
+        "e": 17.92
+       },
+       {
+        "w": "of",
+        "s": 17.92,
+        "e": 18.1
+       },
+       {
+        "w": "your",
+        "s": 18.1,
+        "e": 18.24
+       },
+       {
+        "w": "precious",
+        "s": 18.24,
+        "e": 18.56
+       },
+       {
+        "w": "time",
+        "s": 18.56,
+        "e": 19.08
+       },
+       {
+        "w": "precious",
+        "s": 19.08,
+        "e": 20.7
+       }
+      ]
      },
      {
-      "start": 22.0,
-      "end": 24.0,
-      "text": "precious time"
+      "start": 20.7,
+      "end": 25.16,
+      "text": "time yeah just give me one minute",
+      "words": [
+       {
+        "w": "time",
+        "s": 20.7,
+        "e": 21.76
+       },
+       {
+        "w": "yeah",
+        "s": 21.76,
+        "e": 22.76
+       },
+       {
+        "w": "just",
+        "s": 22.76,
+        "e": 24.08
+       },
+       {
+        "w": "give",
+        "s": 24.08,
+        "e": 24.22
+       },
+       {
+        "w": "me",
+        "s": 24.22,
+        "e": 24.32
+       },
+       {
+        "w": "one",
+        "s": 24.32,
+        "e": 24.68
+       },
+       {
+        "w": "minute",
+        "s": 24.68,
+        "e": 25.16
+       }
+      ]
      },
      {
-      "start": 25.36,
-      "end": 29.36,
-      "text": "Yeah, just give me one minute you would have one more minute wouldn't you"
+      "start": 25.16,
+      "end": 28.66,
+      "text": "you would have one more minute wouldn't you okay",
+      "words": [
+       {
+        "w": "you",
+        "s": 25.16,
+        "e": 26.08
+       },
+       {
+        "w": "would",
+        "s": 26.08,
+        "e": 26.18
+       },
+       {
+        "w": "have",
+        "s": 26.18,
+        "e": 26.34
+       },
+       {
+        "w": "one",
+        "s": 26.34,
+        "e": 26.7
+       },
+       {
+        "w": "more",
+        "s": 26.7,
+        "e": 26.94
+       },
+       {
+        "w": "minute",
+        "s": 26.94,
+        "e": 27.2
+       },
+       {
+        "w": "wouldn't",
+        "s": 27.2,
+        "e": 27.46
+       },
+       {
+        "w": "you",
+        "s": 27.46,
+        "e": 27.8
+       },
+       {
+        "w": "okay",
+        "s": 27.8,
+        "e": 28.66
+       }
+      ]
      }
     ],
     "mt": false
@@ -9231,44 +9863,59 @@
    "es": {
     "lines": [
      {
-      "start": 1.6,
-      "end": 8.64,
-      "text": "Hector Victor Victor No sé de qué estás hablando pero soy sólo una oveja que mina su propio negocio"
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Héctor."
      },
      {
-      "start": 10.08,
-      "end": 12.08,
+      "start": 0.64,
+      "end": 1.54,
+      "text": "Víctor, ¿qué quieres decir?"
+     },
+     {
+      "start": 1.24,
+      "end": 2.14,
+      "text": "Víctor, ¿qué quieres decir?"
+     },
+     {
+      "start": 1.6,
+      "end": 4.08,
+      "text": "No sé de qué estás hablando, pero estoy"
+     },
+     {
+      "start": 4.08,
+      "end": 6.82,
+      "text": "Sólo una oveja que se ocupa de sus propios asuntos."
+     },
+     {
+      "start": 8.12,
+      "end": 10.36,
       "text": "Te sugiero que hagas lo mismo."
      },
      {
-      "start": 12.72,
-      "end": 14.72,
-      "text": "No, no, no, Frank espera espera espera"
+      "start": 11.06,
+      "end": 13.84,
+      "text": "No, no, no, Frank, espera, espera espera espera no"
      },
      {
-      "start": 15.36,
-      "end": 17.36,
-      "text": "No, esto no es"
+      "start": 13.84,
+      "end": 16.96,
+      "text": "Esto no es el camino. Sólo dame uno."
      },
      {
-      "start": 17.36,
-      "end": 19.36,
-      "text": "El camino sólo darme uno"
+      "start": 16.96,
+      "end": 20.7,
+      "text": "minuto de tu precioso tiempo precioso"
      },
      {
-      "start": 19.36,
-      "end": 21.36,
-      "text": "Un minuto de tu precioso tiempo"
+      "start": 20.7,
+      "end": 25.16,
+      "text": "tiempo sí sólo dame un minuto"
      },
      {
-      "start": 22.0,
-      "end": 24.0,
-      "text": "tiempo precioso"
-     },
-     {
-      "start": 25.36,
-      "end": 29.36,
-      "text": "Sí, sólo dame un minuto. Tendrías un minuto más, ¿no?"
+      "start": 25.16,
+      "end": 28.66,
+      "text": "Tendrías un minuto más, ¿verdad?"
      }
     ],
     "mt": true
@@ -9276,44 +9923,59 @@
    "pl": {
     "lines": [
      {
-      "start": 1.6,
-      "end": 8.64,
-      "text": "Hector Victor Victor nie wiem, o czym ty mówisz, ale jestem tylko owcą, która zajmuje się własnym interesem."
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Hector."
      },
      {
-      "start": 10.08,
-      "end": 12.08,
+      "start": 0.64,
+      "end": 1.54,
+      "text": "Wiktora."
+     },
+     {
+      "start": 1.24,
+      "end": 2.14,
+      "text": "Wiktora."
+     },
+     {
+      "start": 1.6,
+      "end": 4.08,
+      "text": "Nie wiem, o czym mówisz, ale..."
+     },
+     {
+      "start": 4.08,
+      "end": 6.82,
+      "text": "Tylko owca zajmująca się swoimi sprawami."
+     },
+     {
+      "start": 8.12,
+      "end": 10.36,
       "text": "Sugeruję, żebyś zrobił to samo."
      },
      {
-      "start": 12.72,
-      "end": 14.72,
-      "text": "Nie, nie, nie, Frank, czekaj, czekaj, czekaj."
+      "start": 11.06,
+      "end": 13.84,
+      "text": "Nie, nie, nie, Frank, zaczekaj, zaczekaj, zaczekaj"
      },
      {
-      "start": 15.36,
-      "end": 17.36,
-      "text": "Nie, nie jest."
+      "start": 13.84,
+      "end": 16.96,
+      "text": "To nie sposób. Daj mi jedną."
      },
      {
-      "start": 17.36,
-      "end": 19.36,
-      "text": "Daj mi jedną."
+      "start": 16.96,
+      "end": 20.7,
+      "text": "Minutę twojego cennego czasu"
      },
      {
-      "start": 19.36,
-      "end": 21.36,
-      "text": "Minutkę twojego cennego czasu."
+      "start": 20.7,
+      "end": 25.16,
+      "text": "Tak, daj mi minutę."
      },
      {
-      "start": 22.0,
-      "end": 24.0,
-      "text": "cenny czas"
-     },
-     {
-      "start": 25.36,
-      "end": 29.36,
-      "text": "Tak, daj mi tylko minutę. Masz jeszcze minutę, prawda?"
+      "start": 25.16,
+      "end": 28.66,
+      "text": "Masz jeszcze minutę, prawda?"
      }
     ],
     "mt": true
@@ -9321,50 +9983,67 @@
    "uk": {
     "lines": [
      {
-      "start": 1.6,
-      "end": 8.64,
-      "text": "Гектор Віктор Я не знаю, про що ти говориш, але я просто овця, яка займається власним бізнесом"
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Гектор."
      },
      {
-      "start": 10.08,
-      "end": 12.08,
+      "start": 0.64,
+      "end": 1.54,
+      "text": "Віктора."
+     },
+     {
+      "start": 1.24,
+      "end": 2.14,
+      "text": "Віктора."
+     },
+     {
+      "start": 1.6,
+      "end": 4.08,
+      "text": "Я не знаю, про що ти говориш, але я..."
+     },
+     {
+      "start": 4.08,
+      "end": 6.82,
+      "text": "Просто вівча, яка дбає про власні справи."
+     },
+     {
+      "start": 8.12,
+      "end": 10.36,
       "text": "Я рекомендую вам зробити те ж саме."
      },
      {
-      "start": 12.72,
-      "end": 14.72,
-      "text": "Ні, ні, ні, ні, Френк, чекайте, чекайте"
+      "start": 11.06,
+      "end": 13.84,
+      "text": "Ні, ні, ні, Френк, чекай, чекай, чекай"
      },
      {
-      "start": 15.36,
-      "end": 17.36,
-      "text": "Ні, це не так."
+      "start": 13.84,
+      "end": 16.96,
+      "text": "Це не такий спосіб. Просто дай мені один."
      },
      {
-      "start": 17.36,
-      "end": 19.36,
-      "text": "Дорога, просто дай мені одну."
+      "start": 16.96,
+      "end": 20.7,
+      "text": "хвилину вашого дорогоцінного часу дорогоцінний"
      },
      {
-      "start": 19.36,
-      "end": 21.36,
-      "text": "Минуту вашого дорогоцінного часу"
+      "start": 20.7,
+      "end": 25.16,
+      "text": "Так, дай мені хвилину."
      },
      {
-      "start": 22.0,
-      "end": 24.0,
-      "text": "дорогоцінний час"
-     },
-     {
-      "start": 25.36,
-      "end": 29.36,
-      "text": "Так, просто дай мені хвилину. У тебе буде ще хвилину, чи не так?"
+      "start": 25.16,
+      "end": 28.66,
+      "text": "Ти маєш ще одну хвилину, чи не так?"
      }
     ],
     "mt": true
    }
   },
-  "sourceHash": "6de2576a069b"
+  "sourceHash": "6de2576a069b",
+  "user": false,
+  "origLang": "en"
  },
  {
   "id": "cosmos-03",
@@ -9385,64 +10064,64 @@
   },
   "src": "library/clips/cosmos-03.mp4",
   "poster": "library/clips/cosmos-03.jpg",
-  "duration": 31.17,
+  "duration": 29.07,
   "credit": "Cosmos Laundromat © Blender Foundation | gooseberry.blender.org | CC BY-SA 4.0",
   "license": "CC BY-SA 4.0",
   "sourceUrl": "https://gooseberry.blender.org",
-  "from": 274.08,
+  "from": 280.64,
   "voiceRemoval": "Demucs",
   "langs": {
    "de": {
     "lines": [
      {
-      "start": 0.0,
-      "end": 0.9,
-      "text": "Die Abenteuer, die du erleben wirst"
+      "start": 0.98,
+      "end": 1.88,
+      "text": "Das ist alles."
      },
      {
       "start": 1.6,
-      "end": 3.84,
-      "text": "All das Leben , das du dir gewünscht hast ."
+      "end": 5.04,
+      "text": "Das ist das beste Produkt, das wir haben."
      },
      {
-      "start": 5.36,
-      "end": 7.36,
-      "text": "Alles, was dir fehlt."
+      "start": 6.4,
+      "end": 10.68,
+      "text": "Variable Drehgeschwindigkeit, exzellente Sturzleistung in einer Hand"
      },
      {
-      "start": 7.52,
-      "end": 11.68,
-      "text": "Hier ist das beste Produkt, das wir haben."
+      "start": 10.68,
+      "end": 11.36,
+      "text": "Gerät."
      },
      {
-      "start": 12.88,
-      "end": 16.16,
-      "text": "Variable Spinngeschwindigkeit exzellente Sturzleistung in einem"
+      "start": 11.7,
+      "end": 12.32,
+      "text": "Schwiegend sauber."
      },
      {
-      "start": 16.88,
-      "end": 18.88,
-      "text": "Handliches Gerät schweifend sauber"
-     },
-     {
-      "start": 22.93,
-      "end": 24.77,
-      "text": "Nun, das ist..."
-     },
-     {
-      "start": 24.77,
-      "end": 26.77,
+      "start": 16.41,
+      "end": 19.29,
       "text": "Ich hoffe, das ist gut."
      },
      {
-      "start": 27.09,
-      "end": 29.57,
+      "start": 20.47,
+      "end": 24.37,
       "text": "Es dauerte jahrelang, um das Seil zu binden."
      },
      {
-      "start": 30.69,
-      "end": 31.17,
-      "text": "Mit meinen verdammten Haken ."
+      "start": 24.37,
+      "end": 25.83,
+      "text": "Meine verdammten Hoes."
+     },
+     {
+      "start": 26.61,
+      "end": 27.47,
+      "text": "Keine Zöpfe mehr nötig."
+     },
+     {
+      "start": 28.19,
+      "end": 29.07,
+      "text": "Keine Schafereien mehr."
      }
     ],
     "mt": true
@@ -9450,54 +10129,314 @@
    "en": {
     "lines": [
      {
-      "start": 0.0,
-      "end": 0.9,
-      "text": "The adventures you will have"
+      "start": 0.98,
+      "end": 1.88,
+      "text": "here.",
+      "words": [
+       {
+        "w": "here.",
+        "s": 0.98,
+        "e": 1.2
+       }
+      ]
      },
      {
       "start": 1.6,
-      "end": 3.84,
-      "text": "All the lives you ever wanted"
+      "end": 5.04,
+      "text": "This is the best product we have in store.",
+      "words": [
+       {
+        "w": "This",
+        "s": 1.6,
+        "e": 1.98
+       },
+       {
+        "w": "is",
+        "s": 1.98,
+        "e": 2.16
+       },
+       {
+        "w": "the",
+        "s": 2.16,
+        "e": 2.92
+       },
+       {
+        "w": "best",
+        "s": 2.92,
+        "e": 3.14
+       },
+       {
+        "w": "product",
+        "s": 3.14,
+        "e": 3.54
+       },
+       {
+        "w": "we",
+        "s": 3.54,
+        "e": 3.74
+       },
+       {
+        "w": "have",
+        "s": 3.74,
+        "e": 3.98
+       },
+       {
+        "w": "in",
+        "s": 3.98,
+        "e": 4.72
+       },
+       {
+        "w": "store.",
+        "s": 4.72,
+        "e": 5.04
+       }
+      ]
      },
      {
-      "start": 5.36,
-      "end": 7.36,
-      "text": "All you've been missing"
+      "start": 6.4,
+      "end": 10.68,
+      "text": "Variable spin speed, excellent tumble performance in one handy",
+      "words": [
+       {
+        "w": "Variable",
+        "s": 6.4,
+        "e": 6.82
+       },
+       {
+        "w": "spin",
+        "s": 6.82,
+        "e": 7.14
+       },
+       {
+        "w": "speed,",
+        "s": 7.14,
+        "e": 7.56
+       },
+       {
+        "w": "excellent",
+        "s": 7.88,
+        "e": 8.26
+       },
+       {
+        "w": "tumble",
+        "s": 8.26,
+        "e": 8.6
+       },
+       {
+        "w": "performance",
+        "s": 8.6,
+        "e": 9.06
+       },
+       {
+        "w": "in",
+        "s": 9.06,
+        "e": 9.36
+       },
+       {
+        "w": "one",
+        "s": 9.36,
+        "e": 9.6
+       },
+       {
+        "w": "handy",
+        "s": 9.6,
+        "e": 10.68
+       }
+      ]
      },
      {
-      "start": 7.52,
-      "end": 11.68,
-      "text": "Here this is the best product we have in store"
+      "start": 10.68,
+      "end": 11.36,
+      "text": "device.",
+      "words": [
+       {
+        "w": "device.",
+        "s": 10.68,
+        "e": 11.36
+       }
+      ]
      },
      {
-      "start": 12.88,
-      "end": 16.16,
-      "text": "Variable spin speed excellent tumble performance in one"
+      "start": 11.7,
+      "end": 12.32,
+      "text": "Squeaky clean.",
+      "words": [
+       {
+        "w": "Squeaky",
+        "s": 11.7,
+        "e": 12.06
+       },
+       {
+        "w": "clean.",
+        "s": 12.06,
+        "e": 12.32
+       }
+      ]
      },
      {
-      "start": 16.88,
-      "end": 18.88,
-      "text": "handy device squeaky clean"
+      "start": 16.41,
+      "end": 19.29,
+      "text": "Well, this better be good.",
+      "words": [
+       {
+        "w": "Well,",
+        "s": 16.41,
+        "e": 16.73
+       },
+       {
+        "w": "this",
+        "s": 17.25,
+        "e": 17.33
+       },
+       {
+        "w": "better",
+        "s": 17.25,
+        "e": 18.75
+       },
+       {
+        "w": "be",
+        "s": 18.75,
+        "e": 18.97
+       },
+       {
+        "w": "good.",
+        "s": 18.97,
+        "e": 19.29
+       }
+      ]
      },
      {
-      "start": 22.93,
-      "end": 24.77,
-      "text": "Well, this uh"
+      "start": 20.47,
+      "end": 24.37,
+      "text": "It took me ages to tie that rope with",
+      "words": [
+       {
+        "w": "It",
+        "s": 20.47,
+        "e": 20.97
+       },
+       {
+        "w": "took",
+        "s": 20.97,
+        "e": 21.21
+       },
+       {
+        "w": "me",
+        "s": 21.21,
+        "e": 21.41
+       },
+       {
+        "w": "ages",
+        "s": 21.41,
+        "e": 21.73
+       },
+       {
+        "w": "to",
+        "s": 21.73,
+        "e": 22.01
+       },
+       {
+        "w": "tie",
+        "s": 22.01,
+        "e": 22.29
+       },
+       {
+        "w": "that",
+        "s": 22.29,
+        "e": 22.59
+       },
+       {
+        "w": "rope",
+        "s": 22.59,
+        "e": 23.09
+       },
+       {
+        "w": "with",
+        "s": 23.09,
+        "e": 24.37
+       }
+      ]
      },
      {
-      "start": 24.77,
-      "end": 26.77,
-      "text": "This better be good"
+      "start": 24.37,
+      "end": 25.83,
+      "text": "my fucking hooves.",
+      "words": [
+       {
+        "w": "my",
+        "s": 24.37,
+        "e": 24.65
+       },
+       {
+        "w": "fucking",
+        "s": 24.65,
+        "e": 25.17
+       },
+       {
+        "w": "hooves.",
+        "s": 25.17,
+        "e": 25.83
+       }
+      ]
      },
      {
-      "start": 27.09,
-      "end": 29.57,
-      "text": "Uh, it took me ages to tie that rope"
+      "start": 26.61,
+      "end": 27.47,
+      "text": "No more need for hooves.",
+      "words": [
+       {
+        "w": "No",
+        "s": 26.61,
+        "e": 26.83
+       },
+       {
+        "w": "more",
+        "s": 26.83,
+        "e": 26.97
+       },
+       {
+        "w": "need",
+        "s": 26.97,
+        "e": 27.13
+       },
+       {
+        "w": "for",
+        "s": 27.13,
+        "e": 27.29
+       },
+       {
+        "w": "hooves.",
+        "s": 27.29,
+        "e": 27.47
+       }
+      ]
      },
      {
-      "start": 30.69,
-      "end": 31.17,
-      "text": "With my fucking hoofs"
+      "start": 28.19,
+      "end": 29.07,
+      "text": "No more sheepy business.",
+      "words": [
+       {
+        "w": "No",
+        "s": 28.19,
+        "e": 28.67
+       },
+       {
+        "w": "more",
+        "s": 28.67,
+        "e": 28.89
+       },
+       {
+        "w": "sheepy",
+        "s": 28.89,
+        "e": 29.07
+       },
+       {
+        "w": "business.",
+        "s": 29.47,
+        "e": 29.07
+       }
+      ]
      }
     ],
     "mt": false
@@ -9505,54 +10444,54 @@
    "es": {
     "lines": [
      {
-      "start": 0.0,
-      "end": 0.9,
-      "text": "Las aventuras que tendrás"
+      "start": 0.98,
+      "end": 1.88,
+      "text": "¿Por qué no lo haces?"
      },
      {
       "start": 1.6,
-      "end": 3.84,
-      "text": "Todas las vidas que querías"
+      "end": 5.04,
+      "text": "Este es el mejor producto que tenemos en la tienda."
      },
      {
-      "start": 5.36,
-      "end": 7.36,
-      "text": "Todo lo que has estado perdiendo"
+      "start": 6.4,
+      "end": 10.68,
+      "text": "Variable velocidad de giro, excelente rendimiento de caída en una sola mano"
      },
      {
-      "start": 7.52,
-      "end": 11.68,
-      "text": "Aquí está el mejor producto que tenemos en la tienda"
+      "start": 10.68,
+      "end": 11.36,
+      "text": "el dispositivo."
      },
      {
-      "start": 12.88,
-      "end": 16.16,
-      "text": "Variable velocidad de giro excelente rendimiento de caída en uno"
+      "start": 11.7,
+      "end": 12.32,
+      "text": "Es muy limpio."
      },
      {
-      "start": 16.88,
-      "end": 18.88,
-      "text": "Dispositivo práctico limpio"
+      "start": 16.41,
+      "end": 19.29,
+      "text": "Bueno, espero que esto sea bueno."
      },
      {
-      "start": 22.93,
-      "end": 24.77,
-      "text": "Bueno, este uh"
+      "start": 20.47,
+      "end": 24.37,
+      "text": "Me tomó años atar esa cuerda con"
      },
      {
-      "start": 24.77,
-      "end": 26.77,
-      "text": "Será mejor que esto sea bueno."
+      "start": 24.37,
+      "end": 25.83,
+      "text": "mis malditos cascos."
      },
      {
-      "start": 27.09,
-      "end": 29.57,
-      "text": "Me tomó años atar esa cuerda."
+      "start": 26.61,
+      "end": 27.47,
+      "text": "Ya no hay necesidad de cascos."
      },
      {
-      "start": 30.69,
-      "end": 31.17,
-      "text": "Con mis malditos cascos ."
+      "start": 28.19,
+      "end": 29.07,
+      "text": "No más asuntos de ovejas."
      }
     ],
     "mt": true
@@ -9560,54 +10499,54 @@
    "pl": {
     "lines": [
      {
-      "start": 0.0,
-      "end": 0.9,
-      "text": "Przygody, które będziesz miał"
+      "start": 0.98,
+      "end": 1.88,
+      "text": "- Nie, nie, nie, nie, nie, nie, nie."
      },
      {
       "start": 1.6,
-      "end": 3.84,
-      "text": "Wszystkie życie, które kiedykolwiek chciałeś"
+      "end": 5.04,
+      "text": "To najlepszy produkt, jaki mamy w magazynie."
      },
      {
-      "start": 5.36,
-      "end": 7.36,
-      "text": "Wszystko, czego brakowało."
+      "start": 6.4,
+      "end": 10.68,
+      "text": "Zmienna prędkość obracania, doskonała wydajność upadku w jednej ręce"
      },
      {
-      "start": 7.52,
-      "end": 11.68,
-      "text": "Oto najlepszy produkt, który mamy w magazynie."
+      "start": 10.68,
+      "end": 11.36,
+      "text": "urządzenie."
      },
      {
-      "start": 12.88,
-      "end": 16.16,
-      "text": "Zmienna prędkość obrotu doskonała wydajność upadku w jednym"
+      "start": 11.7,
+      "end": 12.32,
+      "text": "Nieźle czyste."
      },
      {
-      "start": 16.88,
-      "end": 18.88,
-      "text": "przenośne urządzenie szczesne czyste"
-     },
-     {
-      "start": 22.93,
-      "end": 24.77,
-      "text": "Cóż, to..."
-     },
-     {
-      "start": 24.77,
-      "end": 26.77,
+      "start": 16.41,
+      "end": 19.29,
       "text": "Mam nadzieję, że będzie dobrze."
      },
      {
-      "start": 27.09,
-      "end": 29.57,
-      "text": "To zajęło mi wiele lat, by przywiązać ten liny."
+      "start": 20.47,
+      "end": 24.37,
+      "text": "To zajęło mi wieki , by przywiązać ten liny z"
      },
      {
-      "start": 30.69,
-      "end": 31.17,
-      "text": "Z moimi pieprzonymi kopkami."
+      "start": 24.37,
+      "end": 25.83,
+      "text": "Moje pieprzone kopce."
+     },
+     {
+      "start": 26.61,
+      "end": 27.47,
+      "text": "Nie potrzebujemy już kopków."
+     },
+     {
+      "start": 28.19,
+      "end": 29.07,
+      "text": "Przestań z tym owieczkowym interesem."
      }
     ],
     "mt": true
@@ -9615,60 +10554,62 @@
    "uk": {
     "lines": [
      {
-      "start": 0.0,
-      "end": 0.9,
-      "text": "Пригоди, які ви будете мати"
+      "start": 0.98,
+      "end": 1.88,
+      "text": "Ось тут."
      },
      {
       "start": 1.6,
-      "end": 3.84,
-      "text": "Все життя, яке ти хотіла."
+      "end": 5.04,
+      "text": "Це найкращий продукт, який у нас є."
      },
      {
-      "start": 5.36,
-      "end": 7.36,
-      "text": "Все, що тебе не вистачає"
+      "start": 6.4,
+      "end": 10.68,
+      "text": "Перемірна швидкість обертання, відмінна ефективність падіння в одному зручному"
      },
      {
-      "start": 7.52,
-      "end": 11.68,
-      "text": "Ось це найкращий продукт, який ми маємо в магазині."
+      "start": 10.68,
+      "end": 11.36,
+      "text": "пристрій."
      },
      {
-      "start": 12.88,
-      "end": 16.16,
-      "text": "Перемірна швидкість обертання відмінна ефективність падіння в одній"
+      "start": 11.7,
+      "end": 12.32,
+      "text": "Чистий, чистий."
      },
      {
-      "start": 16.88,
-      "end": 18.88,
-      "text": "зручний пристрій кричачи чистий"
+      "start": 16.41,
+      "end": 19.29,
+      "text": "Ну, краще, щоб це було добре."
      },
      {
-      "start": 22.93,
-      "end": 24.77,
-      "text": "Ну, це..."
-     },
-     {
-      "start": 24.77,
-      "end": 26.77,
-      "text": "Буде краще, щоб це було добре."
-     },
-     {
-      "start": 27.09,
-      "end": 29.57,
+      "start": 20.47,
+      "end": 24.37,
       "text": "Мені знадобилося багато років, щоб прив'язати цю веревку."
      },
      {
-      "start": 30.69,
-      "end": 31.17,
-      "text": "З моїми проклятіми копами"
+      "start": 24.37,
+      "end": 25.83,
+      "text": "Мої чверті п'ятки."
+     },
+     {
+      "start": 26.61,
+      "end": 27.47,
+      "text": "Немає більше потреби в копах."
+     },
+     {
+      "start": 28.19,
+      "end": 29.07,
+      "text": "Більше не займайтесь овецькими справами."
      }
     ],
     "mt": true
    }
   },
-  "sourceHash": "6de2576a069b"
+  "sourceHash": "6de2576a069b",
+  "user": false,
+  "origLang": "en"
  },
  {
   "id": "cosmos-04",
@@ -9689,59 +10630,64 @@
   },
   "src": "library/clips/cosmos-04.mp4",
   "poster": "library/clips/cosmos-04.jpg",
-  "duration": 33.89,
+  "duration": 20.32,
   "credit": "Cosmos Laundromat © Blender Foundation | gooseberry.blender.org | CC BY-SA 4.0",
   "license": "CC BY-SA 4.0",
   "sourceUrl": "https://gooseberry.blender.org",
-  "from": 311.97,
+  "from": 313.09,
   "voiceRemoval": "Demucs",
   "langs": {
    "de": {
     "lines": [
      {
+      "start": 0.06,
+      "end": 1.02,
+      "text": "Die Zeit fliegt."
+     },
+     {
       "start": 1.6,
-      "end": 4.48,
-      "text": "Die Zeit fliegt, wartet, wartet, wartet, wartet, wartet, wartet."
+      "end": 3.32,
+      "text": "Warte, warte, warte, warte, warte, warte."
      },
      {
-      "start": 4.88,
-      "end": 9.68,
-      "text": "Wie funktioniert das Ding? Ich meine, wie soll ich es funktionieren lassen?"
+      "start": 3.76,
+      "end": 5.58,
+      "text": "Wie funktioniert das Ding?"
      },
      {
-      "start": 10.56,
-      "end": 14.0,
-      "text": "Ich habe ihn für dich eingeschaltet."
+      "start": 5.88,
+      "end": 7.62,
+      "text": "Ich meine, wie mache ich das?"
      },
      {
-      "start": 14.08,
-      "end": 16.08,
+      "start": 7.98,
+      "end": 8.88,
+      "text": "- Nein, das tun Sie nicht."
+     },
+     {
+      "start": 9.28,
+      "end": 10.76,
+      "text": "Ich habe ihn gerade eingeschaltet."
+     },
+     {
+      "start": 12.88,
+      "end": 13.94,
       "text": "Wann kann ich gehen?"
      },
      {
-      "start": 16.96,
-      "end": 23.6,
-      "text": "Keine Sorge, bleiben Sie hier und bewegen Sie sich nicht."
+      "start": 15.7,
+      "end": 17.94,
+      "text": "Wir holen Sie ab."
      },
      {
-      "start": 24.32,
-      "end": 26.32,
-      "text": "Warten Sie ."
+      "start": 18.32,
+      "end": 19.22,
+      "text": "- Keine Sorge."
      },
      {
-      "start": 26.4,
-      "end": 29.97,
-      "text": "Das ist es."
-     },
-     {
-      "start": 30.61,
-      "end": 32.29,
-      "text": "Hey , was ist los ?"
-     },
-     {
-      "start": 32.29,
-      "end": 33.89,
-      "text": "Warten Sie, Mr."
+      "start": 19.18,
+      "end": 20.1,
+      "text": "Bleiben Sie hier."
      }
     ],
     "mt": true
@@ -9749,49 +10695,319 @@
    "en": {
     "lines": [
      {
+      "start": 0.06,
+      "end": 1.02,
+      "text": "Time flies.",
+      "words": [
+       {
+        "w": "Time",
+        "s": 0.06,
+        "e": 0.54
+       },
+       {
+        "w": "flies.",
+        "s": 0.54,
+        "e": 1.02
+       }
+      ]
+     },
+     {
       "start": 1.6,
-      "end": 4.48,
-      "text": "Time flies wait wait wait wait wait wait wait"
+      "end": 3.32,
+      "text": "Wait, wait, wait, wait, wait, wait.",
+      "words": [
+       {
+        "w": "Wait,",
+        "s": 1.6,
+        "e": 1.72
+       },
+       {
+        "w": "wait,",
+        "s": 1.82,
+        "e": 1.96
+       },
+       {
+        "w": "wait,",
+        "s": 2.04,
+        "e": 2.28
+       },
+       {
+        "w": "wait,",
+        "s": 2.36,
+        "e": 2.66
+       },
+       {
+        "w": "wait,",
+        "s": 2.66,
+        "e": 2.94
+       },
+       {
+        "w": "wait.",
+        "s": 3.1,
+        "e": 3.32
+       }
+      ]
      },
      {
-      "start": 4.88,
-      "end": 9.68,
-      "text": "How does this thing work? I mean how do I make it work? No, you don't"
+      "start": 3.76,
+      "end": 5.58,
+      "text": "How does this thing work?",
+      "words": [
+       {
+        "w": "How",
+        "s": 3.76,
+        "e": 3.98
+       },
+       {
+        "w": "does",
+        "s": 3.98,
+        "e": 4.24
+       },
+       {
+        "w": "this",
+        "s": 4.24,
+        "e": 4.66
+       },
+       {
+        "w": "thing",
+        "s": 4.66,
+        "e": 5.22
+       },
+       {
+        "w": "work?",
+        "s": 5.22,
+        "e": 5.58
+       }
+      ]
      },
      {
-      "start": 10.56,
-      "end": 14.0,
-      "text": "I just turned it on for you"
+      "start": 5.88,
+      "end": 7.62,
+      "text": "I mean, how do I make it work?",
+      "words": [
+       {
+        "w": "I",
+        "s": 5.88,
+        "e": 5.96
+       },
+       {
+        "w": "mean,",
+        "s": 5.88,
+        "e": 6.0
+       },
+       {
+        "w": "how",
+        "s": 6.36,
+        "e": 6.52
+       },
+       {
+        "w": "do",
+        "s": 6.52,
+        "e": 6.72
+       },
+       {
+        "w": "I",
+        "s": 6.72,
+        "e": 6.86
+       },
+       {
+        "w": "make",
+        "s": 6.86,
+        "e": 7.14
+       },
+       {
+        "w": "it",
+        "s": 7.14,
+        "e": 7.28
+       },
+       {
+        "w": "work?",
+        "s": 7.28,
+        "e": 7.62
+       }
+      ]
      },
      {
-      "start": 14.08,
-      "end": 16.08,
-      "text": "When can I go?"
+      "start": 7.98,
+      "end": 8.88,
+      "text": "No, you don't.",
+      "words": [
+       {
+        "w": "No,",
+        "s": 7.98,
+        "e": 8.14
+       },
+       {
+        "w": "you",
+        "s": 8.2,
+        "e": 8.28
+       },
+       {
+        "w": "don't.",
+        "s": 8.28,
+        "e": 8.5
+       }
+      ]
      },
      {
-      "start": 16.96,
-      "end": 23.6,
-      "text": "Where can I go you will pick you up? Don't worry just stay here in this exact place don't move"
+      "start": 9.28,
+      "end": 10.76,
+      "text": "I just turned it on for you.",
+      "words": [
+       {
+        "w": "I",
+        "s": 9.28,
+        "e": 9.64
+       },
+       {
+        "w": "just",
+        "s": 9.64,
+        "e": 9.82
+       },
+       {
+        "w": "turned",
+        "s": 9.82,
+        "e": 10.04
+       },
+       {
+        "w": "it",
+        "s": 10.04,
+        "e": 10.16
+       },
+       {
+        "w": "on",
+        "s": 10.16,
+        "e": 10.32
+       },
+       {
+        "w": "for",
+        "s": 10.32,
+        "e": 10.56
+       },
+       {
+        "w": "you.",
+        "s": 10.56,
+        "e": 10.76
+       }
+      ]
      },
      {
-      "start": 24.32,
-      "end": 26.32,
-      "text": "Just wait"
+      "start": 12.88,
+      "end": 13.94,
+      "text": "When can I go?",
+      "words": [
+       {
+        "w": "When",
+        "s": 12.88,
+        "e": 13.28
+       },
+       {
+        "w": "can",
+        "s": 13.28,
+        "e": 13.52
+       },
+       {
+        "w": "I",
+        "s": 13.52,
+        "e": 13.7
+       },
+       {
+        "w": "go?",
+        "s": 13.7,
+        "e": 13.94
+       }
+      ]
      },
      {
-      "start": 26.4,
-      "end": 29.97,
-      "text": "That's it. Hey"
+      "start": 15.7,
+      "end": 17.94,
+      "text": "Where can I go? We will pick you up.",
+      "words": [
+       {
+        "w": "Where",
+        "s": 15.7,
+        "e": 16.18
+       },
+       {
+        "w": "can",
+        "s": 16.18,
+        "e": 16.64
+       },
+       {
+        "w": "I",
+        "s": 16.64,
+        "e": 16.86
+       },
+       {
+        "w": "go?",
+        "s": 16.86,
+        "e": 17.1
+       },
+       {
+        "w": "We",
+        "s": 17.12,
+        "e": 17.24
+       },
+       {
+        "w": "will",
+        "s": 17.24,
+        "e": 17.4
+       },
+       {
+        "w": "pick",
+        "s": 17.4,
+        "e": 17.56
+       },
+       {
+        "w": "you",
+        "s": 17.56,
+        "e": 17.76
+       },
+       {
+        "w": "up.",
+        "s": 17.76,
+        "e": 17.94
+       }
+      ]
      },
      {
-      "start": 30.61,
-      "end": 32.29,
-      "text": "Hey"
+      "start": 18.32,
+      "end": 19.22,
+      "text": "Don't worry.",
+      "words": [
+       {
+        "w": "Don't",
+        "s": 18.32,
+        "e": 18.46
+       },
+       {
+        "w": "worry.",
+        "s": 18.46,
+        "e": 18.72
+       }
+      ]
      },
      {
-      "start": 32.29,
-      "end": 33.89,
-      "text": "Wait mr"
+      "start": 19.18,
+      "end": 20.1,
+      "text": "Just stay here.",
+      "words": [
+       {
+        "w": "Just",
+        "s": 19.18,
+        "e": 19.36
+       },
+       {
+        "w": "stay",
+        "s": 19.36,
+        "e": 19.82
+       },
+       {
+        "w": "here.",
+        "s": 19.82,
+        "e": 20.1
+       }
+      ]
      }
     ],
     "mt": false
@@ -9799,49 +11015,54 @@
    "es": {
     "lines": [
      {
+      "start": 0.06,
+      "end": 1.02,
+      "text": "El tiempo vuela."
+     },
+     {
       "start": 1.6,
-      "end": 4.48,
-      "text": "Las moscas del tiempo esperan esperan esperan esperan esperan esperan esperan esperan"
+      "end": 3.32,
+      "text": "Espera, espera, espera, espera, espera, espera."
      },
      {
-      "start": 4.88,
-      "end": 9.68,
-      "text": "¿Cómo funciona esto? ¿Cómo hago que funcione?"
+      "start": 3.76,
+      "end": 5.58,
+      "text": "¿Cómo funciona esta cosa?"
      },
      {
-      "start": 10.56,
-      "end": 14.0,
+      "start": 5.88,
+      "end": 7.62,
+      "text": "Quiero decir, ¿cómo hago que funcione?"
+     },
+     {
+      "start": 7.98,
+      "end": 8.88,
+      "text": "No, no lo haces."
+     },
+     {
+      "start": 9.28,
+      "end": 10.76,
       "text": "Acabo de encenderlo para ti."
      },
      {
-      "start": 14.08,
-      "end": 16.08,
+      "start": 12.88,
+      "end": 13.94,
       "text": "¿Cuándo puedo irme?"
      },
      {
-      "start": 16.96,
-      "end": 23.6,
-      "text": "No te preocupes, sólo quédate aquí en este lugar exacto, no te muevas."
+      "start": 15.7,
+      "end": 17.94,
+      "text": "¿A dónde puedo ir?"
      },
      {
-      "start": 24.32,
-      "end": 26.32,
-      "text": "Sólo espera ."
+      "start": 18.32,
+      "end": 19.22,
+      "text": "No se preocupe."
      },
      {
-      "start": 26.4,
-      "end": 29.97,
-      "text": "Eso es todo."
-     },
-     {
-      "start": 30.61,
-      "end": 32.29,
-      "text": "¿Qué pasa ?"
-     },
-     {
-      "start": 32.29,
-      "end": 33.89,
-      "text": "Espera Sr."
+      "start": 19.18,
+      "end": 20.1,
+      "text": "Sólo quédate aquí."
      }
     ],
     "mt": true
@@ -9849,49 +11070,54 @@
    "pl": {
     "lines": [
      {
-      "start": 1.6,
-      "end": 4.48,
-      "text": "Czas leci czeka czeka czeka czeka czeka czeka czeka czeka czeka"
+      "start": 0.06,
+      "end": 1.02,
+      "text": "Czas lata."
      },
      {
-      "start": 4.88,
-      "end": 9.68,
+      "start": 1.6,
+      "end": 3.32,
+      "text": "Czekaj, czekaj, czekaj, czekaj, czekaj, czekaj."
+     },
+     {
+      "start": 3.76,
+      "end": 5.58,
       "text": "Jak to działa?"
      },
      {
-      "start": 10.56,
-      "end": 14.0,
+      "start": 5.88,
+      "end": 7.62,
+      "text": "Jak mam to sprawić?"
+     },
+     {
+      "start": 7.98,
+      "end": 8.88,
+      "text": "- Nie, nie chcesz."
+     },
+     {
+      "start": 9.28,
+      "end": 10.76,
       "text": "Włączyłem go dla ciebie."
      },
      {
-      "start": 14.08,
-      "end": 16.08,
+      "start": 12.88,
+      "end": 13.94,
       "text": "Kiedy mogę odejść?"
      },
      {
-      "start": 16.96,
-      "end": 23.6,
-      "text": "Nie martw się, zostań w tym miejscu i nie ruszaj się."
+      "start": 15.7,
+      "end": 17.94,
+      "text": "Gdzie mogę iść?"
      },
      {
-      "start": 24.32,
-      "end": 26.32,
-      "text": "Poczekaj."
+      "start": 18.32,
+      "end": 19.22,
+      "text": "- Nie martw się. - Nie martw się."
      },
      {
-      "start": 26.4,
-      "end": 29.97,
-      "text": "Wystarczy."
-     },
-     {
-      "start": 30.61,
-      "end": 32.29,
-      "text": "Cześć ."
-     },
-     {
-      "start": 32.29,
-      "end": 33.89,
-      "text": "Czekaj, panie."
+      "start": 19.18,
+      "end": 20.1,
+      "text": "Zostań tutaj."
      }
     ],
     "mt": true
@@ -9899,54 +11125,435 @@
    "uk": {
     "lines": [
      {
+      "start": 0.06,
+      "end": 1.02,
+      "text": "Час летіть."
+     },
+     {
       "start": 1.6,
-      "end": 4.48,
-      "text": "Час мухає чекати чекати чекати чекати чекати чекати чекати"
+      "end": 3.32,
+      "text": "Почакай, чекай, чекай, чекай, чекай, чекай."
      },
      {
-      "start": 4.88,
-      "end": 9.68,
-      "text": "Як це працює? Я маю на увазі, як я змушу це працювати?"
+      "start": 3.76,
+      "end": 5.58,
+      "text": "Як це працює?"
      },
      {
-      "start": 10.56,
-      "end": 14.0,
+      "start": 5.88,
+      "end": 7.62,
+      "text": "Я маю на увазі, як я змушу це працювати?"
+     },
+     {
+      "start": 7.98,
+      "end": 8.88,
+      "text": "Ні, ти не маєш."
+     },
+     {
+      "start": 9.28,
+      "end": 10.76,
       "text": "Я просто включив його для тебе."
      },
      {
-      "start": 14.08,
-      "end": 16.08,
+      "start": 12.88,
+      "end": 13.94,
       "text": "Коли я можу піти?"
      },
      {
-      "start": 16.96,
-      "end": 23.6,
-      "text": "Не хвилюйся, просто стоїть тут, не рухайся."
+      "start": 15.7,
+      "end": 17.94,
+      "text": "Куди я можу піти?"
      },
      {
-      "start": 24.32,
-      "end": 26.32,
-      "text": "Почакай."
+      "start": 18.32,
+      "end": 19.22,
+      "text": "Не хвилюйся."
      },
      {
-      "start": 26.4,
-      "end": 29.97,
-      "text": "Ось і все."
-     },
-     {
-      "start": 30.61,
-      "end": 32.29,
-      "text": "Привіт."
-     },
-     {
-      "start": 32.29,
-      "end": 33.89,
-      "text": "Почакай, містер"
+      "start": 19.18,
+      "end": 20.1,
+      "text": "Просто залишайся тут."
      }
     ],
     "mt": true
    }
   },
-  "sourceHash": "6de2576a069b"
+  "sourceHash": "6de2576a069b",
+  "user": false,
+  "origLang": "en"
+ },
+ {
+  "id": "cosmos-05",
+  "film": "Cosmos Laundromat",
+  "genre": "cartoon",
+  "year": 2015,
+  "title": {
+   "uk": "Cosmos Laundromat · сцена 5",
+   "en": "Cosmos Laundromat · scene 5",
+   "de": "Cosmos Laundromat · Szene 5",
+   "pl": "Cosmos Laundromat · scena 5",
+   "es": "Cosmos Laundromat · escena 5",
+   "fr": "Cosmos Laundromat · scène 5",
+   "it": "Cosmos Laundromat · scena 5",
+   "nl": "Cosmos Laundromat · scène 5",
+   "ru": "Cosmos Laundromat · сцена 5",
+   "pt": "Cosmos Laundromat · cena 5"
+  },
+  "src": "library/clips/cosmos-05.mp4",
+  "poster": "library/clips/cosmos-05.jpg",
+  "duration": 15.35,
+  "credit": "Cosmos Laundromat © Blender Foundation | gooseberry.blender.org | CC BY-SA 4.0",
+  "license": "CC BY-SA 4.0",
+  "sourceUrl": "https://gooseberry.blender.org",
+  "from": 336.37,
+  "voiceRemoval": "Demucs",
+  "langs": {
+   "de": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Warten Sie mal."
+     },
+     {
+      "start": 1.6,
+      "end": 2.56,
+      "text": "Ist das alles?"
+     },
+     {
+      "start": 4.71,
+      "end": 5.61,
+      "text": "Hey, was ist los?"
+     },
+     {
+      "start": 6.21,
+      "end": 7.11,
+      "text": "Hey, was ist los?"
+     },
+     {
+      "start": 7.69,
+      "end": 8.59,
+      "text": "Warten Sie mal!"
+     },
+     {
+      "start": 8.63,
+      "end": 9.53,
+      "text": "Was ist los?"
+     },
+     {
+      "start": 10.27,
+      "end": 11.47,
+      "text": "- Casper! - Was ist los?"
+     },
+     {
+      "start": 11.95,
+      "end": 12.85,
+      "text": "- Ja, aber..."
+     },
+     {
+      "start": 12.81,
+      "end": 13.75,
+      "text": "Ich muss, was auch immer!"
+     }
+    ],
+    "mt": true
+   },
+   "en": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Just wait.",
+      "words": [
+       {
+        "w": "Just",
+        "s": 0.0,
+        "e": 0.14
+       },
+       {
+        "w": "wait.",
+        "s": 0.14,
+        "e": 0.36
+       }
+      ]
+     },
+     {
+      "start": 1.6,
+      "end": 2.56,
+      "text": "That's it?",
+      "words": [
+       {
+        "w": "That's",
+        "s": 1.6,
+        "e": 2.42
+       },
+       {
+        "w": "it?",
+        "s": 2.42,
+        "e": 2.56
+       }
+      ]
+     },
+     {
+      "start": 4.71,
+      "end": 5.61,
+      "text": "Hey!",
+      "words": [
+       {
+        "w": "Hey!",
+        "s": 4.71,
+        "e": 5.01
+       }
+      ]
+     },
+     {
+      "start": 6.21,
+      "end": 7.11,
+      "text": "Hey!",
+      "words": [
+       {
+        "w": "Hey!",
+        "s": 6.21,
+        "e": 6.63
+       }
+      ]
+     },
+     {
+      "start": 7.69,
+      "end": 8.59,
+      "text": "Wait!",
+      "words": [
+       {
+        "w": "Wait!",
+        "s": 7.69,
+        "e": 8.27
+       }
+      ]
+     },
+     {
+      "start": 8.63,
+      "end": 9.53,
+      "text": "Mister!",
+      "words": [
+       {
+        "w": "Mister!",
+        "s": 8.63,
+        "e": 9.03
+       }
+      ]
+     },
+     {
+      "start": 10.27,
+      "end": 11.47,
+      "text": "Uh, Casper!",
+      "words": [
+       {
+        "w": "Uh,",
+        "s": 10.27,
+        "e": 10.63
+       },
+       {
+        "w": "Casper!",
+        "s": 10.85,
+        "e": 11.47
+       }
+      ]
+     },
+     {
+      "start": 11.95,
+      "end": 12.85,
+      "text": "Well,",
+      "words": [
+       {
+        "w": "Well,",
+        "s": 11.95,
+        "e": 12.03
+       }
+      ]
+     },
+     {
+      "start": 12.81,
+      "end": 13.75,
+      "text": "I have to, whatever!",
+      "words": [
+       {
+        "w": "I",
+        "s": 12.81,
+        "e": 13.01
+       },
+       {
+        "w": "have",
+        "s": 13.01,
+        "e": 13.17
+       },
+       {
+        "w": "to,",
+        "s": 13.17,
+        "e": 13.31
+       },
+       {
+        "w": "whatever!",
+        "s": 13.41,
+        "e": 13.75
+       }
+      ]
+     }
+    ],
+    "mt": false
+   },
+   "es": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Sólo espera."
+     },
+     {
+      "start": 1.6,
+      "end": 2.56,
+      "text": "¿Eso es todo?"
+     },
+     {
+      "start": 4.71,
+      "end": 5.61,
+      "text": "¿Qué pasa?"
+     },
+     {
+      "start": 6.21,
+      "end": 7.11,
+      "text": "¿Qué pasa?"
+     },
+     {
+      "start": 7.69,
+      "end": 8.59,
+      "text": "¿Qué pasa? ¡Espera!"
+     },
+     {
+      "start": 8.63,
+      "end": 9.53,
+      "text": "¡Señor!"
+     },
+     {
+      "start": 10.27,
+      "end": 11.47,
+      "text": "¡Casper!"
+     },
+     {
+      "start": 11.95,
+      "end": 12.85,
+      "text": "Bueno, ¿qué es eso?"
+     },
+     {
+      "start": 12.81,
+      "end": 13.75,
+      "text": "¡Tengo que hacerlo, sea lo que sea!"
+     }
+    ],
+    "mt": true
+   },
+   "pl": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Poczekajcie."
+     },
+     {
+      "start": 1.6,
+      "end": 2.56,
+      "text": "- To wszystko? - Tak."
+     },
+     {
+      "start": 4.71,
+      "end": 5.61,
+      "text": "Hej! Hej! Hej!"
+     },
+     {
+      "start": 6.21,
+      "end": 7.11,
+      "text": "Hej! Hej! Hej!"
+     },
+     {
+      "start": 7.69,
+      "end": 8.59,
+      "text": "Poczekajcie!"
+     },
+     {
+      "start": 8.63,
+      "end": 9.53,
+      "text": "Proszę pana!"
+     },
+     {
+      "start": 10.27,
+      "end": 11.47,
+      "text": "Casper!"
+     },
+     {
+      "start": 11.95,
+      "end": 12.85,
+      "text": "No cóż."
+     },
+     {
+      "start": 12.81,
+      "end": 13.75,
+      "text": "Muszę, cokolwiek!"
+     }
+    ],
+    "mt": true
+   },
+   "uk": {
+    "lines": [
+     {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Почакай."
+     },
+     {
+      "start": 1.6,
+      "end": 2.56,
+      "text": "Це все?"
+     },
+     {
+      "start": 4.71,
+      "end": 5.61,
+      "text": "Гей! Гей!"
+     },
+     {
+      "start": 6.21,
+      "end": 7.11,
+      "text": "Гей! Гей!"
+     },
+     {
+      "start": 7.69,
+      "end": 8.59,
+      "text": "Почакай! Почакай!"
+     },
+     {
+      "start": 8.63,
+      "end": 9.53,
+      "text": "Господарю!"
+     },
+     {
+      "start": 10.27,
+      "end": 11.47,
+      "text": "Каспер!"
+     },
+     {
+      "start": 11.95,
+      "end": 12.85,
+      "text": "Що ж,"
+     },
+     {
+      "start": 12.81,
+      "end": 13.75,
+      "text": "Я повинен, будь-що!"
+     }
+    ],
+    "mt": true
+   }
+  },
+  "sourceHash": "6de2576a069b",
+  "user": false,
+  "origLang": "en"
  }
 ]

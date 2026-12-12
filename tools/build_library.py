@@ -17,7 +17,7 @@ import argparse, hashlib, html, json, math, os, re, shutil, subprocess, sys, tim
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = ROOT / 'site'
+SITE = Path(os.environ.get('DUB_SITE', ROOT / 'site'))       # куди писати library/ (у приватному репозиторії — його корінь)
 OUT = SITE / 'library' / 'clips'
 MANIFEST = SITE / 'library' / 'manifest.json'
 WORK = Path(os.environ.get('DUB_WORK', ROOT / '.work'))
@@ -28,7 +28,9 @@ NLLB = {'uk': 'ukr_Cyrl', 'en': 'eng_Latn', 'de': 'deu_Latn', 'pl': 'pol_Latn', 
         'nl': 'nld_Latn', 'pt': 'por_Latn', 'cs': 'ces_Latn', 'ja': 'jpn_Jpan', 'zh': 'zho_Hans', 'ko': 'kor_Hang', 'tr': 'tur_Latn', 'sv': 'swe_Latn',
         'ro': 'ron_Latn', 'hu': 'hun_Latn', 'el': 'ell_Grek', 'he': 'heb_Hebr', 'da': 'dan_Latn', 'fi': 'fin_Latn', 'no': 'nob_Latn', 'be': 'bel_Cyrl',
         'lt': 'lit_Latn', 'lv': 'lvs_Latn', 'ka': 'kat_Geor', 'ar': 'arb_Arab', 'bg': 'bul_Cyrl', 'sk': 'slk_Latn', 'hr': 'hrv_Latn', 'sr': 'srp_Cyrl'}
-UPLOADS = ROOT / 'uploads'
+UPLOADS = Path(os.environ.get('DUB_UPLOADS', ROOT / 'uploads'))
+ORIGINALS = Path(os.environ['DUB_ORIGINALS']) if os.environ.get('DUB_ORIGINALS') else None  # зберігати оригінали для повторної обробки
+CHAR = {'uk': 'Персонаж', 'en': 'Character', 'de': 'Figur', 'pl': 'Postać', 'es': 'Personaje', 'fr': 'Personnage', 'it': 'Personaggio', 'ru': 'Персонаж'}
 VIDEO_EXT = ('.mp4', '.mov', '.mkv', '.webm', '.avi', '.m4v')
 SCENE = {'uk': 'сцена', 'en': 'scene', 'de': 'Szene', 'pl': 'scena', 'es': 'escena', 'fr': 'scène', 'it': 'scena', 'nl': 'scène', 'ru': 'сцена', 'pt': 'cena'}
 
@@ -263,7 +265,7 @@ def speech_series(lines, total, hop=0.1):
 
 # ---------- Whisper ----------
 _whisper = {}
-def words_to_lines(words, max_words=9, max_len=4.5, gap=0.55):
+def words_to_lines(words, max_words=9, max_len=4.5, gap=0.45):
     """Слова з таймінгом -> короткі репліки. Розрив на паузі, кінці речення або задовгому рядку."""
     lines, cur = [], []
     def flush():
@@ -362,16 +364,97 @@ def translate(texts, src, tgt):
 
 
 # ---------- Звук без голосів ----------
-def demucs_no_vocals(wav_in, wdir):
+def demucs_split(wav_in, wdir):
+    """Повертає (музика+звуки без голосів, лише голоси)."""
     outdir = wdir / 'demucs'
-    run([sys.executable, '-m', 'demucs', '--two-stems', 'vocals', '-n', os.environ.get('DEMUCS_MODEL', 'htdemucs'), '-o', outdir, wav_in])
-    found = list(outdir.rglob('no_vocals.wav'))
-    if not found:
+    run([sys.executable, '-m', 'demucs', '--two-stems', 'vocals', '-n', os.environ.get('DEMUCS_MODEL', 'htdemucs_ft'), '-o', outdir, wav_in])
+    nv, vo = list(outdir.rglob('no_vocals.wav')), list(outdir.rglob('vocals.wav'))
+    if not nv:
         raise RuntimeError('Demucs не створив no_vocals.wav')
-    dst = wdir / (Path(wav_in).stem + '_nv.wav')
-    shutil.move(str(found[0]), dst)
+    stem = Path(wav_in).stem
+    d1, d2 = wdir / (stem + '_nv.wav'), wdir / (stem + '_vo.wav')
+    shutil.move(str(nv[0]), d1)
+    if vo:
+        shutil.move(str(vo[0]), d2)
     shutil.rmtree(outdir, ignore_errors=True)
-    return dst
+    return d1, (d2 if vo else None)
+
+
+def demucs_no_vocals(wav_in, wdir):
+    return demucs_split(wav_in, wdir)[0]
+
+
+# ---------- Хто говорить (розподіл реплік між персонажами) ----------
+_enc = None
+def diarize(lines, audio16, offset=0.0, threshold=None):
+    """Голосовий відбиток кожної репліки -> групуємо схожі голоси. Повертає номер персонажа для кожної репліки."""
+    import numpy as np
+    global _enc
+    if not lines:
+        return []
+    threshold = threshold or float(os.environ.get('DIAR_THRESHOLD', '0.74'))
+    try:
+        from resemblyzer import VoiceEncoder
+        if _enc is None:
+            _enc = VoiceEncoder('cpu', verbose=False)
+        x = load_mono(audio16)
+    except Exception as e:
+        log('  розпізнавання голосів недоступне:', e)
+        return [0] * len(lines)
+    embs, idx = [], []
+    for i, l in enumerate(lines):
+        a, b = l['start'] + offset, l['end'] + offset
+        if b - a < 1.0:
+            c = (a + b) / 2; a, b = max(0.0, c - 0.5), c + 0.5
+        seg = x[int(a * 16000):int(b * 16000)]
+        if len(seg) < 6000 or np.abs(seg).max() < 1e-3:
+            continue
+        e = _enc.embed_utterance(seg.astype(np.float32))
+        embs.append(e / (np.linalg.norm(e) + 1e-9)); idx.append(i)
+    if not embs:
+        return [0] * len(lines)
+    E = np.array(embs)
+    S = E @ E.T
+    clusters = [[k] for k in range(len(E))]
+    max_spk = int(os.environ.get('DIAR_MAX', '6'))
+    while len(clusters) > 1:
+        best, pair = -1.0, None
+        for i in range(len(clusters)):
+            for j in range(i + 1, len(clusters)):
+                v = float(S[np.ix_(clusters[i], clusters[j])].mean())
+                if v > best:
+                    best, pair = v, (i, j)
+        if best < threshold and len(clusters) <= max_spk:
+            break
+        i, j = pair
+        clusters[i] += clusters[j]; del clusters[j]
+    lab = {}
+    for c, members in enumerate(clusters):
+        for m in members:
+            lab[idx[m]] = c
+    out, last = [], None
+    for i in range(len(lines)):          # репліки без відбитка — тому ж, хто говорив перед ними
+        last = lab.get(i, last if last is not None else 0)
+        out.append(last)
+    order = {}
+    for v in out:                         # нумерація за першою появою: Персонаж 1, 2, …
+        order.setdefault(v, len(order))
+    res = [order[v] for v in out]
+    log(f'  персонажів: {len(order)} ({" ".join(str(r + 1) for r in res)})')
+    return res
+
+
+def spread_speakers(target, base):
+    """Субтитри іншою мовою: персонаж за найбільшим перетином у часі з репліками оригіналу."""
+    for l in target:
+        best, spk = 0.0, 0
+        for b in base:
+            ov = min(l['end'], b['end']) - max(l['start'], b['start'])
+            if ov > best:
+                best, spk = ov, b.get('speaker', 0)
+        if best <= 0 and base:
+            spk = min(base, key=lambda b: abs(b['start'] - l['start'])).get('speaker', 0)
+        l['speaker'] = spk
 
 
 # ---------- Основне ----------
@@ -431,10 +514,10 @@ def build_source(src, args):
         if peak < 6:
             log('  збіг слабкий — вважаю зсув нульовим'); me_lag = 0.0
 
-    return make_clips(sid, src, video, subs, heard, lang0, windows, me_wav, me_lag, wdir, args)
+    return make_clips(sid, src, video, subs, heard, lang0, windows, me_wav, me_lag, wdir, args, voice16=mix16)
 
 
-def make_clips(sid, src, video, subs, heard, lang0, windows, me_wav, me_lag, wdir, args):
+def make_clips(sid, src, video, subs, heard, lang0, windows, me_wav, me_lag, wdir, args, voice16=None):
     entries = []
     for n, (a, b) in enumerate(windows, 1):
         cid = f'{sid}-{n:02d}'
@@ -448,6 +531,17 @@ def make_clips(sid, src, video, subs, heard, lang0, windows, me_wav, me_lag, wdi
                 langs[code] = {'lines': sel, 'mt': False}
         if lang0 not in langs:
             continue
+        # хто говорить кожну репліку
+        base = langs[lang0]['lines']
+        if voice16 and not args.no_diarize:
+            for l, spk in zip(base, diarize(base, voice16, offset=a)):
+                l['speaker'] = spk
+        else:
+            for l in base:
+                l['speaker'] = 0
+        for code, v in langs.items():
+            if code != lang0:
+                spread_speakers(v['lines'], base)
         if not args.no_translate and lang0 in NLLB:
             base = langs[lang0]['lines']
             for tgt in REQUIRED_LANGS:
@@ -455,7 +549,7 @@ def make_clips(sid, src, video, subs, heard, lang0, windows, me_wav, me_lag, wdi
                     continue
                 try:
                     tr = translate([l['text'] for l in base], lang0, tgt)
-                    langs[tgt] = {'lines': [{'start': l['start'], 'end': l['end'], 'text': t} for l, t in zip(base, tr)], 'mt': True}
+                    langs[tgt] = {'lines': [{'start': l['start'], 'end': l['end'], 'text': t, 'speaker': l['speaker']} for l, t in zip(base, tr)], 'mt': True}
                 except Exception as e:
                     log('  переклад', tgt, 'не вдався:', e)
         # аудіо
@@ -484,7 +578,8 @@ def make_clips(sid, src, video, subs, heard, lang0, windows, me_wav, me_lag, wdi
             'src': f'library/clips/{cid}.mp4', 'poster': f'library/clips/{cid}.jpg', 'duration': round(ffprobe_duration(mp4) or dur, 2),
             'credit': src.get('credit', ''), 'license': src.get('license'), 'sourceUrl': src.get('page'),
             'from': round(a, 2), 'voiceRemoval': 'official M&E track' if me_wav else 'Demucs',
-            'langs': dict(sorted(langs.items())), 'sourceHash': src_hash(src), 'user': bool(src.get('user')), 'origLang': lang0
+            'langs': dict(sorted(langs.items())), 'sourceHash': src_hash(src), 'user': bool(src.get('user')), 'origLang': lang0,
+            'speakers': len({l.get('speaker', 0) for l in base}), 'pipeline': 3
         })
         log(f'  ✓ {cid}: {dur} с, мови: {", ".join(sorted(langs))}')
     return entries
@@ -511,8 +606,12 @@ def build_upload(path, args):
     duration = ffprobe_duration(video)
     if duration > 20 * 60:
         raise RuntimeError('Фрагмент задовгий: максимум 20 хвилин')
-    mix16 = wdir / 'mix16.wav'
-    run(['ffmpeg', '-y', '-v', 'error', '-i', video, '-vn', '-ac', '1', '-ar', '16000', mix16])
+    # спершу ділимо звук: голоси окремо, музика й звуки окремо
+    full = wdir / 'full.wav'
+    run(['ffmpeg', '-y', '-v', 'error', '-i', video, '-vn', '-ac', '2', '-ar', '44100', full])
+    no_vocals, vocals = demucs_split(full, wdir)
+    mix16 = wdir / 'voice16.wav'   # для розпізнавання мови й голосів — тільки голоси, без музики
+    run(['ffmpeg', '-y', '-v', 'error', '-i', vocals or full, '-ac', '1', '-ar', '16000', mix16])
 
     subs, lang0, heard = {}, meta.get('lang'), None
     for srt in sorted(path.parent.glob(path.stem + '*.srt')):
@@ -539,7 +638,9 @@ def build_upload(path, args):
     src = {'id': sid, 'film': title, 'genre': meta.get('genre', 'film'), 'user': True, 'min_lines': 1,
            'credit': meta.get('credit') or f'Свій фрагмент: {title}',
            'titles': {k: title if len(windows) == 1 else f'{title} · {v} {{n}}' for k, v in SCENE.items()}}
-    entries = make_clips(sid, src, video, subs, heard if heard is not subs.get(lang0) else None, lang0, windows, None, 0.0, wdir, args)
+    entries = make_clips(sid, src, video, subs, None, lang0, windows, no_vocals, 0.0, wdir, args, voice16=mix16)
+    for e in entries:
+        e['voiceRemoval'] = 'Demucs'
     for e in entries:  # підставляємо номер сцени в назву
         n = int(e['id'].rsplit('-', 1)[1])
         e['title'] = {k: v.replace('{n}', str(n)) for k, v in e['title'].items()}
@@ -548,15 +649,22 @@ def build_upload(path, args):
 
 
 def process_uploads(args, manifest):
-    if not UPLOADS.exists():
+    if not UPLOADS.exists() and not (args.reprocess and ORIGINALS):
         return manifest
+    UPLOADS.mkdir(parents=True, exist_ok=True)
     files = [p for p in sorted(UPLOADS.iterdir()) if p.suffix.lower() in VIDEO_EXT]
+    if args.reprocess and ORIGINALS and ORIGINALS.exists():   # повторна обробка вже збережених оригіналів новою моделлю
+        files += [p for p in sorted(ORIGINALS.iterdir()) if p.suffix.lower() in VIDEO_EXT]
     for p in files:
         try:
             entries = build_upload(p, args)
             manifest = [e for e in manifest if not e['id'].startswith(entries[0]['id'].rsplit('-', 1)[0] + '-')] + entries if entries else manifest
             for extra in [p, p.with_suffix('.json'), *p.parent.glob(p.stem + '*.srt'), p.with_suffix('.error.txt')]:
-                extra.unlink(missing_ok=True)
+                if ORIGINALS and extra.exists() and extra.suffix != '.txt' and extra.parent != ORIGINALS:
+                    ORIGINALS.mkdir(parents=True, exist_ok=True)
+                    shutil.move(str(extra), ORIGINALS / extra.name)
+                elif extra.parent != ORIGINALS:
+                    extra.unlink(missing_ok=True)
             log(f'  ✓ {p.name}: {len(entries)} сцен додано, файл прибрано з uploads/')
         except Exception as e:
             log(f'!!! {p.name}: {e}')
@@ -573,6 +681,8 @@ def main():
     ap.add_argument('--no-whisper', action='store_true')
     ap.add_argument('--sources', default=str(SOURCES))
     ap.add_argument('--skip-films', action='store_true')
+    ap.add_argument('--no-diarize', action='store_true')
+    ap.add_argument('--reprocess', action='store_true', help='заново обробити збережені оригінали своїх фрагментів')
     args = ap.parse_args()
 
     OUT.mkdir(parents=True, exist_ok=True)

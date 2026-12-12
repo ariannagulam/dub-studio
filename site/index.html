@@ -230,18 +230,23 @@
 </main>
 
 <dialog id="upDlg" class="cut">
-  <h2>Свій фрагмент</h2>
-  <p class="muted">Завантаж відео зі сценою, а решту зробить автоматика: прибере голоси, залишить музику й звуки, розпізнає репліки й зробить караоке-субтитри п’ятьма мовами.</p>
+  <h2>Свої сцени · приватно</h2>
+  <p class="muted">Твої фрагменти зберігаються в приватному репозиторії <code>dub-studio-private</code>. На сайті їх не бачить ніхто, крім тебе. Гравці у твоїй кімнаті отримують сцену напряму від тебе лише на час гри.</p>
+  <div class="priv-key" id="privKeyBox">
+    <label for="privToken">Ключ доступу до приватної бібліотеки</label>
+    <div class="join-row"><input id="privToken" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…"><button class="btn" id="privSave">Зберегти</button></div>
+    <p class="muted small">Ключ зберігається лише в цьому браузері. Як створити: <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → Fine-grained token</a> → Repository access: тільки <b>dub-studio-private</b> → Permissions → Contents: <b>Read-only</b>.</p>
+  </div>
+  <div class="priv-ok" id="privOk"></div>
   <ol class="up-steps">
-    <li><b>Натисни «Завантажити відео»</b> — відкриється папка <code>uploads</code> на GitHub (потрібен вхід у GitHub-акаунт із доступом до репозиторію).</li>
+    <li><b>Натисни «Завантажити відео»</b> — відкриється приватна папка <code>uploads</code> на GitHub.</li>
     <li><b>Перетягни файл</b> (MP4, MOV, MKV, WebM, до 20 хв) і натисни <b>Commit changes</b>.</li>
-    <li><b>Зачекай 5–15 хвилин.</b> Сцена з’явиться тут, у розділі «Свої». Довге відео поділиться на кілька сцен.</li>
+    <li><b>Зачекай 5–15 хвилин.</b> Голоси приберуться, репліки розпізнаються й розподіляться між персонажами, сцена з’явиться в розділі «Свої».</li>
   </ol>
-  <p class="muted small">Свої субтитри можна покласти поруч як <code>назва.uk.srt</code>. Завантажуй лише відео, які маєш право поширювати: сайт публічний.</p>
   <div class="up-queue" id="upQueue"></div>
   <div class="dlg-actions">
     <button class="btn ghost" id="upClose">Закрити</button>
-    <button class="btn" id="upRefresh">Оновити бібліотеку</button>
+    <button class="btn" id="upRefresh">Оновити</button>
     <a class="btn primary" id="upGo" target="_blank" rel="noopener">Завантажити відео</a>
   </div>
 </dialog>

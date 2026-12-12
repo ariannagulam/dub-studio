@@ -8,3 +8,4 @@ torchaudio==2.4.1
 demucs==4.0.1
 transformers==4.46.3
 sentencepiece==0.2.0
+resemblyzer==0.1.4

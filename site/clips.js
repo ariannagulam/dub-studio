@@ -2,6 +2,7 @@
 // Кожна сцена має субтитри п'ятьма мовами. Свої відеокліпи додаються через «+ Свій кліп».
 (function () {
   const { draw: D } = window.DubEngine;
+  const CHAR = { uk: 'Персонаж', en: 'Character', de: 'Figur', pl: 'Postać', es: 'Personaje', fr: 'Personnage', it: 'Personaggio', ru: 'Персонаж', nl: 'Personage', pt: 'Personagem', cs: 'Postava' };
   const LANGS = (window.DUB_LANGS = { uk: 'Українська', en: 'English', de: 'Deutsch', pl: 'Polski', es: 'Español' });
 
   // допоміжне: малюємо в координатах 1280×720
@@ -309,7 +310,7 @@
         return {
           id: def.id, type: 'video', src: def.src, poster: def.poster, genre: def.genre, duration: def.duration,
           title: (def.title && (def.title[L] || def.title.en)) || def.film, film: def.film, credit: def.credit, mt: !!(def.langs[L] || {}).mt, langs, lang: L,
-          lines: lines.map((l, i) => ({ idx: i, roleKey: 'v', role: l.role || def.roleLabel?.[L] || '', start: l.start, end: l.end, text: l.text, words: l.words }))
+          lines: lines.map((l, i) => ({ idx: i, roleKey: 's' + (l.speaker || 0), role: l.role || `${CHAR[L] || CHAR.en} ${(l.speaker || 0) + 1}`, start: l.start, end: l.end, text: l.text, words: l.words }))
         };
       }
       const L = def.title[lang] ? lang : 'en';

@@ -21,6 +21,19 @@
   if (qp) { const [host, port] = qp.split(':'); Object.assign(PEER_OPTS, { host, port: +port || 9000, path: '/', secure: location.protocol === 'https:' && host !== 'localhost' }); }
 
   const Net = (window.DubNet = { connected: false, onMessage: () => {}, onStatus: () => {} });
+
+  // Кастинг: кожен персонаж -> свій гравець. Якщо гравців більше, ніж персонажів,
+  // репліки персонажа чергуються між «його» гравцями; якщо менше — гравець бере кількох персонажів.
+  Net.cast = function (roles, players) {
+    const chars = [...new Set(roles)], C = chars.length || 1, n = players.length;
+    const groups = chars.map((_, c) => players.filter((_, p) => p % C === c));
+    const used = chars.map(() => 0);
+    return roles.map(r => {
+      const c = Math.max(0, chars.indexOf(r));
+      if (n <= C) return players[c % n];
+      const g = groups[c]; return g[used[c]++ % g.length];
+    });
+  };
   let me = null;            // мій вузол
   let myName = 'Гравець', myColor = COLORS[0];
   let hostRoom = null;      // кімната, якщо я ведучий
@@ -98,7 +111,11 @@
           if (!isHost || !this.clipId) return;
           while (this.spectators.length && this.players.length < this.max) this.players.push(this.spectators.shift());
           this.phase = 'studio'; this.turn = 0; this.takes = {}; this.skipped = []; this.round++;
-          { const n = Math.max(1, Math.min(80, m.lineCount | 0)), order = [...this.players]; this.assign = Array.from({ length: n }, (_, i) => order[i % order.length]); }
+          {
+            const n = Math.max(1, Math.min(80, m.lineCount | 0)), order = [...this.players];
+            const roles = Array.isArray(m.roles) && m.roles.length === n ? m.roles.map(r => clean(r, 12)) : Array.from({ length: n }, (_, i) => 'l' + i);
+            this.assign = Net.cast(roles, order);
+          }
           this.push(); break;
         case 'take':
           if (this.phase !== 'studio' || m.line !== this.turn || this.assign[this.turn] !== id) return;
@@ -110,6 +127,7 @@
           if (this.phase !== 'studio' || !(isHost || this.assign[this.turn] === id)) return;
           this.skipped.push(this.turn); this.advance(); this.push(); break;
         case 'status': this.broadcast({ type: 'status', by: id, state: clean(m.state, 20) }, id); break;
+        case 'needClip': if (id !== this.host) deliver({ type: 'needClip', from: id, clipId: clean(m.clipId, 60) }); break;
         case 'toLobby':
           if (!isHost) return;
           this.phase = 'lobby'; this.takes = {}; this.assign = []; this.turn = 0;
@@ -253,5 +271,7 @@
         return true;
     }
   };
+  // ведучий надсилає гравцю дані напряму (приватна сцена)
+  Net.sendTo = function (id, msg) { const c = hostRoom && hostRoom.clients.get(id); if (c) { c.send(msg); return true; } return false; };
   window.addEventListener('beforeunload', () => { if (hostRoom) hostRoom.close(); });
 })();

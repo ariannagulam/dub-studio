@@ -1,6 +1,6 @@
 name: Build film library
 
-# Також обробляє свої фрагменти з папки uploads/.
+# Свої фрагменти обробляються в приватному репозиторії dub-studio-private (той самий скрипт).
 
 # Вирізає сцени з фільмів, прибирає голоси й готує субтитри.
 # Запускається сам після змін у library-sources.json або вручну: Actions → Build film library → Run workflow.
@@ -17,7 +17,7 @@ on:
         default: ""
   push:
     branches: [main]
-    paths: [library-sources.json, tools/build_library.py, tools/requirements.txt, 'uploads/**']
+    paths: [library-sources.json, tools/build_library.py, tools/requirements.txt]
 
 permissions:
   contents: write
@@ -60,7 +60,7 @@ jobs:
         run: |
           git config user.name "dub-studio-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A site/library uploads
+          git add -A site/library
           if git diff --cached --quiet; then echo "Без змін"; exit 0; fi
           git commit -m "Бібліотека: оновлено сцени з фільмів"
           git pull --rebase origin main

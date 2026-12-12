@@ -246,3 +246,10 @@ code { font: 600 13px ui-monospace, Menlo, Consolas, monospace; background: #0d0
 .up-queue div.err { border-color: var(--red); color: #ffb3ad; }
 .clip .gen.user { background: var(--lime); color: #111; }
 a.btn { text-decoration: none; }
+
+.priv-key, .priv-ok { margin: 8px 0 14px; }
+.priv-ok { font-size: 14px; font-weight: 700; color: var(--lime); }
+.priv-ok button { margin-left: 10px; background: none; border: 0; color: var(--mute); text-decoration: underline; cursor: pointer; font: inherit; }
+dialog a { color: var(--ink); }
+.cast { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+.cast span { font-size: 12px; font-weight: 800; padding: 4px 8px; border: 1px solid var(--line); border-left: 3px solid var(--c); }

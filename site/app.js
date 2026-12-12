@@ -11,6 +11,7 @@
   const S = {
     me: { id: null, name: store.get('name', ''), color: store.get('color', COLORS[0]) },
     ws: null, connected: false, publicRooms: [], userClips: [], clipsVersion: -1,
+    privClips: [], received: [], privErr: '',
     mode: null, room: null, takes: {}, round: -1, rec: null, screen: null, prevScreen: 'home',
     lib: { lang: store.get('lang', 'uk'), genre: 'all', q: '' }, pendingJoin: new URLSearchParams(location.search).get('room')
   };
@@ -49,7 +50,7 @@
   }));
 
   // ---------- Бібліотека даних ----------
-  const allDefs = () => [...S.userClips, ...Clips.builtin.map(d => ({ ...d, type: 'canvas', mini: true }))];
+  const allDefs = () => [...S.privClips, ...S.received, ...S.userClips, ...Clips.builtin.map(d => ({ ...d, type: 'canvas', mini: true }))];
   const getDef = id => allDefs().find(d => d.id === id) || null;
   const resolve = (id, lang) => { const d = getDef(id); return d ? Clips.resolve(d, lang) : null; };
   const defTitle = (d, lang) => d.type === 'video' ? Clips.resolve(d, lang).title : (d.title[lang] || d.title.en);
@@ -106,6 +107,9 @@
       case 'lobby': S.publicRooms = m.rooms || []; if (S.screen === 'home') renderHome(); break;
       case 'room': S.mode = 'net'; onRoom(m.room); break;
       case 'take': onTake(m); break;
+      case 'needClip': sendClipTo(m.from, m.clipId); break;
+      case 'clipMeta': onClipMeta(m); break;
+      case 'clipPart': onClipPart(m); break;
       case 'left': if (S.mode === 'net') { S.room = null; S.mode = null; S.takes = {}; S.rec = null; document.body.classList.remove('is-host'); show('home'); renderHome(); } break;
       case 'error': toast(m.text); break;
       case 'status': if (S.screen === 'studio' && m.state === 'recording' && !(studioPlayer && studioPlayer.playing)) flashStage(`${nameOf(m.by)} записує репліку…`, 4000); break;
@@ -121,7 +125,7 @@
   let clipMemo = { k: null, v: null };
   const curClip = () => {
     if (!S.room || !S.room.clipId) return null;
-    const k = S.room.clipId + '|' + S.room.lang + '|' + S.userClips.length;
+    const k = S.room.clipId + '|' + S.room.lang + '|' + S.userClips.length + '|' + S.privClips.length + '|' + S.received.length;
     if (clipMemo.k !== k) clipMemo = { k, v: resolve(S.room.clipId, S.room.lang) };
     return clipMemo.v;
   };
@@ -131,7 +135,7 @@
     if (S.mode === 'net') return send({ type, ...data });
     const r = { ...S.room, takes: { ...S.room.takes } };
     if (type === 'settings') Object.assign(r, data);
-    if (type === 'start') { r.phase = 'studio'; r.turn = 0; r.takes = {}; r.skipped = []; r.round++; r.assign = Array.from({ length: data.lineCount }, (_, i) => r.players[i % r.players.length].id); }
+    if (type === 'start') { r.phase = 'studio'; r.turn = 0; r.takes = {}; r.skipped = []; r.round++; r.assign = DubNet.cast(data.roles || Array.from({ length: data.lineCount }, (_, i) => 'l' + i), r.players.map(p => p.id)); }
     if (type === 'take') { r.takes[data.line] = data.by; r.turn++; if (r.turn >= r.assign.length) r.phase = 'final'; }
     if (type === 'skip') { r.skipped = [...r.skipped, r.turn]; r.turn++; if (r.turn >= r.assign.length) r.phase = 'final'; }
     if (type === 'toLobby') { r.phase = 'lobby'; r.takes = {}; r.assign = []; r.turn = 0; }
@@ -140,6 +144,7 @@
 
   function onRoom(room) {
     const prev = S.room; S.room = room;
+    needClip(room);
     if (S.mode === 'net') { const meP = room.players.concat(room.spectators || []).find(p => p.id === S.me.id); if (meP && meP.color !== S.me.color) { S.me.color = meP.color; setMe(); } }
     if (room.round !== S.round) { S.round = room.round; if (room.phase !== 'final') S.takes = {}; }
     document.body.classList.toggle('is-host', isHost());
@@ -269,22 +274,33 @@
     $('waitHost').textContent = host ? (d ? `Репліки роздадуться по черзі між ${r.players.length} гравц${r.players.length === 1 ? 'ем' : 'ями'}.` : 'Обери сцену в бібліотеці.') : 'Чекаємо, поки ведучий обере сцену й почне.';
     // обрана сцена
     const clip = curClip();
-    if (!clip) { $('picked').innerHTML = '<div class="picked-empty">Сцену ще не обрано</div>'; roomPreviewClip = null; return; }
+    if (!clip) { $('picked').innerHTML = `<div class="picked-empty">${r.clipId ? 'Отримую сцену від ведучого…' : 'Сцену ще не обрано'}</div>`; roomPreviewClip = null; return; }
     const key = clip.id + clip.title;
     if (roomPreviewClip !== key) {
       roomPreviewClip = key;
       const roles = [...new Set(clip.lines.map(l => l.role))];
       $('picked').innerHTML = `<div><canvas id="roomCanvas" width="640" height="360"></canvas><button class="btn small" id="roomPrev" style="margin-top:10px">▶ Попередній перегляд</button></div>
         <div><h3>${esc(clip.title)}</h3><div class="muted">${fmt(clip.duration)} · ${clip.lines.length} реплік · ${clip.type === 'canvas' ? 'мінісцена DUB' : clip.genre === 'film' ? 'фільм' : 'мультфільм'}${clip.mt ? ' · субтитри: машинний переклад' : ''}</div>${clip.credit ? `<div class="muted cr">${esc(clip.credit)}</div>` : ''}
-        ${roles.filter(Boolean).length ? `<div class="roles">${roles.filter(Boolean).map(x => `<span>${esc(x)}</span>`).join('')}</div>` : ''}
+        <span class="lbl">Хто кого озвучує</span><div class="cast" id="castBox"></div>
         <ul class="lines-preview">${clip.lines.slice(0, 6).map(l => `<li>${l.role ? `<b>${esc(l.role)}:</b> ` : ''}${esc(l.text)}</li>`).join('')}</ul></div>`;
       roomPlayer = new E.Player($('roomCanvas')); roomPlayer.burnSubs = true; roomPlayer.setClip(clip);
       roomPlayer.credit = null; roomPlayer.ready.then(() => roomPlayer.frame(thumbT(clip)));
       $('roomPrev').onclick = () => { if (roomPlayer.playing) { roomPlayer.stop(); $('roomPrev').textContent = '▶ Попередній перегляд'; } else { $('roomPrev').textContent = '■ Стоп'; roomPlayer.play(0, clip.duration).then(() => ($('roomPrev').textContent = '▶ Попередній перегляд')); } };
     }
+    const cb = $('castBox');
+    if (cb) {
+      const roleKeys = clip.lines.map(l => l.roleKey), ids = r.players.map(p => p.id);
+      const who = ids.length ? DubNet.cast(roleKeys, ids) : [];
+      const chars = [...new Set(roleKeys)];
+      cb.innerHTML = chars.map(c => {
+        const label = clip.lines.find(l => l.roleKey === c).role || c;
+        const ps = [...new Set(who.filter((_, i) => roleKeys[i] === c))];
+        return `<span style="--c:${esc(ps[0] ? colorOf(ps[0]) : '#555')}">${esc(label)} → ${esc(ps.map(nameOf).join(', ') || '—')}</span>`;
+      }).join('');
+    }
   }
   $('codeBox').addEventListener('click', async () => {
-    const link = `${location.origin}/?room=${S.room.code}`;
+    const link = `${location.origin}${location.pathname}?room=${S.room.code}`;
     try { await navigator.clipboard.writeText(`Заходь у DUB/STUDIO: код ${S.room.code} · ${link}`); $('copyHint').textContent = 'скопійовано з посиланням'; } catch { $('copyHint').textContent = link; }
     setTimeout(() => ($('copyHint').textContent = 'натисни, щоб скопіювати'), 2500);
   });
@@ -292,7 +308,7 @@
   $('roomPrivacy').addEventListener('change', e => action('settings', { isPublic: e.detail === 'public' }));
   $('roomLang').addEventListener('change', e => { S.lib.lang = e.target.value; store.set('lang', S.lib.lang); action('settings', { lang: e.target.value }); roomPreviewClip = null; });
   $('openLib').addEventListener('click', () => { if (S.room && S.room.lang) S.lib.lang = S.room.lang; show('lib'); renderLib(); });
-  $('startBtn').addEventListener('click', () => { const c = curClip(); if (c) { E.ctx(); action('start', { lineCount: c.lines.length }); } });
+  $('startBtn').addEventListener('click', () => { const c = curClip(); if (c) { E.ctx(); action('start', { lineCount: c.lines.length, roles: c.lines.map(l => l.roleKey) }); } });
   $('leaveBtn').addEventListener('click', leave);
   function leave() {
     if (S.mode === 'net') send({ type: 'leave' });
@@ -341,30 +357,112 @@
       card.addEventListener('click', () => pickClip(d));
     });
   }
-  // ---------- Свій фрагмент: завантаження в uploads/ на GitHub, обробка в Actions ----------
-  const REPO_API = 'https://api.github.com/repos/ariannagulam/dub-studio/contents/uploads';
-  function openUpload() {
-    $('upGo').href = `${REPO}/upload/main/uploads`;
-    $('upDlg').showModal(); checkUploads();
+  // ---------- Приватна бібліотека: приватний репозиторій GitHub, доступ за ключем ----------
+  const PRIV_REPO = 'https://github.com/ariannagulam/dub-studio-private';
+  const PRIV_API = 'https://api.github.com/repos/ariannagulam/dub-studio-private/contents/';
+  const privToken = () => store.get('ghToken', '');
+  async function privFetch(path, raw = true) {
+    const r = await fetch(PRIV_API + path.split('/').map(encodeURIComponent).join('/'), {
+      headers: { Authorization: 'Bearer ' + privToken(), Accept: raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json' }, cache: 'no-store'
+    });
+    if (!r.ok) throw new Error(r.status === 401 || r.status === 403 ? 'ключ не підходить' : r.status === 404 ? 'не знайдено' : 'HTTP ' + r.status);
+    return r;
   }
+  const BLANK = 'data:image/gif;base64,R0lGODlhAQABAAAAACw=';
+  async function loadPrivate() {
+    if (!privToken()) { S.privClips = []; return; }
+    try {
+      let list = [];
+      try { list = await (await privFetch('library/manifest.json')).json(); } catch (e) { if (!/не знайдено/.test(e.message)) throw e; }
+      S.privClips = list.map(c => ({ ...c, type: 'video', private: true, srcPath: c.src, posterPath: c.poster, src: null, poster: BLANK }));
+      S.privClips.forEach(c => Object.keys(c.langs || {}).forEach(l => { if (!LANGS[l]) LANGS[l] = Clips.langName(l); }));
+      S.privErr = '';
+      fillLangs(); if (S.screen === 'lib') renderLib();
+      for (const d of S.privClips) {
+        privFetch(d.posterPath).then(r => r.blob()).then(b => { d.poster = URL.createObjectURL(b); if (S.screen === 'lib') renderLib(); }).catch(() => {});
+      }
+    } catch (e) { S.privClips = []; S.privErr = e.message; }
+  }
+  async function ensureSrc(d) {
+    if (!d || !d.private || d.src) return d;
+    toast('Завантажую сцену…');
+    d.blob = await (await privFetch(d.srcPath)).blob();
+    d.src = URL.createObjectURL(d.blob);
+    return d;
+  }
+  function openUpload() {
+    $('upGo').href = `${PRIV_REPO}/upload/main/uploads`;
+    renderPrivBox(); $('upDlg').showModal(); checkUploads();
+  }
+  function renderPrivBox() {
+    const has = !!privToken();
+    $('privKeyBox').style.display = has ? 'none' : '';
+    $('privOk').innerHTML = has ? (S.privErr ? `<span style="color:var(--red)">Приватна бібліотека: ${esc(S.privErr)}</span>` : `Приватна бібліотека підключена · сцен: ${S.privClips.length}`) + ' <button id="privForget">змінити ключ</button>' : '';
+    const f = $('privForget'); if (f) f.onclick = () => { store.set('ghToken', ''); S.privClips = []; renderPrivBox(); renderLib(); };
+  }
+  $('privSave').addEventListener('click', async () => {
+    const t = $('privToken').value.trim(); if (!t) return;
+    store.set('ghToken', t); $('privToken').value = '';
+    await loadPrivate(); renderPrivBox(); checkUploads(); renderLib();
+    toast(S.privErr ? 'Не вдалося: ' + S.privErr : 'Приватну бібліотеку підключено');
+  });
   async function checkUploads() {
     const box = $('upQueue'); box.innerHTML = '';
+    if (!privToken()) return;
     try {
-      const list = await (await fetch(REPO_API, { cache: 'no-cache' })).json();
+      const list = await (await privFetch('uploads', false)).json();
       if (!Array.isArray(list)) return;
       const vids = list.filter(f => /\.(mp4|mov|mkv|webm|avi|m4v)$/i.test(f.name));
       const errs = list.filter(f => /\.error\.txt$/i.test(f.name));
       box.innerHTML = vids.map(f => `<div>Обробляється: ${esc(f.name)}</div>`).join('') +
-        errs.map(f => `<div class="err">Не вдалося: ${esc(f.name.replace(/\.error\.txt$/i, ''))} — причина у файлі на GitHub</div>`).join('');
+        errs.map(f => `<div class="err">Не вдалося: ${esc(f.name.replace(/\.error\.txt$/i, ''))} — причина у файлі в приватному репозиторії</div>`).join('');
     } catch { }
   }
   $('upClose').addEventListener('click', () => $('upDlg').close());
-  $('upRefresh').addEventListener('click', async () => { await loadUserClips(); checkUploads(); toast(`У бібліотеці ${S.userClips.length} сцен із відео`); });
+  $('upRefresh').addEventListener('click', async () => { await loadPrivate(); renderPrivBox(); checkUploads(); renderLib(); });
 
-  function pickClip(d) {
+  // ---------- Передача приватної сцени гравцям кімнати (напряму, без збереження деінде) ----------
+  const PART = 256 * 1024;
+  async function sendClipTo(peer, clipId) {
+    const d = S.privClips.find(x => x.id === clipId); if (!d) return;
+    try { await ensureSrc(d); } catch { return; }
+    const buf = await d.blob.arrayBuffer(), n = Math.ceil(buf.byteLength / PART);
+    const { src, blob, poster, srcPath, posterPath, ...meta } = d;
+    DubNet.sendTo(peer, { type: 'clipMeta', clip: meta, n, mime: d.blob.type || 'video/mp4' });
+    for (let i = 0; i < n; i++) {
+      DubNet.sendTo(peer, { type: 'clipPart', id: clipId, i, data: buf.slice(i * PART, (i + 1) * PART) });
+      await new Promise(r => setTimeout(r, 15));
+    }
+  }
+  const incoming = {}, requested = {};
+  function onClipMeta(m) { if (m.clip && m.clip.id) incoming[m.clip.id] = { meta: m.clip, n: m.n | 0, mime: m.mime, parts: [] , got: 0 }; }
+  function onClipPart(m) {
+    const inc = incoming[m.id]; if (!inc || inc.parts[m.i]) return;
+    inc.parts[m.i] = m.data; inc.got++;
+    if (S.screen !== 'home') flashStage(inc.got < inc.n ? `Отримую сцену від ведучого… ${Math.round(inc.got / inc.n * 100)}%` : '', 0);
+    if (inc.got < inc.n) return;
+    const blob = new Blob(inc.parts, { type: inc.mime });
+    S.received = S.received.filter(x => x.id !== m.id);
+    S.received.push({ ...inc.meta, type: 'video', private: true, src: URL.createObjectURL(blob), poster: BLANK });
+    delete incoming[m.id];
+    clipMemo = { k: null, v: null }; roomPreviewClip = null;
+    if (S.room) {
+      if (S.room.phase === 'lobby') renderRoom();
+      if (S.room.phase === 'studio') { studioClipKey = null; enterStudio(); renderStudio(); }
+      if (S.room.phase === 'final') { finalKey = null; enterFinal(); }
+    }
+  }
+  function needClip(room) {
+    if (S.mode !== 'net' || !room.clipId || getDef(room.clipId) || requested[room.clipId] || room.host === S.me.id) return;
+    requested[room.clipId] = true; send({ type: 'needClip', clipId: room.clipId });
+    setTimeout(() => { if (!getDef(room.clipId)) requested[room.clipId] = false; }, 20000);
+  }
+
+  async function pickClip(d) {
     if (!S.room) { toast('Спершу створи кімнату або почни локальну гру'); return; }
     if (!isHost()) { toast('Сцену обирає ведучий'); return; }
     const lang = S.lib.lang;
+    if (d.private) { try { await ensureSrc(d); } catch (e) { return toast('Не вдалося завантажити сцену: ' + e.message); } }
     action('settings', { clipId: d.id, lang });
     roomPreviewClip = null; show('room'); renderRoom();
   }
@@ -576,12 +674,12 @@
     try { const blob = await E.exportAudio(curClip(), allTakes()); download(blob, `${fileBase()}.wav`); $('saveStatus').textContent = 'Аудіо збережено в «Завантаження»'; }
     catch (err) { console.error(err); $('saveStatus').textContent = 'Не вдалося зберегти аудіо: ' + err.message; }
   });
-  $('againBtn').addEventListener('click', () => { const c = curClip(); finalPlayer.stop(); action('start', { lineCount: c.lines.length }); });
+  $('againBtn').addEventListener('click', () => { const c = curClip(); finalPlayer.stop(); action('start', { lineCount: c.lines.length, roles: c.lines.map(l => l.roleKey) }); });
   $('toRoomBtn').addEventListener('click', () => { finalPlayer.stop(); action('toLobby'); });
   $('finalLeave').addEventListener('click', () => { finalPlayer.stop(); leave(); });
 
   // ---------- Старт ----------
-  setMe(); markColor(); renderLocalNames(); fillLangs(); loadUserClips();
+  setMe(); markColor(); renderLocalNames(); fillLangs(); loadUserClips(); loadPrivate();
   connect();
   if (!S.me.name) { show('name'); } else { show('home'); renderHome(); }
   if (S.pendingJoin) $('joinCode').value = S.pendingJoin;

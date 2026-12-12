@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DUB/STUDIO — студія озвучки</title>
+<meta name="description" content="Мультиплеєрна студія озвучки: кімнати за кодом, сцени з фільмів без голосів, караоке-субтитри, запис і збереження.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+    <polygon points="1100,0 1600,0 1600,420 1350,620" fill="#ff3b30" opacity=".09"/>
+    <polygon points="0,700 420,1000 0,1000" fill="#7b5cff" opacity=".12"/>
+    <polyline points="0,180 520,180 600,100 1600,100" fill="none" stroke="#ff3b30" stroke-opacity=".25" stroke-width="1.5"/>
+    <polyline points="0,880 900,880 980,960 1600,960" fill="none" stroke="#7b5cff" stroke-opacity=".3" stroke-width="1.5"/>
+  </svg>
+</div>
+
+<header class="top">
+  <a class="logo" href="#" id="logo"><span class="rec-dot"></span>DUB<i>/</i>STUDIO</a>
+  <div class="top-r">
+    <span class="net" id="net">офлайн</span>
+    <button class="me" id="meBtn" title="Змінити ім’я"><span class="sw" id="meColor"></span><span id="meName">Гравець</span></button>
+  </div>
+</header>
+
+<main>
+  <!-- ІМ'Я -->
+  <section class="screen" id="s-name">
+    <div class="hero">
+      <h1>Озвуч сцену<br><span class="hl">разом із друзями</span></h1>
+      <p class="lead">Обираєте ролик, і кожен по черзі записує свою репліку під караоке-субтитри. В кінці слухаєте, що вийшло, і зберігаєте.</p>
+      <form class="card cut name-form" id="nameForm">
+        <label for="nameInput">Як тебе звати в студії?</label>
+        <input id="nameInput" maxlength="24" placeholder="Нікнейм" autocomplete="nickname" required>
+        <div class="colors" id="colorPick"></div>
+        <button class="btn primary big" type="submit">Увійти в студію</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ЛОБІ -->
+  <section class="screen" id="s-home">
+    <div class="home-grid">
+      <div class="col">
+        <form class="card cut" id="createForm">
+          <h2>Нова кімната</h2>
+          <label for="roomName">Назва</label>
+          <input id="roomName" maxlength="40" placeholder="Напр., Вечірня озвучка">
+          <div class="row2">
+            <div>
+              <span class="lbl">Гравців</span>
+              <div class="stepper" data-for="maxPlayers"><button type="button" data-d="-1" aria-label="Менше">−</button><output id="maxPlayers">4</output><button type="button" data-d="1" aria-label="Більше">+</button></div>
+            </div>
+            <div>
+              <label for="createLang">Мова</label>
+              <select id="createLang" class="langSel"></select>
+            </div>
+          </div>
+          <span class="lbl">Доступ</span>
+          <div class="seg" id="privacySeg">
+            <button type="button" data-v="private" class="on">Приватна · за кодом</button>
+            <button type="button" data-v="public">Публічна · для всіх</button>
+          </div>
+          <button class="btn primary big" type="submit">Створити кімнату</button>
+        </form>
+
+        <form class="card cut join" id="joinForm">
+          <h2>Увійти за кодом</h2>
+          <div class="join-row">
+            <input id="joinCode" maxlength="5" placeholder="A7K2P" autocomplete="off" spellcheck="false" aria-label="Код кімнати">
+            <button class="btn" type="submit">Увійти</button>
+          </div>
+        </form>
+
+        <div class="card cut local">
+          <h2>На одному пристрої</h2>
+          <p class="muted">Без інтернету: передавайте ноутбук чи телефон одне одному.</p>
+          <div class="local-row">
+            <div class="stepper" data-for="localPlayers"><button type="button" data-d="-1" aria-label="Менше">−</button><output id="localPlayers">2</output><button type="button" data-d="1" aria-label="Більше">+</button></div>
+            <button class="btn" id="localBtn">Грати локально</button>
+          </div>
+          <div class="local-names" id="localNames"></div>
+        </div>
+      </div>
+
+      <div class="col wide">
+        <div class="pub-head">
+          <h2>Публічні кімнати</h2>
+          <span class="pill" id="pubCount">0</span>
+        </div>
+        <div class="pub-list" id="pubList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КІМНАТА -->
+  <section class="screen" id="s-room">
+    <div class="room-head">
+      <div>
+        <span class="lbl" id="roomType">Приватна кімната</span>
+        <h1 id="roomTitle">Кімната</h1>
+      </div>
+      <button class="code-box" id="codeBox" title="Скопіювати код"><span class="lbl">Код</span><b id="roomCode">-----</b><small id="copyHint">натисни, щоб скопіювати</small></button>
+    </div>
+
+    <div class="room-grid">
+      <div class="card cut">
+        <div class="pub-head"><h2>Гравці</h2><span class="pill" id="slotCount">0/0</span></div>
+        <ol class="slots" id="slots"></ol>
+        <div class="host-only">
+          <span class="lbl">Кількість гравців</span>
+          <div class="stepper" data-for="roomMax"><button type="button" data-d="-1" aria-label="Менше">−</button><output id="roomMax">4</output><button type="button" data-d="1" aria-label="Більше">+</button></div>
+          <span class="lbl">Доступ</span>
+          <div class="seg" id="roomPrivacy">
+            <button type="button" data-v="private">Приватна</button>
+            <button type="button" data-v="public">Публічна</button>
+          </div>
+        </div>
+        <button class="btn ghost" id="leaveBtn">Вийти з кімнати</button>
+      </div>
+
+      <div class="card cut pick">
+        <div class="pub-head"><h2>Сцена</h2>
+          <div class="lang-inline"><label for="roomLang">Мова</label><select id="roomLang" class="langSel"></select></div>
+        </div>
+        <div class="picked" id="picked">
+          <div class="picked-empty">Сцену ще не обрано</div>
+        </div>
+        <div class="pick-actions">
+          <button class="btn" id="openLib">Відкрити бібліотеку</button>
+          <button class="btn primary big" id="startBtn" disabled>Почати озвучку</button>
+        </div>
+        <p class="muted" id="waitHost"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- БІБЛІОТЕКА -->
+  <section class="screen" id="s-lib">
+    <div class="lib-head">
+      <div>
+        <button class="btn ghost small" id="libBack">← Назад</button>
+        <h1>Бібліотека сцен</h1>
+      </div>
+      <div class="lib-filters">
+        <input id="libSearch" placeholder="Пошук сцени" aria-label="Пошук сцени">
+        <div class="seg small" id="libLang"></div>
+        <div class="seg small" id="libGenre">
+          <button data-v="all" class="on">Усі</button><button data-v="film">Фільми</button><button data-v="cartoon">Мультфільми</button><button data-v="mini">Мінісцени</button>
+        </div>
+      </div>
+    </div>
+    <p class="muted lib-note" id="libNote"></p>
+    <div class="lib-grid" id="libGrid"></div>
+  </section>
+
+  <!-- СТУДІЯ -->
+  <section class="screen" id="s-studio">
+    <div class="studio-grid">
+      <div class="stage-col">
+        <div class="stage cut">
+          <canvas id="stage" width="1280" height="720"></canvas>
+          <div class="rec-badge" id="recBadge"><span class="rec-dot"></span>REC</div>
+          <div class="count" id="countdown"></div>
+          <div class="stage-flash" id="stageMsg"></div>
+        </div>
+        <div class="timeline" id="timeline"><div class="tl-head" id="tlHead"></div></div>
+        <div class="karaoke" id="karaoke">
+          <div class="k-role" id="kRole"></div>
+          <div class="k-line" id="kLine"></div>
+          <div class="k-next" id="kNext"></div>
+        </div>
+      </div>
+      <aside class="side">
+        <div class="card cut turn" id="turnCard">
+          <span class="lbl" id="turnLbl">Черга</span>
+          <h2 id="turnTitle">—</h2>
+          <p class="muted" id="turnHint"></p>
+          <div class="meter" id="meterWrap"><div id="meter"></div></div>
+          <div class="turn-actions" id="turnActions"></div>
+        </div>
+        <div class="card cut">
+          <h3>Порядок реплік</h3>
+          <ol class="queue" id="queue"></ol>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ФІНАЛ -->
+  <section class="screen" id="s-final">
+    <div class="studio-grid">
+      <div class="stage-col">
+        <div class="stage cut">
+          <canvas id="finalStage" width="1280" height="720"></canvas>
+          <button class="play-big" id="finalPlay" aria-label="Відтворити"><svg viewBox="0 0 40 40"><polygon points="12,8 32,20 12,32"/></svg></button>
+        </div>
+        <div class="progress" id="finalProg"><div id="finalBar"></div></div>
+        <div class="karaoke small" id="finalKaraoke"><div class="k-role" id="fRole"></div><div class="k-line" id="fLine"></div></div>
+      </div>
+      <aside class="side">
+        <div class="card cut">
+          <span class="lbl">Готово</span>
+          <h2 id="finalTitle">Ваша озвучка</h2>
+          <p class="muted cr" id="finalCredit"></p>
+          <label class="check"><input type="checkbox" id="burnSubs" checked> Субтитри у збереженому відео</label>
+          <div class="save-row">
+            <button class="btn primary" id="saveVideo">Зберегти відео</button>
+            <button class="btn" id="saveAudio">Зберегти аудіо (WAV)</button>
+          </div>
+          <div class="save-status" id="saveStatus"></div>
+          <div class="host-only final-host">
+            <button class="btn" id="againBtn">Ще раз цю сцену</button>
+            <button class="btn ghost" id="toRoomBtn">Обрати іншу сцену</button>
+          </div>
+          <button class="btn ghost" id="finalLeave">Вийти в лобі</button>
+        </div>
+        <div class="card cut">
+          <h3>Хто що озвучив</h3>
+          <ol class="queue credits" id="credits"></ol>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="vendor/peerjs.min.js"></script>
+<script src="engine.js"></script>
+<script src="clips.js"></script>
+<script src="net.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

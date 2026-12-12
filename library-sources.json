@@ -1,0 +1,53 @@
+[
+  {
+    "id": "tos",
+    "film": "Tears of Steel",
+    "year": 2012,
+    "genre": "film",
+    "license": "CC BY 3.0",
+    "credit": "Tears of Steel © Blender Foundation | mango.blender.org | CC BY 3.0",
+    "page": "https://mango.blender.org",
+    "video": "https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov",
+    "me": "https://download.blender.org/demo/movies/ToS/TOS_MUSIC+FX_NO_DIALOGUE.aif",
+    "subtitle_pages": ["https://download.blender.org/demo/movies/ToS/subtitles/"],
+    "source_lang": "en",
+    "skip_before": 10,
+    "skip_end": 100,
+    "max_clips": 8
+  },
+  {
+    "id": "sintel",
+    "film": "Sintel",
+    "year": 2010,
+    "genre": "cartoon",
+    "license": "CC BY 3.0",
+    "credit": "Sintel © Blender Foundation | durian.blender.org | CC BY 3.0",
+    "page": "https://durian.blender.org",
+    "video_index": "https://download.blender.org/durian/movies/",
+    "video_match": ["720p.*\\.(mp4|mkv)$", "1080p.*\\.(mp4|mkv)$", "\\.(mp4|mkv)$"],
+    "me": "https://download.blender.org/durian/movies/sintel-m+e-st.flac",
+    "subtitle_pages": ["https://download.blender.org/durian/subs/", "https://download.blender.org/durian/movies/", "https://durian.blender.org/download/"],
+    "source_lang": "en",
+    "skip_end": 120,
+    "min_lines": 2,
+    "max_gap": 7,
+    "max_clips": 4
+  },
+  {
+    "id": "cosmos",
+    "film": "Cosmos Laundromat",
+    "year": 2015,
+    "genre": "cartoon",
+    "license": "CC BY-SA 4.0",
+    "credit": "Cosmos Laundromat © Blender Foundation | gooseberry.blender.org | CC BY-SA 4.0",
+    "page": "https://gooseberry.blender.org",
+    "video_index": "https://media.xiph.org/cosmoslaundromat/",
+    "video_match": ["\\.(mp4|mkv|mov|webm)$"],
+    "max_bytes": 6000000000,
+    "me": null,
+    "subtitle_pages": [],
+    "source_lang": "en",
+    "skip_end": 90,
+    "max_clips": 5
+  }
+]

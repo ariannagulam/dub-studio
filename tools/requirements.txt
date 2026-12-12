@@ -1,0 +1,10 @@
+requests==2.32.3
+numpy==1.26.4
+charset-normalizer==3.4.0
+soundfile==0.12.1
+faster-whisper==1.0.3
+torch==2.4.1
+torchaudio==2.4.1
+demucs==4.0.1
+transformers==4.46.3
+sentencepiece==0.2.0
